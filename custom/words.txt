@@ -687,3 +687,7 @@
 星布谷地	xing'bu'gu'di	100
 刘津言	liu'jin'yan	100
 戚薇	qi'wei	3333
+白银之城	bai'yin'zhi'cheng	100
+异人之下	yi'ren'zhi'xia	100
+因缘精灵	yin'yuan'jing'ling	100
+源初之结	yuan'chu'zhi'jie	100
