@@ -1,0 +1,19 @@
+# msime pinyin-next pack: 海关检验检疫安全
+# source: 教育部《普通高等学校本科专业目录（2026年）》1204 公共管理类 的专业「海关检验检疫安全」（专业代码 120415TK）；词条取自中文维基百科分类 Category:海关检验检疫安全 及其子分类的条目标题，以及 管理学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+互联网安全	hu'lian'wang'an'quan	1
+人工智能安全	ren'gong'zhi'neng'an'quan	10
+传输层安全性协定	chuan'shu'ceng'an'quan'xing'xie'ding	10
+信息安全审计	xin'xi'an'quan'shen'ji	10
+关键安全参数	guan'jian'an'quan'can'shu	10
+副总统国家安全顾问	fu'zong'tong'guo'jia'an'quan'gu'wen	10
+国家安全	guo'jia'an'quan	1291
+安全关联	an'quan'guan'lian	10
+安全协议	an'quan'xie'yi	914
+安全许可	an'quan'xu'ke	616
+安全边际	an'quan'bian'ji	922
+气候安全	qi'hou'an'quan	10
+海关检验检疫安全	hai'guan'jian'yan'jian'yi'an'quan	10
+隐晦式安全	yin'hui'shi'an'quan	10

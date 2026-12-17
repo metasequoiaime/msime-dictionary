@@ -1,0 +1,56 @@
+# msime pinyin-next pack: 普什图语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「普什图语」（专业代码 050240）；词条取自中文维基百科分类 Category:普什图语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+东伊朗语支	dong'yi'lang'yu'zhi	1
+东伊朗语言	dong'yi'lang'yu'yan	10
+东南伊朗语支	dong'nan'yi'lang'yu'zhi	10
+乌玛拉汗	wu'ma'la'han	10
+优素福汗与瑟尔芭诺	you'su'fu'han'yu'se'er'ba'nuo	10
+卡拉巴格水坝	ka'la'ba'ge'shui'ba	10
+反普什图情绪	fan'pu'shi'tu'qing'xu	10
+圣经翻译成普什图语	sheng'jing'fan'yi'cheng'pu'shi'tu'yu	10
+坎大哈	kan'da'ha	38
+塔利班	ta'li'ban	496
+巴基斯坦西北部战争	ba'ji'si'tan'xi'bei'bu'zhan'zheng	10
+张敏	zhang'min	1
+戈纳巴德战役	ge'na'ba'de'zhan'yi	10
+普什图人文化	pu'shi'tu'ren'wen'hua	10
+普什图化	pu'shi'tu'hua	10
+普什图尼斯坦	pu'shi'tu'ni'si'tan	10
+普什图服饰	pu'shi'tu'fu'shi	10
+普什图民族主义	pu'shi'tu'min'zu'zhu'yi	10
+普什图瓦里	pu'shi'tu'wa'li	10
+普什图语	pu'shi'tu'yu	239
+普什图语字母	pu'shi'tu'yu'zi'mu	10
+普什图语拉丁化	pu'shi'tu'yu'la'ding'hua	10
+普什图语西里尔化	pu'shi'tu'yu'xi'li'er'hua	10
+普什图语语法	pu'shi'tu'yu'yu'fa	10
+普什图语音系	pu'shi'tu'yu'yin'xi	10
+普什图部落	pu'shi'tu'bu'luo	10
+普什图饮食	pu'shi'tu'yin'shi	10
+杜兰线	du'lan'xian	10
+浊卷舌擦音	zhuo'juan'she'ca'yin	10
+浊硬腭擦音	zhuo'ying'e'ca'yin	10
+清卷舌塞擦音	qing'juan'she'se'ca'yin	10
+瑙谢拉战役	nao'xie'la'zhan'yi	10
+瓦尔达克省	wa'er'da'ke'sheng	1
+第一次帕尼帕特战役	di'yi'ci'pa'ni'pa'te'zhan'yi	10
+第三次帕尼帕特战役	di'san'ci'pa'ni'pa'te'zhan'yi	10
+舍尔沙	she'er'sha	10
+苏阿战争	su'a'zhan'zheng	10
+蒂拉赫战役	di'la'he'zhan'yi	10
+贾姆鲁德战役	jia'mu'lu'de'zhan'yi	10
+贾居汗	jia'ju'han	10
+车洪才	che'hong'cai	446
+迈万德战役	mai'wan'de'zhan'yi	10
+迈万德的马莱拉	mai'wan'de'de'ma'lai'la	10
+阿丹汗与杜尔罕妮	a'dan'han'yu'du'er'han'ni	10
+阿坦舞	a'tan'wu	10
+阿富汗战争	a'fu'han'zhan'zheng	1
+阿尤布汗	a'you'bu'han	10
+阿曼诺拉汗	a'man'nuo'la'han	10
+马拉根德围城战	ma'la'gen'de'wei'cheng'zhan	10
+马沙尔电台	ma'sha'er'dian'tai	10
+齿齿龈音	chi'chi'yin'yin	10

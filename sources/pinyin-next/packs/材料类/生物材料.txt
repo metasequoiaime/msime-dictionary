@@ -1,0 +1,36 @@
+# msime pinyin-next pack: 生物材料
+# source: 教育部《普通高等学校本科专业目录（2026年）》0804 材料类 的专业「生物材料」（专业代码 080419T）；词条取自中文维基百科分类 Category:生物材料 及其子分类的条目标题，以及 工学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+两亲性多肽	liang'qin'xing'duo'tai	10
+共聚聚酯	gong'ju'ju'zhi	238
+合成生物学	he'cheng'sheng'wu'xue	10
+异源生物学	yi'yuan'sheng'wu'xue	10
+弹性蛋白	tan'xing'dan'bai	245
+时间生物学	shi'jian'sheng'wu'xue	10
+热塑性弹性体	re'su'xing'tan'xing'ti	1
+环境生物学	huan'jing'sheng'wu'xue	1
+甘蔗渣	gan'zhe'zha	44
+生物修复	sheng'wu'xiu'fu	10
+生物医学信息学	sheng'wu'yi'xue'xin'xi'xue	10
+生物医学工程	sheng'wu'yi'xue'gong'cheng	1
+生物多样性	sheng'wu'duo'yang'xing	10
+生物晶片	sheng'wu'jing'pian	266
+生物朋克	sheng'wu'peng'ke	10
+生物材料	sheng'wu'cai'liao	1099
+生物检定法	sheng'wu'jian'ding'fa	10
+生物浓缩性	sheng'wu'nong'suo'xing	10
+生物浸出	sheng'wu'jin'chu	10
+生物相容性	sheng'wu'xiang'rong'xing	10
+生物系统	sheng'wu'xi'tong	251
+生物统计学	sheng'wu'tong'ji'xue	10
+生物聚合物	sheng'wu'ju'he'wu	10
+生物膜法	sheng'wu'mo'fa	315
+生物识别技术	sheng'wu'shi'bie'ji'shu	10
+系统生物学	xi'tong'sheng'wu'xue	1
+维塔立合金	wei'ta'li'he'jin	10
+聚偏二氟乙烯	ju'pian'er'fu'yi'xi	10
+聚甲基丙烯酸甲酯	ju'jia'ji'bing'xi'suan'jia'zhi	1
+计算生物学	ji'suan'sheng'wu'xue	10
+非生物因子	fei'sheng'wu'yin'zi	10

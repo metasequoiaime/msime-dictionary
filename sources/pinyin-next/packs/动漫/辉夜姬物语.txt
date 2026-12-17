@@ -1,0 +1,36 @@
+# msime pinyin-next pack: 辉夜姬物语
+# source: 中文维基百科条目「輝耀姬物語」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+三宅裕司	san'zhai'yu'si	10
+中岛清文	zhong'dao'qing'wen	10
+中村七之助	zhong'cun'qi'zhi'zhu	10
+主要	zhu'yao	272998
+五彩缤纷	wu'cai'bin'fen	575
+内田未来	nei'tian'wei'lai	10
+初音未来	chu'yin'wei'lai	440
+北夫人	bei'fu'ren	10
+古城环	gu'cheng'huan	10
+史瑞克	shi'rui'ke	13
+大久保好男	da'jiu'bao'hao'nan	10
+大伴大纳言	da'ban'da'na'yan	10
+天女之歌	tian'nv'zhi'ge	10
+天皇	tian'huang	3997
+女官	nv'guan	986
+女童	nv'tong	1624
+姜小青	jiang'xiao'qing	10
+斋部秋田	zhai'bu'qiu'tian	10
+月王	yue'wang	10
+涂鸦王国	tu'ya'wang'guo	10
+烧炭老人	shao'tan'lao'ren	10
+画面	hua'mian	107840
+相模	xiang'mo	10
+石上中纳言	shi'shang'zhong'na'yan	10
+石作皇子	shi'zuo'huang'zi	10
+老奶奶	lao'nai'nai	3369
+老爷爷	lao'ye'ye	3143
+舍丸	she'wan	10
+车持皇子	che'chi'huang'zi	10
+辉夜姬	hui'ye'ji	801
+辉耀姬物语	hui'yao'ji'wu'yu	10
+阿部右大臣	a'bu'you'da'chen	10

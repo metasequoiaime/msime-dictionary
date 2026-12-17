@@ -1,0 +1,22 @@
+# msime pinyin-next pack: 干物妹小埋
+# source: 中文维基百科条目「干物妹！小埋」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+博集天卷	bo'ji'tian'juan	495
+嘉兵卫之海	jia'bing'wei'zhi'hai	10
+土间埋	tu'jian'mai	288
+小困	xiao'kun	1
+小埋	xiao'mai	10
+小林利充	xiao'lin'li'chong	10
+本场元次	ben'chang'yuan'ci	10
+本场切绘	ben'chang'qie'hui	10
+本场基太郎	ben'chang'ji'tai'lang	10
+本场枫	ben'chang'feng	10
+本场猛	ben'chang'meng	10
+橘美希	ju'mei'xi	10
+海老名公一郎	hai'lao'ming'gong'yi'lang	10
+海老名宁宁	hai'lao'ming'ning'ning	10
+海老名菜菜	hai'lao'ming'cai'cai	10
+美妹	mei'mei	10
+芥川荣子	jie'chuan'rong'zi	10
+金刚光	jin'gang'guang	10

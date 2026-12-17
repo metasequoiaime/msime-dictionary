@@ -1,0 +1,51 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》农学 / 0903 动物生产类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+世界生产总值	shi'jie'sheng'chan'zong'zhi	10
+两栖爬行动物学	liang'qi'pa'xing'dong'wu'xue	10
+亚细亚生产方式	ya'xi'ya'sheng'chan'fang'shi	1
+人与动物关系学	ren'yu'dong'wu'guan'xi'xue	10
+农学	nong'xue	4807
+初级生产	chu'ji'sheng'chan	10
+动物传心	dong'wu'chuan'xin	10
+动物体色	dong'wu'ti'se	10
+动物创作艺术	dong'wu'chuang'zuo'yi'shu	10
+动物区系丧失	dong'wu'qu'xi'sang'shi	10
+动物学	dong'wu'xue	635
+动物安乐死	dong'wu'an'le'si	10
+动物审判	dong'wu'shen'pan	10
+动物寓言集	dong'wu'yu'yan'ji	10
+动物形态学	dong'wu'xing'tai'xue	10
+动物护士	dong'wu'hu'shi	10
+动物生产类	dong'wu'sheng'chan'lei	10
+动物生态学	dong'wu'sheng'tai'xue	1
+动物相	dong'wu'xiang	792
+动物福利	dong'wu'fu'li	824
+动物考古学	dong'wu'kao'gu'xue	10
+动物认知	dong'wu'ren'zhi	10
+动物运动	dong'wu'yun'dong	10
+动物驯养	dong'wu'xun'yang	410
+古动物学	gu'dong'wu'xue	428
+国内生产总值	guo'nei'sheng'chan'zong'zhi	10
+国民生产总值	guo'min'sheng'chan'zong'zhi	10
+地下动物	di'xia'dong'wu	117
+城大动物医疗检验中心	cheng'da'dong'wu'yi'liao'jian'yan'zhong'xin	10
+实验动物	shi'yan'dong'wu	1020
+植形动物	zhi'xing'dong'wu	162
+生产	sheng'chan	65940
+生产中心	sheng'chan'zhong'xin	657
+生产函数	sheng'chan'han'shu	42
+生产可能性曲线	sheng'chan'ke'neng'xing'qu'xian	10
+生产机械化	sheng'chan'ji'xie'hua	10
+生产理论	sheng'chan'li'lun	10
+生产社会化	sheng'chan'she'hui'hua	1
+生产要素	sheng'chan'yao'su	1008
+生产要素最优组合	sheng'chan'yao'su'zui'you'zu'he	10
+生产资料	sheng'chan'zi'liao	2446
+生产集	sheng'chan'ji	10
+软体动物学	ruan'ti'dong'wu'xue	10
+边际生产率	bian'ji'sheng'chan'lv	10
+迷你动物园	mi'ni'dong'wu'yuan	10
+陆生动物	lu'sheng'dong'wu	163
+食腐动物	shi'fu'dong'wu	69

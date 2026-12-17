@@ -1,0 +1,33 @@
+# msime pinyin-next pack: 路人女主的养成方法
+# source: 中文维基百科条目「不起眼女主角培育法」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+丙双真	bing'shuang'zhen	10
+丙瑠璃	bing'liu'li	10
+云雀之丘歌穗	yun'que'zhi'qiu'ge'sui	10
+冰堂美智留	bing'tang'mei'zhi'liu	10
+加藤圭一	jia'teng'gui'yi	10
+加藤宏美	jia'teng'hong'mei	10
+加藤惠	jia'teng'hui	239
+叶巡璃	ye'xun'li	10
+姫川时乃	ji'chuan'shi'nai	10
+守姬武士	shou'ji'wu'shi	10
+安昙诚司	an'tan'cheng'si	10
+安艺伦也	an'yi'lun'ye	378
+富士见书房	fu'shi'jian'shu'fang	10
+森丘蓝子	sen'qiu'lan'zi	10
+水原叡智佳	shui'yuan'rui'zhi'jia	10
+波岛伊织	bo'dao'yi'zhi	10
+波岛出海	bo'dao'chu'hai	10
+泽村小百合	ze'cun'xiao'bai'he	10
+炎藤美晴留	yan'teng'mei'qing'liu	10
+町田苑子	ting'tian'yuan'zi	10
+直人	zhi'ren	92
+相乐文雄	xiang'le'wen'xiong	10
+相乐真由	xiang'le'zhen'you	10
+真唯	zhen'wei	10
+红坂朱音	hong'ban'zhu'yin	10
+纱由佳	sha'you'jia	10
+腐女	fu'nv	1782
+霞之丘诗羽	xia'zhi'qiu'shi'yu	10
+霞诗子	xia'shi'zi	10

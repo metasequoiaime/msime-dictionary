@@ -1,0 +1,29 @@
+# msime pinyin-next pack: 挪威语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「挪威语」（专业代码 050248）；词条取自中文维基百科分类 Category:挪威语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+单一语言	dan'yi'yu'yan	10
+哈兰德	ha'lan'de	3504
+哈拉尔一世	ha'la'er'yi'shi	10
+国家挪威语	guo'jia'nuo'wei'yu	10
+国家挪威语社团	guo'jia'nuo'wei'yu'she'tuan	10
+奥尔弗洛特	ao'er'fu'luo'te	10
+奥尔维克	ao'er'wei'ke	10
+奥罗斯	ao'luo'si	10
+巴思	ba'si	10
+弗里施	fu'li'shi	10
+弗雷德里克森	fu'lei'de'li'ke'sen	10
+挪威人口	nuo'wei'ren'kou	10
+挪威文化	nuo'wei'wen'hua	10
+挪威语	nuo'wei'yu	232
+挪威语言	nuo'wei'yu'yan	10
+挪威语言冲突	nuo'wei'yu'yan'chong'tu	10
+挪威语言组织	nuo'wei'yu'yan'zu'zhi	10
+挪威语语法	nuo'wei'yu'yu'fa	10
+挪威语音系学	nuo'wei'yu'yin'xi'xue	10
+海于格	hai'yu'ge	10
+爱国主义	ai'guo'zhu'yi	1391
+莫泽	mo'ze	10
+西弗里斯语	xi'fu'li'si'yu	10
+高地挪威语	gao'di'nuo'wei'yu	10

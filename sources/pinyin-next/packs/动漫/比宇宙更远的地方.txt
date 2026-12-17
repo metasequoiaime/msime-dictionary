@@ -1,0 +1,28 @@
+# msime pinyin-next pack: 比宇宙更远的地方
+# source: 中文维基百科条目「比宇宙更遠的地方」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+三宅日向	san'zhai'ri'xiang	10
+上野励	shang'ye'li	10
+佐佐木梦	zuo'zuo'mu'meng	10
+入夏之门	ru'xia'zhi'men	10
+冰见大	bing'jian'da	10
+前川佳苗	qian'chuan'jia'miao	10
+卡辛之罪	ka'xin'zhi'zui	10
+吻在眼睛上	wen'zai'yan'jing'shang	10
+回首再见她	hui'shou'zai'jian'ta	10
+堀内万里菜	ku'nei'wan'li'cai	10
+安本保奈美	an'ben'bao'nai'mei	10
+小渊泽报濑	xiao'yuan'ze'bao'lai	10
+小渊泽贵子	xiao'yuan'ze'gui'zi	10
+比宇宙更远的地方	bi'yu'zhou'geng'yuan'de'di'fang	10
+注释	zhu'shi	10940
+玉木凛	yu'mu'lin	10
+玉木真理	yu'mu'zhen'li	10
+白石民子	bai'shi'min'zi	10
+藤堂吟	teng'tang'yin	10
+财前敏夫	cai'qian'min'fu	10
+轰信惠	hong'xin'hui	10
+迎千秋	ying'qian'qiu	10
+高桥惠	gao'qiao'hui	10
+鲛岛弓子	jiao'dao'gong'zi	10

@@ -1,0 +1,25 @@
+# msime pinyin-next pack: 波斯语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「波斯语」（专业代码 050208）；词条取自中文维基百科分类 Category:波斯语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+亚美尼亚塔特语	ya'mei'ni'ya'ta'te'yu	10
+伊斯兰对波斯的征服	yi'si'lan'dui'bo'si'de'zheng'fu	10
+体貌	ti'mao	122
+呼罗珊	hu'luo'shan	113
+塔吉克字母	ta'ji'ke'zi'mu	10
+多巴希	duo'ba'xi	10
+对位短语	dui'wei'duan'yu	10
+巴列维文字	ba'lie'wei'wen'zi	10
+布哈拉语	bu'ha'la'yu	10
+波斯化社会	bo'si'hua'she'hui	10
+波斯语	bo'si'yu	933
+波斯语暨乌尔都语	bo'si'yu'ji'wu'er'du'yu	10
+波斯语罗马化	bo'si'yu'luo'ma'hua	10
+耶扎菲	ye'zha'fei	10
+苏联语言	su'lian'yu'yan	10
+西伊朗语组	xi'yi'lang'yu'zu	10
+诗篇巴列维文	shi'pian'ba'lie'wei'wen	10
+闪含语系	shan'han'yu'xi	82
+阿维斯坦字母	a'wei'si'tan'zi'mu	10
+阿维斯陀文字	a'wei'si'tuo'wen'zi	10

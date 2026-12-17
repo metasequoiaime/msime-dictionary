@@ -1,0 +1,32 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》教育学 / 0402 体育学类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中国	zhong'guo	438875
+互联网档案馆	hu'lian'wang'dang'an'guan	1
+亚洲	ya'zhou	20815
+体育学类	ti'yu'xue'lei	608
+体育运动	ti'yu'yun'dong	2682
+体能锻炼	ti'neng'duan'lian	10
+体适能	ti'shi'neng	223
+健康	jian'kang	66935
+免疫系统	mian'yi'xi'tong	6773
+军事训练	jun'shi'xun'lian	619
+大洋洲	da'yang'zhou	669
+奥林匹克运动会	ao'lin'pi'ke'yun'dong'hui	10
+定向行动训练师	ding'xiang'xing'dong'xun'lian'shi	10
+射箭	she'jian	3070
+少林足球	shao'lin'zu'qiu	1
+帕运会	pa'yun'hui	10
+户外拓展训练	hu'wai'tuo'zhan'xun'lian	1
+教育学	jiao'yu'xue	5793
+散打	san'da	2687
+有氧运动	you'yang'yun'dong	5856
+欧洲	ou'zhou	72456
+武术	wu'shu	9988
+滑雪	hua'xue	6914
+空手道	kong'shou'dao	2010
+糖尿病	tang'niao'bing	14369
+运动心像	yun'dong'xin'xiang	10
+酒店管理学	jiu'dian'guan'li'xue	10
+马拉松	ma'la'song	5005

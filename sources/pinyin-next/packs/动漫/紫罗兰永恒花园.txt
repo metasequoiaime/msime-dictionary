@@ -1,0 +1,17 @@
+# msime pinyin-next pack: 紫罗兰永恒花园
+# source: 中文维基百科条目「紫罗兰永恒花园」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+乐音舍	yue'yin'she	10
+克莱拉	ke'lai'la	10
+各务立基	ge'wu'li'ji	10
+奥莉维雅	ao'li'wei'ya	10
+尤里斯	you'li'si	29
+摩登男女	mo'deng'nan'nv	10
+日本全国	ri'ben'quan'guo	10
+玛莉亚	ma'li'ya	43
+紫罗兰永恒花园	zi'luo'lan'yong'heng'hua'yuan	10
+罗兰	luo'lan	2025
+罗德希	luo'de'xi	10
+艾柏塔	ai'bai'ta	10
+路卡	lu'qia	842

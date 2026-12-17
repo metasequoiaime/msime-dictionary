@@ -1,0 +1,57 @@
+# msime pinyin-next pack: 日常
+# source: 中文维基百科条目「日常」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+上星	shang'xing	197
+东云名乃	dong'yun'ming'nai	10
+中之条先生	zhong'zhi'tiao'xian'sheng	10
+中之条刚	zhong'zhi'tiao'gang	10
+中村加奈	zhong'cun'jia'nai	10
+乌鸦	wu'ya	3884
+关口茱丽叶	guan'kou'zhu'li'ye	10
+兵队	bing'dui	10
+剧中歌	ju'zhong'ge	10
+副教练	fu'jiao'lian	13
+北山修	bei'shan'xiu	10
+北橘村	bei'ju'cun	10
+南橘村	nan'ju'cun	10
+博士	bo'shi	69884
+原版	yuan'ban	15213
+参谋	can'mou	2189
+和尚	he'shang	7052
+土门仁	tu'men'ren	10
+坂本町	ban'ben'ting	10
+大工健三郎	da'gong'jian'san'lang	10
+安中榛名	an'zhong'zhen'ming	10
+富冈老师	fu'gang'lao'shi	10
+小巴蒂	xiao'ba'di	10
+小木	xiao'mu	301
+小米	xiao'mi	56347
+小菲	xiao'fei	92
+巴蒂	ba'di	1064
+御付	yu'fu	10
+旁白	pang'bai	4814
+樱井泉	ying'jing'quan	10
+樱井诚	ying'jing'cheng	10
+水上麻衣	shui'shang'ma'yi	10
+清志	qing'zhi	10
+玉村	yu'cun	10
+田中	tian'zhong	1667
+相生祐子	xiang'sheng'you'zi	10
+祐子母	you'zi'mu	10
+立花美星	li'hua'mei'xing	10
+立花美里	li'hua'mei'li	10
+笹原幸治郎	ti'yuan'xing'zhi'lang	10
+绅士	shen'shi	3428
+老太婆	lao'tai'po	1441
+能说话的项圈	neng'shuo'hua'de'xiang'quan	10
+设乐君子	she'le'jun'zi	10
+赤城老师	chi'cheng'lao'shi	10
+道尔夫	dao'er'fu	10
+长野原佳乃	chang'ye'yuan'jia'nai	10
+长野原美绪	chang'ye'yuan'mei'xu	10
+队长	dui'zhang	18008
+阪本先生	ban'ben'xian'sheng	10
+阿尔贝鲁国王	a'er'bei'lu'guo'wang	10
+高崎学	gao'qi'xue	10
+鹈饲真美	ti'si'zhen'mei	10

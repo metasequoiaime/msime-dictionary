@@ -1,0 +1,54 @@
+# msime pinyin-next pack: 来自深渊
+# source: 中文维基百科条目「來自深淵」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+亚加波卡	ya'jia'bo'ka	10
+亚塔拉马尔	ya'ta'la'ma'er	10
+伊利姆	yi'li'mu	10
+单行本	dan'xing'ben	1510
+卡布伦	ka'bu'lun	10
+卧地	wo'di	480
+史铼乔	shi'lai'qiao	10
+吉路欧	ji'lu'ou	10
+咿噜缪咿	yi'lu'mou'yi	10
+哈伯路克	ha'bo'lu'ke	10
+大云霞	da'yun'xia	10
+奈奈祈	nai'nai'qi	10
+奎拉	kui'la	10
+奥森	ao'sen	10
+姆基	mu'ji	10
+娜娜奇	na'na'qi	1
+媞帕丝特	shi'pa'si'te	10
+尼夏可拉	ni'xia'ke'la	10
+巫女	wu'nv	1017
+布耶可	bu'ye'ke	10
+布耶洛耶尔可	bu'ye'luo'ye'er'ke	10
+帕可芽	pa'ke'ya	10
+席奇	xi'qi	10
+彭多尔多	peng'duo'er'duo	10
+德卡	de'ka	10
+拉菲	la'fei	1557
+普鲁修卡	pu'lu'xiu'ka	10
+来自深渊	lai'zi'shen'yuan	1
+格莱瓦利	ge'lai'wa'li	10
+梅喵	mei'miao	10
+欧兰	ou'lan	10
+法普妲	fa'pu'da	10
+波里幽	bo'li'you	10
+玛其卡恰	ma'qi'ka'qia	10
+瓦兹强	wa'zi'qiang	10
+瓦格纳	wa'ge'na	2996
+祈手	qi'shou	10
+第一期	di'yi'qi	3762
+第二期	di'er'qi	2025
+米欧	mi'ou	10
+米蒂	mi'di	10
+纳德	na'de	1
+芙拉帕姆	fu'la'pa'mu	10
+莉可	li'ke	10
+莱萨	lai'sa	10
+裘伊	qiu'yi	10
+贝拉芙	bei'la'fu	10
+酋洛依摩	qiu'luo'yi'mo	10
+雷格	lei'ge	77
+马鲁鲁克	ma'lu'lu'ke	10

@@ -1,0 +1,34 @@
+# msime pinyin-next pack: 广告学
+# source: 教育部《普通高等学校本科专业目录（2026年）》0503 新闻传播学类 的专业「广告学」（专业代码 050303）；词条取自中文维基百科分类 Category:广告学 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+互联网媒体	hu'lian'wang'mei'ti	10
+促销活动	cu'xiao'huo'dong	1984
+分类广告	fen'lei'guang'gao	28
+半版广告	ban'ban'guang'gao	10
+原生广告	yuan'sheng'guang'gao	10
+国际广告	guo'ji'guang'gao	1
+展示频率上限	zhan'shi'pin'lv'shang'xian	10
+市场调研	shi'chang'diao'yan	1997
+广告	guang'gao	113473
+广告史	guang'gao'shi	10
+广告学	guang'gao'xue	816
+广告心理学	guang'gao'xin'li'xue	10
+广告策划	guang'gao'ce'hua	267
+广告讯息诉求	guang'gao'xun'xi'su'qiu	10
+广告设计	guang'gao'she'ji	550
+户外媒体	hu'wai'mei'ti	38
+户外广告机	hu'wai'guang'gao'ji	10
+报眉广告	bao'mei'guang'gao	10
+报纸媒体	bao'zhi'mei'ti	580
+报花	bao'hua	10
+拟定广告策略	ni'ding'guang'gao'ce'lve	10
+整版广告	zheng'ban'guang'gao	536
+杂志媒体	za'zhi'mei'ti	10
+电台媒体	dian'tai'mei'ti	10
+电视媒体	dian'shi'mei'ti	352
+线下广告	xian'xia'guang'gao	10
+网络广告	wang'luo'guang'gao	471
+行销学	xing'xiao'xue	10
+通栏广告	tong'lan'guang'gao	25

@@ -1,0 +1,10 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》医学 / 1009 法医学类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+医学	yi'xue	24988
+法医口腔学	fa'yi'kou'qiang'xue	10
+法医学	fa'yi'xue	424
+法医学类	fa'yi'xue'lei	10
+法医昆虫学	fa'yi'kun'chong'xue	10
+法医毒理学	fa'yi'du'li'xue	1

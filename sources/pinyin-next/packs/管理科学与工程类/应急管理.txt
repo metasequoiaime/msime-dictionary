@@ -1,0 +1,46 @@
+# msime pinyin-next pack: 应急管理
+# source: 教育部《普通高等学校本科专业目录（2026年）》1201 管理科学与工程类 的专业「应急管理」（专业代码 120111T）；词条取自中文维基百科分类 Category:应急管理 及其子分类的条目标题，以及 管理学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+事故管理	shi'gu'guan'li	10
+人员落海警示系统	ren'yuan'luo'hai'jing'shi'xi'tong	10
+人道主义	ren'dao'zhu'yi	1623
+人道主义危机	ren'dao'zhu'yi'wei'ji	10
+人道干涉	ren'dao'gan'she	10
+全球华人大游行	quan'qiu'hua'ren'da'you'xing	10
+分区防疫	fen'qu'fang'yi	10
+化生放核防御	hua'sheng'fang'he'fang'yu	10
+博爱精神	bo'ai'jing'shen	10
+危害	wei'hai	16127
+和平建设	he'ping'jian'she	10
+圣诞空投行动	sheng'dan'kong'tou'xing'dong	10
+外援	wai'yuan	3646
+大量伤患事件	da'liang'shang'huan'shi'jian	10
+天灾	tian'zai	3203
+应急指挥部	ying'ji'zhi'hui'bu	10
+应急管理	ying'ji'guan'li	72
+应急计划	ying'ji'ji'hua	1
+快桅阿拉巴马号劫持案	kuai'wei'a'la'ba'ma'hao'jie'chi'an	10
+救生员	jiu'sheng'yuan	267
+救生圈	jiu'sheng'quan	257
+救生衣	jiu'sheng'yi	396
+日常携带品	ri'chang'xie'dai'pin	10
+最后手段之信	zui'hou'shou'duan'zhi'xin	10
+极值理论	ji'zhi'li'lun	10
+正常化偏误	zheng'chang'hua'pian'wu	10
+民主歌声献中华	min'zhu'ge'sheng'xian'zhong'hua	10
+民事防护	min'shi'fang'hu	10
+气爆	qi'bao	332
+海上人命安全公约	hai'shang'ren'ming'an'quan'gong'yue	10
+消防厅	xiao'fang'ting	9
+消防演习	xiao'fang'yan'xi	35
+珍岛犬警报	zhen'dao'quan'jing'bao	10
+紧急情况	jin'ji'qing'kuang	1077
+紧急疏散	jin'ji'shu'san	47
+网络战	wang'luo'zhan	60
+考伊当	kao'yi'dang	10
+营养不良	ying'yang'bu'liang	2839
+营运持续计划	ying'yun'chi'xu'ji'hua	10
+野火	ye'huo	835
+露宿者	lu'su'zhe	248

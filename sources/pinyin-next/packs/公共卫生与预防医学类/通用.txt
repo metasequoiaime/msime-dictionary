@@ -1,0 +1,37 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》医学 / 1004 公共卫生与预防医学类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+世界卫生组织总干事	shi'jie'wei'sheng'zu'zhi'zong'gan'shi	10
+健康促进	jian'kang'cu'jin	75
+健康工人偏差	jian'kang'gong'ren'pian'cha	10
+健康教育	jian'kang'jiao'yu	298
+健康的社会决定因素	jian'kang'de'she'hui'jue'ding'yin'su	10
+健康管理系统	jian'kang'guan'li'xi'tong	1
+全球卫生安全指数	quan'qiu'wei'sheng'an'quan'zhi'shu	10
+公共卫生	gong'gong'wei'sheng	1181
+公共卫生与预防医学类	gong'gong'wei'sheng'yu'yu'fang'yi'xue'lei	10
+公共卫生博士	gong'gong'wei'sheng'bo'shi	10
+公共卫生法	gong'gong'wei'sheng'fa	10
+兽医学	shou'yi'xue	405
+医学	yi'xue	24988
+医学社会学	yi'xue'she'hui'xue	10
+卫生假说	wei'sheng'jia'shuo	10
+卫生政策	wei'sheng'zheng'ce	10
+同一健康	tong'yi'jian'kang	10
+妨害国境卫生检疫罪	fang'hai'guo'jing'wei'sheng'jian'yi'zui	10
+急诊医学	ji'zhen'yi'xue	41
+性医学	xing'yi'xue	6
+替代医学	ti'dai'yi'xue	10
+核医学	he'yi'xue	220
+环境健康	huan'jing'jian'kang	756
+生活方式医学	sheng'huo'fang'shi'yi'xue	10
+生物医学	sheng'wu'yi'xue	1507
+生物医学工程	sheng'wu'yi'xue'gong'cheng	1
+电磁辐射对健康的危害	dian'ci'fu'she'dui'jian'kang'de'wei'hai	10
+社区卫生	she'qu'wei'sheng	72
+社区卫生中心	she'qu'wei'sheng'zhong'xin	10
+职业安全健康	zhi'ye'an'quan'jian'kang	10
+赛马会健康一体化大楼	sai'ma'hui'jian'kang'yi'ti'hua'da'lou	10
+运动医学	yun'dong'yi'xue	575
+预防医学	yu'fang'yi'xue	820

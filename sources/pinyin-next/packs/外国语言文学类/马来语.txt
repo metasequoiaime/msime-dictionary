@@ -1,0 +1,55 @@
+# msime pinyin-next pack: 马来语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「马来语」（专业代码 050217）；词条取自中文维基百科分类 Category:马来语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中部马来语	zhong'bu'ma'lai'yu	10
+丹那美拉	dan'na'mei'la	10
+仁崇字母	ren'chong'zi'mu	10
+佛朗机	fo'lang'ji	257
+佩卡尔语	pei'ka'er'yu	10
+卡维文	ka'wei'wen	10
+双唇浊爆发音	shuang'chun'zhuo'bao'fa'yin	10
+双唇清爆发音	shuang'chun'qing'bao'fa'yin	10
+古邦马来语	gu'bang'ma'lai'yu	10
+吉兰丹马来语方言	ji'lan'dan'ma'lai'yu'fang'yan	10
+唇齿浊擦音	chun'chi'zhuo'ca'yin	10
+唇齿清擦音	chun'chi'qing'ca'yin	10
+喉清擦音	hou'qing'ca'yin	4
+喉爆发音	hou'bao'fa'yin	10
+国家语文出版局	guo'jia'yu'wen'chu'ban'ju	10
+国际马来语理事会	guo'ji'ma'lai'yu'li'shi'hui	10
+圣诞岛	sheng'dan'dao	323
+官僚	guan'liao	4999
+小舌浊爆发音	xiao'she'zhuo'bao'fa'yin	10
+小舌清爆发音	xiao'she'qing'bao'fa'yin	10
+峇峇马来语	ba'ba'ma'lai'yu	10
+峇里马来语	ba'li'ma'lai'yu	10
+巫金	wu'jin	10
+巴刹	ba'sha	10
+巴占马来语	ba'zhan'ma'lai'yu	10
+帕拉瓦文	pa'la'wa'wen	10
+廖内省	liao'nei'xing	446
+廖内语	liao'nei'yu	10
+戈拉普语	ge'la'pu'yu	10
+拉让文	la'rang'wen	10
+拼音	pin'yin	5514
+教育和文化部	jiao'yu'he'wen'hua'bu	10
+文印马语言理事会	wen'yin'ma'yu'yan'li'shi'hui	10
+文莱	wen'lai	273
+文莱语言	wen'lai'yu'yan	10
+斯里兰卡马来语	si'li'lan'ka'ma'lai'yu	10
+新加坡华语	xin'jia'po'hua'yu	10
+新加坡马来语	xin'jia'po'ma'lai'yu	10
+日语和马来语的关系	ri'yu'he'ma'lai'yu'de'guan'xi	10
+每日新闻	mei'ri'xin'wen	210
+汶莱马来语	wen'lai'ma'lai'yu	10
+薛宝玉	xue'bao'yu	10
+邦加马来语	bang'jia'ma'lai'yu	10
+邦萨摩洛共和国	bang'sa'mo'luo'gong'he'guo	10
+阳光日报	yang'guang'ri'bao	10
+马来西亚前锋报	ma'lai'xi'ya'qian'feng'bao	10
+马来西亚马来语	ma'lai'xi'ya'ma'lai'yu	10
+马来语	ma'lai'yu	236
+马来语克里奥尔语	ma'lai'yu'ke'li'ao'er'yu	10
+马来语字母	ma'lai'yu'zi'mu	10

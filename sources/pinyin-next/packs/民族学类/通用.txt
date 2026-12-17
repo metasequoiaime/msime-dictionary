@@ -1,0 +1,18 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》法学 / 0304 民族学类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+农耕民族	nong'geng'min'zu	639
+台湾民族	tai'wan'min'zu	10
+国立民族学博物馆	guo'li'min'zu'xue'bo'wu'guan	10
+民族主义历史	min'zu'zhu'yi'li'shi	10
+民族历史学	min'zu'li'shi'xue	10
+民族史	min'zu'shi	154
+民族学方法论	min'zu'xue'fang'fa'lun	10
+民族学类	min'zu'xue'lei	10
+民族宗教	min'zu'zong'jiao	107
+民族建构	min'zu'jian'gou	10
+民族植物学	min'zu'zhi'wu'xue	10
+民族音乐学	min'zu'yin'yue'xue	10
+法学	fa'xue	28907
+网路民族志	wang'lu'min'zu'zhi	10

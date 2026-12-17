@@ -1,0 +1,21 @@
+# msime pinyin-next pack: 缘之空
+# source: 中文维基百科条目「缘之空」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中国卓郎	zhong'guo'zhuo'lang	212
+中里亮平	zhong'li'liang'ping	10
+乃木坂初佳	nai'mu'ban'chu'jia	10
+仓永梢	cang'yong'shao	10
+伊福部八寻	yi'fu'bu'ba'xun	10
+依媛奈绪	yi'yuan'nai'xu	10
+后野祭	hou'ye'ji	10
+天乙准花	tian'yi'zhun'hua	10
+天女目瑛	tian'nv'mu'ying	10
+市川淳	shi'chuan'chun	10
+战术魔法士	zhan'shu'mo'fa'shi	10
+春奈有美	chun'nai'you'mei	10
+春日野悠	chun'ri'ye'you	10
+春日野穹	chun'ri'ye'qiong	320
+水风天	shui'feng'tian	10
+渚一叶	zhu'yi'ye	10
+缘之空	yuan'zhi'kong	78

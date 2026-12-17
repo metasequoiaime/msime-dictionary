@@ -1,0 +1,47 @@
+# msime pinyin-next pack: 碧蓝之海
+# source: 中文维基百科条目「GRANDBLUE 碧藍之海」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+东干也	dong'gan'ye	10
+乙矢尚海	yi'shi'shang'hai	10
+今村耕平	jin'cun'geng'ping	10
+公式精选集	gong'shi'jing'xuan'ji	10
+凯莉娜	kai'li'na	10
+北原伊织	bei'yuan'yi'zhi	10
+北原先生	bei'yuan'xian'sheng	10
+北原太太	bei'yuan'tai'tai	10
+北原琹	bei'yuan'qin	10
+古手川千纱	gu'shou'chuan'qian'sha	10
+古手川奈奈华	gu'shou'chuan'nai'nai'hua	10
+古手川登志夫	gu'shou'chuan'deng'zhi'fu	10
+古手川纱耶华	gu'shou'chuan'sha'ye'hua	10
+右代宫	you'dai'gong	10
+吉原爱菜	ji'yuan'ai'cai	10
+大桥理惠	da'qiao'li'hui	10
+安藤	an'teng	10
+安西久司	an'xi'jiu'si	10
+寿龙次郎	shou'long'ci'lang	10
+山本真一郎	shan'ben'zhen'yi'lang	10
+工藤会长	gong'teng'hui'zhang	10
+御手洗优	yu'shou'xi'you	10
+时田信治	shi'tian'xin'zhi	10
+村中百合香	cun'zhong'bai'he'xiang	10
+林雪子	lin'xue'zi	10
+横手武雄	heng'shou'wu'xiong	10
+毒岛樱子	du'dao'ying'zi	10
+水树夏夜	shui'shu'xia'ye	10
+池越勇一	chi'yue'yong'yi	10
+滨冈梓	bin'gang'zi	10
+由纪	you'ji	10
+白川教授	bai'chuan'jiao'shou	10
+真纪	zhen'ji	10
+神尾清子	shen'wei'qing'zi	10
+约翰	yue'han	13012
+菜摘	cai'zhai	10
+藤原健太	teng'yuan'jian'tai	10
+野岛元	ye'dao'yuan	10
+铃木恵子	ling'mu'hui'zi	10
+领班	ling'ban	766
+餐厅老板	can'ting'lao'ban	819
+饭田可奈子	fan'tian'ke'nai'zi	10
+高桥蓝那	gao'qiao'lan'na	10

@@ -1,0 +1,39 @@
+# msime pinyin-next pack: 白色相簿2
+# source: 中文维基百科条目「白色相簿2」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+一杉佳澄	yi'shan'jia'cheng	10
+三宅章介	san'zhai'zhang'jie	10
+三户耕三	san'hu'geng'san	10
+上原	shang'yuan	10
+下川直哉	xia'chuan'zhi'zai	10
+中上和英	zhong'shang'he'ying	10
+中川和美	zhong'chuan'he'mei	10
+中村毅	zhong'cun'yi	10
+伊东久美子	yi'dong'jiu'mei'zi	10
+传颂之物	chuan'song'zhi'wu	1
+佐藤	zuo'teng	1218
+元田惠美	yuan'tian'hui'mei	10
+创星大天使	chuang'xing'da'tian'shi	10
+剧中曲	ju'zhong'qu	10
+卡里古拉	ka'li'gu'la	10
+原田宇陀児	yuan'tian'yu'tuo'er	10
+友近浩树	you'jin'hao'shu	10
+吉田	ji'tian	1061
+园田亚子	yuan'tian'ya'zi	10
+基因攻防战	ji'yin'gong'fang'zhan	10
+多数欠	duo'shu'qian	10
+工藤美代子	gong'teng'mei'dai'zi	10
+序章	xu'zhang	1369
+最终章	zui'zhong'zhang	868
+木崎	mu'qi	10
+本田	ben'tian	7602
+松冈	song'gang	84
+柳原朋	liu'yuan'peng	10
+清水小百合	qing'shui'xiao'bai'he	10
+滨田	bin'tian	922
+矢田美穗子	shi'tian'mei'sui'zi	10
+终章	zhong'zhang	850
+铃木	ling'mu	2948
+雨宫佐和子	yu'gong'zuo'he'zi	10
+高柳宪正	gao'liu'xian'zheng	10

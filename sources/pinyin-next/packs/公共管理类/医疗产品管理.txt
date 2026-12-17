@@ -1,0 +1,16 @@
+# msime pinyin-next pack: 医疗产品管理
+# source: 教育部《普通高等学校本科专业目录（2026年）》1204 公共管理类 的专业「医疗产品管理」（专业代码 120412T）；词条取自中文维基百科分类 Category:医疗产品管理 及其子分类的条目标题，以及 管理学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+产品层次	chan'pin'ceng'ci	10
+产品差异化	chan'pin'cha'yi'hua	10
+产品战略	chan'pin'zhan'lve	742
+产品样本	chan'pin'yang'ben	396
+产品生命周期管理	chan'pin'sheng'ming'zhou'qi'guan'li	10
+产品组合决策	chan'pin'zu'he'jue'ce	10
+产品经理	chan'pin'jing'li	71507
+产品陈列室	chan'pin'chen'lie'shi	10
+医疗产品管理	yi'liao'chan'pin'guan'li	10
+医疗领域的人工智能	yi'liao'ling'yu'de'ren'gong'zhi'neng	10
+拳头产品	quan'tou'chan'pin	641

@@ -1,0 +1,26 @@
+# msime pinyin-next pack: 互联网金融
+# source: 教育部《普通高等学校本科专业目录（2026年）》0203 金融学类 的专业「互联网金融」（专业代码 020309T）；词条取自中文维基百科分类 Category:互联网金融 及其子分类的条目标题，以及 经济学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+一触即通电子钱包	yi'chu'ji'tong'dian'zi'qian'bao	10
+云闪付	yun'shan'fu	540
+互联网安全	hu'lian'wang'an'quan	1
+互联网金融	hu'lian'wang'jin'rong	1
+互联网金融骗局	hu'lian'wang'jin'rong'pian'ju	10
+华为支付	hua'wei'zhi'fu	10
+小米支付	xiao'mi'zhi'fu	10
+度小满支付	du'xiao'man'zhi'fu	10
+微信支付	wei'xin'zhi'fu	3281
+数位货币	shu'wei'huo'bi	10
+数字人民币	shu'zi'ren'min'bi	10
+数码港元	shu'ma'gang'yuan	10
+电子支付	dian'zi'zhi'fu	973
+网络借贷	wang'luo'jie'dai	220
+网联	wang'lian	414
+聚易用	ju'yi'yong	10
+虚拟货币	xu'ni'huo'bi	1941
+街口支付	jie'kou'zhi'fu	10
+财付通	cai'fu'tong	1215
+转数快	zhuan'shu'kuai	10
+银联钱包	yin'lian'qian'bao	10

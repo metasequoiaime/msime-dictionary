@@ -1,0 +1,36 @@
+# msime pinyin-next pack: 狼的孩子雨和雪
+# source: 中文维基百科条目「狼的孩子雨和雪」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+三笠修	san'li'xiu	10
+上条安里	shang'tiao'an'li	10
+中村正	zhong'cun'zheng	164
+乙女新党	yi'nv'xin'dang	10
+五彩缤纷	wu'cai'bin'fen	575
+井上伸一郎	jing'shang'shen'yi'lang	10
+井上肇	jing'shang'zhao	10
+今野康之	jin'ye'kang'zhi	10
+伊藤卓哉	yi'teng'zhuo'zai	10
+伊贺大介	yi'he'da'jie	10
+其他书籍	qi'ta'shu'ji	10
+冰雪奇缘	bing'xue'qi'yuan	1630
+加部亚门	jia'bu'ya'men	10
+勇敢传说	yong'gan'chuan'shuo	1
+北原京子	bei'yuan'jing'zi	10
+吉田广明	ji'tian'guang'ming	10
+土肥太太	tu'fei'tai'tai	10
+城朋子	cheng'peng'zi	10
+堀田太太	ku'tian'tai'tai	10
+堀部亮	ku'bu'liang	10
+增田悟司	zeng'tian'wu'si	10
+大野广司	da'ye'guang'si	10
+大野百花	da'ye'bai'hua	10
+天童	tian'tong	656
+山冈	shan'gang	261
+狼的孩子雨和雪	lang'de'hai'zi'yu'he'xue	1
+田边老师	tian'bian'lao'shi	10
+细川	xi'chuan	954
+草平的母亲	cao'ping'de'mu'qin	10
+藤井草平	teng'jing'cao'ping	10
+韮崎	jiu'qi	10
+韮崎太太	jiu'qi'tai'tai	10

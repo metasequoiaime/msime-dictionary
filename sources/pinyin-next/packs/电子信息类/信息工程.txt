@@ -1,0 +1,17 @@
+# msime pinyin-next pack: 信息工程
+# source: 教育部《普通高等学校本科专业目录（2026年）》0807 电子信息类 的专业「信息工程」（专业代码 080706）；词条取自中文维基百科分类 Category:信息工程 及其子分类的条目标题，以及 工学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+信息工程	xin'xi'gong'cheng	364
+台湾	tai'wan	2587
+工程	gong'cheng	41056
+数据库设计	shu'ju'ku'she'ji	1
+数据模型	shu'ju'mo'xing	1702
+智能系统	zhi'neng'xi'tong	634
+电脑科学	dian'nao'ke'xue	765
+知识工程	zhi'shi'gong'cheng	41
+资讯	zi'xun	9225
+资讯工程学系	zi'xun'gong'cheng'xue'xi	10
+资讯工程平台	zi'xun'gong'cheng'ping'tai	10
+资讯工程应用	zi'xun'gong'cheng'ying'yong	10

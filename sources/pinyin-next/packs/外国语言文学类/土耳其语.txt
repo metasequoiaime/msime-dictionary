@@ -1,0 +1,31 @@
+# msime pinyin-next pack: 土耳其语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「土耳其语」（专业代码 050235）；词条取自中文维基百科分类 Category:土耳其语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+乌孜别克	wu'zi'bie'ke	1
+互补分布	hu'bu'fen'bu	10
+使动	shi'dong	77
+关系句	guan'xi'ju	10
+卡拉曼利土耳其语	ka'la'man'li'tu'er'qi'yu	10
+卡拉曼里语	ka'la'man'li'yu	10
+古安纳托利亚土耳其语	gu'an'na'tuo'li'ya'tu'er'qi'yu	10
+名物化	ming'wu'hua	10
+名词类别	ming'ci'lei'bie	10
+土耳其语	tu'er'qi'yu	1
+土耳其语文法	tu'er'qi'yu'wen'fa	10
+土耳其语正字法	tu'er'qi'yu'zheng'zi'fa	10
+土耳其语盲文	tu'er'qi'yu'mang'wen	10
+土耳其语系词	tu'er'qi'yu'xi'ci	10
+土耳其语词汇	tu'er'qi'yu'ci'hui	10
+土耳其语语法	tu'er'qi'yu'yu'fa	10
+土耳其语音系	tu'er'qi'yu'yin'xi	10
+塞浦路斯土耳其语	sai'pu'lu'si'tu'er'qi'yu	10
+尊称	zun'cheng	2069
+材料补语	cai'liao'bu'yu	10
+胶著语	jiao'zhu'yu	10
+被动	bei'dong	20036
+鄂图曼土耳其语	e'tu'man'tu'er'qi'yu	10
+鄂图曼土耳其语字母	e'tu'man'tu'er'qi'yu'zi'mu	10
+鄂图曼帝国	e'tu'man'di'guo	10
+黏著法构词	nian'zhu'fa'gou'ci	10

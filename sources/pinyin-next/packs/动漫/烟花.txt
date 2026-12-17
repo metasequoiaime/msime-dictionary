@@ -1,0 +1,23 @@
+# msime pinyin-next pack: 烟花
+# source: 中文维基百科条目「烟火」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中国大陆烟火政策	zhong'guo'da'lu'yan'huo'zheng'ce	10
+冷烟火	leng'yan'huo	10
+国庆烟火	guo'qing'yan'huo	10
+大江户火箭	da'jiang'hu'huo'jian	10
+手持电光花	shou'chi'dian'guang'hua	10
+手筒花火	shou'tong'hua'huo	10
+拉炮	la'pao	10
+摔炮	shuai'pao	490
+新兴堂香铺爆炸案	xin'xing'tang'xiang'pu'bao'zha'an	10
+梦之水滴与星之花	meng'zhi'shui'di'yu'xing'zhi'hua	10
+沈阳万鑫大厦火灾	shen'yang'wan'xin'da'sha'huo'zai	10
+浏阳花炮	liu'yang'hua'pao	10
+烟火	yan'huo	2459
+烟花	yan'hua	14133
+烟花葬	yan'hua'zang	10
+玉屋	yu'wu	10
+皇家烟火	huang'jia'yan'huo	10
+礼花弹	li'hua'dan	16
+窜天猴	cuan'tian'hou	576

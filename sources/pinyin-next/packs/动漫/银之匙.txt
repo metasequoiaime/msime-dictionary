@@ -1,0 +1,55 @@
+# msime pinyin-next pack: 银之匙
+# source: 中文维基百科条目「银之匙 Silver Spoon」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+上岛龙兵	shang'dao'long'bing	10
+中岛美雪	zhong'dao'mei'xue	779
+中村裕树	zhong'cun'yu'shu	10
+丰西美香	feng'xi'mei'xiang	10
+今野康之	jin'ye'kang'zhi	10
+仲今强	zhong'jin'qiang	10
+何宝珊	he'bao'shan	10
+依田勉	yi'tian'mian	10
+八千代彻也	ba'qian'dai'che'ye	10
+八轩勇吾	ba'xuan'yong'wu	243
+八轩慎吾	ba'xuan'shen'wu	10
+八轩数正	ba'xuan'shu'zheng	10
+八轩美沙子	ba'xuan'mei'sha'zi	10
+八轩麦	ba'xuan'mai	10
+别府太郎	bie'fu'tai'lang	10
+副部长	fu'bu'zhang	898
+医生	yi'sheng	140079
+南九条菖蒲	nan'jiu'tiao'chang'pu	10
+台湾	tai'wan	2587
+吉野真由美	ji'ye'zhen'you'mei	10
+圆山登	yuan'shan'deng	10
+大川进英	da'chuan'jin'ying	10
+富士一子	fu'shi'yi'zi	10
+常盘惠次	chang'pan'hui'ci	10
+御影亚纪	yu'ying'ya'ji	10
+御影优志	yu'ying'you'zhi	10
+御影大作	yu'ying'da'zuo	10
+御影志乃	yu'ying'zhi'nai	10
+御影政子	yu'ying'zheng'zi	10
+御影沙都	yu'ying'sha'dou	10
+御影牧场	yu'ying'mu'chang	10
+御影豪志	yu'ying'hao'zhi	10
+惠比寿号	hui'bi'shou'hao	10
+木野广行	mu'ye'guang'xing	10
+樱木义久	ying'mu'yi'jiu	10
+猪肉饭	zhu'rou'fan	572
+白石	bai'shi	546
+相川进之介	xiang'chuan'jin'zhi'jie	10
+稻田多摩子	dao'tian'duo'mo'zi	10
+稻田家的母亲	dao'tian'jia'de'mu'qin	10
+稻田家的父亲	dao'tian'jia'de'fu'qin	10
+稻田真一郎	dao'tian'zhen'yi'lang	10
+荣真奈美	rong'zhen'nai'mei	10
+西川一	xi'chuan'yi	10
+轰刚	hong'gang	10
+都子号	dou'zi'hao	10
+马伦号	ma'lun'hao	10
+驹场一郎	ju'chang'yi'lang	10
+驹场牧场	ju'chang'mu'chang	10
+驹场菜实	ju'chang'cai'shi	10
+黑王号	hei'wang'hao	10

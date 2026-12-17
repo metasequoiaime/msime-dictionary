@@ -1,0 +1,35 @@
+# msime pinyin-next pack: 匈牙利语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「匈牙利语」（专业代码 050237）；词条取自中文维基百科分类 Category:匈牙利语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+从格	cong'ge	10
+分格	fen'ge	728
+动词变位	dong'ci'bian'wei	670
+匈牙利人名	xiong'ya'li'ren'ming	10
+匈牙利语	xiong'ya'li'yu	179
+匈牙利语字母	xiong'ya'li'yu'zi'mu	10
+匈牙利语方言	xiong'ya'li'yu'fang'yan	10
+匈牙利语语法	xiong'ya'li'yu'yu'fa	10
+协同格	xie'tong'ge	10
+卡尔帕蒂	ka'er'pa'di	10
+古匈牙利字母	gu'xiong'ya'li'zi'mu	10
+在内格	zai'nei'ge	10
+塞凯伊地	sai'kai'yi'di	10
+多瑙斯特雷达区	duo'nao'si'te'lei'da'qu	10
+大日特尼岛	da'ri'te'ni'dao	10
+宝宁	bao'ning	10
+布尔根兰州	bu'er'gen'lan'zhou	10
+时分格	shi'fen'ge	10
+普雷克穆列	pu'lei'ke'mu'lie	10
+波亚克	bo'ya'ke	2
+特兰西瓦尼亚	te'lan'xi'wa'ni'ya	10
+科奇什	ke'qi'shen	10
+科马尔诺区	ke'ma'er'nuo'qu	10
+蓝胡子公爵的城堡	lan'hu'zi'gong'jue'de'cheng'bao	10
+词缀	ci'zhui	1730
+贝雷霍韦区	bei'lei'huo'wei'qu	10
+霍瓦斯	huo'wa'si	10
+马扎尔化	ma'zha'er'hua	10
+鲍姆加特纳	bao'mu'jia'te'na	10
+齿颤音	chi'chan'yin	10

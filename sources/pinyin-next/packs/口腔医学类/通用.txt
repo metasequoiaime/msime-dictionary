@@ -1,0 +1,45 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》医学 / 1003 口腔医学类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中兽医学	zhong'shou'yi'xue	10
+中医学	zhong'yi'xue	1174
+中医学史	zhong'yi'xue'shi	10
+中医学系	zhong'yi'xue'xi	10
+中国医学大辞典	zhong'guo'yi'xue'da'ci'dian	10
+临床医学	lin'chuang'yi'xue	2713
+兽医学	shou'yi'xue	405
+兽医学系	shou'yi'xue'xi	10
+医学	yi'xue	24988
+医学信息学	yi'xue'xin'xi'xue	10
+医学光声成像	yi'xue'guang'sheng'cheng'xiang	10
+医学寄生虫学	yi'xue'ji'sheng'chong'xue	10
+医学影像	yi'xue'ying'xiang	738
+医学检验官	yi'xue'jian'yan'guan	10
+医学社会学	yi'xue'she'hui'xue	10
+医学统计学	yi'xue'tong'ji'xue	1
+医学翻译	yi'xue'fan'yi	486
+医学超声检查	yi'xue'chao'sheng'jian'cha	10
+反精神医学	fan'jing'shen'yi'xue	10
+口腔	kou'qiang	13744
+口腔医学类	kou'qiang'yi'xue'lei	10
+口腔黏膜吸收	kou'qiang'nian'mo'xi'shou	10
+司法精神医学	si'fa'jing'shen'yi'xue	10
+急诊医学	ji'zhen'yi'xue	41
+性医学	xing'yi'xue	6
+掌纹医学	zhang'wen'yi'xue	238
+替代医学	ti'dai'yi'xue	10
+核医学	he'yi'xue	220
+检验医学	jian'yan'yi'xue	1
+汉方医学	han'fang'yi'xue	410
+法医口腔学	fa'yi'kou'qiang'xue	10
+法医学	fa'yi'xue	424
+环境医学	huan'jing'yi'xue	13
+生活方式医学	sheng'huo'fang'shi'yi'xue	10
+生物医学	sheng'wu'yi'xue	1507
+生物医学信息学	sheng'wu'yi'xue'xin'xi'xue	10
+生物医学工程	sheng'wu'yi'xue'gong'cheng	1
+越南东医学	yue'nan'dong'yi'xue	10
+运动医学	yun'dong'yi'xue	575
+进化医学	jin'hua'yi'xue	10
+预防医学	yu'fang'yi'xue	820

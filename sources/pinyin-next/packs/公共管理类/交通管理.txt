@@ -1,0 +1,14 @@
+# msime pinyin-next pack: 交通管理
+# source: 教育部《普通高等学校本科专业目录（2026年）》1204 公共管理类 的专业「交通管理」（专业代码 120407T）；词条取自中文维基百科分类 Category:交通管理 及其子分类的条目标题，以及 管理学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+交通管理	jiao'tong'guan'li	214
+损害管制	sun'hai'guan'zhi	10
+海禁	hai'jin	345
+港务局	gang'wu'ju	82
+物流	wu'liu	14158
+航空器	hang'kong'qi	625
+船东	chuan'dong	898
+载具	zai'ju	169
+铁道机车车辆	tie'dao'ji'che'che'liang	10

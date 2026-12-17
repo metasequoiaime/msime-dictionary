@@ -1,0 +1,18 @@
+# msime pinyin-next pack: 智慧应急
+# source: 教育部《普通高等学校本科专业目录（2026年）》0829 安全科学与工程类 的专业「智慧应急」（专业代码 082905TK）；词条取自中文维基百科分类 Category:智慧应急 及其子分类的条目标题，以及 工学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+人工智慧基本法	ren'gong'zhi'hui'ji'ben'fa	10
+人工智慧拟人化	ren'gong'zhi'hui'ni'ren'hua	10
+人工智慧武器化	ren'gong'zhi'hui'wu'qi'hua	10
+人工智慧艺术	ren'gong'zhi'hui'yi'shu	10
+可解释人工智慧	ke'jie'shi'ren'gong'zhi'hui	10
+弱人工智慧	ruo'ren'gong'zhi'hui	1
+数学与人工智慧	shu'xue'yu'ren'gong'zhi'hui	10
+智慧型电表	zhi'hui'xing'dian'biao	10
+智慧应急	zhi'hui'ying'ji	230
+智慧数据	zhi'hui'shu'ju	423
+生成式人工智慧	sheng'cheng'shi'ren'gong'zhi'hui	10
+通用人工智慧	tong'yong'ren'gong'zhi'hui	10
+集体智慧	ji'ti'zhi'hui	295

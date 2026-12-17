@@ -1,0 +1,46 @@
+# msime pinyin-next pack: 生物质能源与材料
+# source: 教育部《普通高等学校本科专业目录（2026年）》0817 轻工类 的专业「生物质能源与材料」（专业代码 081706TK）；词条取自中文维基百科分类 Category:生物质能源与材料 及其子分类的条目标题，以及 工学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+一次能源	yi'ci'neng'yuan	69
+不可再生能源	bu'ke'zai'sheng'neng'yuan	10
+世界能源消耗量	shi'jie'neng'yuan'xiao'hao'liang	10
+低介电常数材料	di'jie'dian'chang'shu'cai'liao	10
+原材料	yuan'cai'liao	9957
+土木材料	tu'mu'cai'liao	10
+地工合成材料	di'gong'he'cheng'cai'liao	10
+增殖性材料	zeng'zhi'xing'cai'liao	10
+复合材料	fu'he'cai'liao	1112
+工程用水泥基复合材料	gong'cheng'yong'shui'ni'ji'fu'he'cai'liao	10
+拉胀材料	la'zhang'cai'liao	10
+晶体材料	jing'ti'cai'liao	513
+材料	cai'liao	120661
+材料专案	cai'liao'zhuan'an	10
+材料力学	cai'liao'li'xue	1193
+材料加工工程	cai'liao'jia'gong'gong'cheng	10
+材料化学	cai'liao'hua'xue	684
+材料硬度	cai'liao'ying'du	1
+材料科学	cai'liao'ke'xue	929
+材料科技史	cai'liao'ke'ji'shi	10
+材料表面工程	cai'liao'biao'mian'gong'cheng	10
+树脂基复合材料	shu'zhi'ji'fu'he'cai'liao	10
+热电材料	re'dian'cai'liao	459
+热界面材料	re'jie'mian'cai'liao	10
+生物质能源与材料	sheng'wu'zhi'neng'yuan'yu'cai'liao	10
+纳米材料	na'mi'cai'liao	480
+结构材料	jie'gou'cai'liao	154
+耐火材料	nai'huo'cai'liao	44
+能源	neng'yuan	13147
+能源催化剂	neng'yuan'cui'hua'ji	10
+能源外交	neng'yuan'wai'jiao	10
+能源审计	neng'yuan'shen'ji	68
+能源工程	neng'yuan'gong'cheng	10
+能源期货	neng'yuan'qi'huo	10
+能源科学	neng'yuan'ke'xue	1
+能源统计	neng'yuan'tong'ji	10
+自修复材料	zi'xiu'fu'cai'liao	10
+装饰材料	zhuang'shi'cai'liao	251
+辐射下的材料科学	fu'she'xia'de'cai'liao'ke'xue	10
+间歇性再生能源	jian'xie'xing'zai'sheng'neng'yuan	10
+高分子材料	gao'fen'zi'cai'liao	1

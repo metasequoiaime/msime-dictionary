@@ -1,0 +1,21 @@
+# msime pinyin-next pack: 拉脱维亚语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「拉脱维亚语」（专业代码 050252）；词条取自中文维基百科分类 Category:拉脱维亚语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+主祷文	zhu'dao'wen	41
+库尔塞尼基语	ku'er'sai'ni'ji'yu	10
+拉特加莱语	la'te'jia'lai'yu	10
+拉脱维亚行政区划	la'tuo'wei'ya'xing'zheng'qu'hua	10
+拉脱维亚语	la'tuo'wei'ya'yu	10
+拉脱维亚语变格	la'tuo'wei'ya'yu'bian'ge	10
+拉脱维亚语字母	la'tuo'wei'ya'yu'zi'mu	10
+拉脱维亚语正写法	la'tuo'wei'ya'yu'zheng'xie'fa	10
+拉脱维亚语正词法	la'tuo'wei'ya'yu'zheng'ci'fa	10
+拉脱维亚语盲文	la'tuo'wei'ya'yu'mang'wen	10
+拉脱维亚语语法	la'tuo'wei'ya'yu'yu'fa	10
+拉脱维亚语音系	la'tuo'wei'ya'yu'yin'xi	10
+科西斯克语	ke'xi'si'ke'yu	10
+舍费尔	she'fei'er	138
+逗号	dou'hao	1975
+长母音	zhang'mu'yin	10

@@ -1,0 +1,47 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》工学 / 0820 航空航天类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+人工智能	ren'gong'zhi'neng	31607
+人工智能代理	ren'gong'zhi'neng'dai'li	10
+人工智能伦理学	ren'gong'zhi'neng'lun'li'xue	10
+人工智能内容检测	ren'gong'zhi'neng'nei'rong'jian'ce	10
+人工智能加速器	ren'gong'zhi'neng'jia'su'qi	10
+人工智能史	ren'gong'zhi'neng'shi	10
+人工智能安全	ren'gong'zhi'neng'an'quan	10
+人工智能对齐	ren'gong'zhi'neng'dui'qi	10
+人工智能数据中心	ren'gong'zhi'neng'shu'ju'zhong'xin	10
+人工智能物联网	ren'gong'zhi'neng'wu'lian'wang	10
+人工智能的过度迎合	ren'gong'zhi'neng'de'guo'du'ying'he	10
+人工智能的进展	ren'gong'zhi'neng'de'jin'zhan	10
+具身智能	ju'shen'zhi'neng	4
+医疗领域的人工智能	yi'liao'ling'yu'de'ren'gong'zhi'neng	10
+可靠性工程	ke'kao'xing'gong'cheng	10
+合成智能	he'cheng'zhi'neng	10
+工业人工智能	gong'ye'ren'gong'zhi'neng	10
+工学	gong'xue	1840
+控制工程	kong'zhi'gong'cheng	383
+智能代理	zhi'neng'dai'li	19
+智能控制	zhi'neng'kong'zhi	499
+智能程序	zhi'neng'cheng'xu	774
+智能规划	zhi'neng'gui'hua	536
+智能运维	zhi'neng'yun'wei	129
+智能钞票废止系统	zhi'neng'chao'piao'fei'zhi'xi'tong	10
+最大动压逃逸飞行试验	zui'da'dong'ya'tao'yi'fei'xing'shi'yan	10
+机械制造	ji'xie'zhi'zao	512
+混合智能系统	hun'he'zhi'neng'xi'tong	10
+物理人工智能	wu'li'ren'gong'zhi'neng	10
+环境工程	huan'jing'gong'cheng	1922
+环境污染控制	huan'jing'wu'ran'kong'zhi	10
+环境科学	huan'jing'ke'xue	1008
+环境质量监测	huan'jing'zhi'liang'jian'ce	10
+环境质量评价	huan'jing'zhi'liang'ping'jia	1
+环球飞行	huan'qiu'fei'xing	57
+符号人工智能	fu'hao'ren'gong'zhi'neng	10
+系统发展生命周期	xi'tong'fa'zhan'sheng'ming'zhou'qi	10
+航空	hang'kong	6867
+航空航天	hang'kong'hang'tian	2390
+航空航天类	hang'kong'hang'tian'lei	10
+软体智能	ruan'ti'zhi'neng	10
+预应力智能张拉系统	yu'ying'li'zhi'neng'zhang'la'xi'tong	10
+飞行距离记录	fei'xing'ju'li'ji'lu	10

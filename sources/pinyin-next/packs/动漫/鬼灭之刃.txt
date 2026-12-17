@@ -1,0 +1,24 @@
+# msime pinyin-next pack: 鬼灭之刃
+# source: 中文维基百科条目「鬼滅之刃」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中国大陆书籍	zhong'guo'da'lu'shu'ji	10
+公式书	gong'shi'shu	185
+公式学习本	gong'shi'xue'xi'ben	10
+台湾书籍	tai'wan'shu'ji	10
+嘴平伊之助	zui'ping'yi'zhi'zhu	10
+我妻善逸	wo'qi'shan'yi	10
+日本书籍	ri'ben'shu'ji	10
+月历	yue'li	166
+灶门炭治郎	zao'men'tan'zhi'lang	10
+灶门炭治郎之歌	zao'men'tan'zhi'lang'zhi'ge	10
+灶门祢豆子	zao'men'mi'dou'zi	10
+画集	hua'ji	370
+童磨的双亲	tong'mo'de'shuang'qin	10
+红莲华	hong'lian'hua	300
+绘本	hui'ben	9634
+鬼灭之刃	gui'mie'zhi'ren	1
+鬼灭之刃刀匠村篇	gui'mie'zhi'ren'dao'jiang'cun'pian	10
+鬼灭之刃柱训练篇	gui'mie'zhi'ren'zhu'xun'lian'pian	10
+鬼灭之刃游郭篇	gui'mie'zhi'ren'you'guo'pian	10
+鬼舞辻无惨	gui'wu'shi'wu'can	10

@@ -1,0 +1,30 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》工学 / 0817 轻工类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+二轻工业	er'qing'gong'ye	10
+分子科学与工程	fen'zi'ke'xue'yu'gong'cheng	10
+合成生物学	he'cheng'sheng'wu'xue	10
+工学	gong'xue	1840
+异源生物学	yi'yuan'sheng'wu'xue	10
+时间生物学	shi'jian'sheng'wu'xue	10
+环境生物学	huan'jing'sheng'wu'xue	1
+生物信息学	sheng'wu'xin'xi'xue	10
+生物修复	sheng'wu'xiu'fu	10
+生物医学信息学	sheng'wu'yi'xue'xin'xi'xue	10
+生物医学工程	sheng'wu'yi'xue'gong'cheng	1
+生物多样性	sheng'wu'duo'yang'xing	10
+生物晶片	sheng'wu'jing'pian	266
+生物朋克	sheng'wu'peng'ke	10
+生物检定法	sheng'wu'jian'ding'fa	10
+生物浓缩性	sheng'wu'nong'suo'xing	10
+生物浸出	sheng'wu'jin'chu	10
+生物统计学	sheng'wu'tong'ji'xue	10
+生物膜法	sheng'wu'mo'fa	315
+生物识别技术	sheng'wu'shi'bie'ji'shu	10
+系统生物学	xi'tong'sheng'wu'xue	1
+计算生物学	ji'suan'sheng'wu'xue	10
+轻工业	qing'gong'ye	710
+轻工类	qing'gong'lei	356
+非生物因子	fei'sheng'wu'yin'zi	10
+食品科学与工程	shi'pin'ke'xue'yu'gong'cheng	10

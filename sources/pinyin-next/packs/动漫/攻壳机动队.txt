@@ -1,0 +1,36 @@
+# msime pinyin-next pack: 攻壳机动队
+# source: 中文维基百科条目「攻殼機動隊」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+久世英雄	jiu'shi'ying'xiong	10
+九世英雄	jiu'shi'ying'xiong	10
+书籍	shu'ji	65212
+佐野	zuo'ye	10
+作业员	zuo'ye'yuan	47
+傀儡师	kui'lei'shi	621
+公安九课	gong'an'jiu'ke	10
+博马	bo'ma	10
+合田一人	he'tian'yi'ren	10
+塔奇克马	ta'qi'ke'ma	10
+山口	shan'kou	1736
+山口的妻子	shan'kou'de'qi'zi	10
+巴特	ba'te	1
+帕兹	pa'zi	10
+徕津	lai'jin	10
+德古沙	de'gu'sha	10
+户久良爱佳	hu'jiu'liang'ai'jia	10
+攻壳机动队	gong'ke'ji'dong'dui	10
+攻壳车	gong'ke'che	10
+斋藤	zhai'teng	10
+波玛	bo'ma	10
+电子脑化	dian'zi'nao'hua	10
+石川	shi'chuan	103
+笑脸男	xiao'lian'nan	324
+笑面男	xiao'mian'nan	10
+美树	mei'shu	61
+茅葺洋子	mao'qi'yang'zi	10
+茜莫尔	qian'mo'er	10
+草薙素子	cao'ti'su'zi	35
+荒卷大辅	huang'juan'da'fu	10
+辻崎优	shi'qi'you	10
+辻崎纱织	shi'qi'sha'zhi	10

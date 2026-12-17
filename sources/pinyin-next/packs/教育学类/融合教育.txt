@@ -1,0 +1,56 @@
+# msime pinyin-next pack: 融合教育
+# source: 教育部《普通高等学校本科专业目录（2026年）》0401 教育学类 的专业「融合教育」（专业代码 040113T）；词条取自中文维基百科分类 Category:融合教育 及其子分类的条目标题，以及 教育学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+专注力不足	zhuan'zhu'li'bu'zu	10
+中国政府	zhong'guo'zheng'fu	3306
+关爱共乘	guan'ai'gong'cheng	10
+劳工及福利局	lao'gong'ji'fu'li'ju	10
+听觉障碍	ting'jue'zhang'ai	31
+国际残疾人权利公约	guo'ji'can'ji'ren'quan'li'gong'yue	10
+失明	shi'ming	2339
+头条日报	tou'tiao'ri'bao	580
+康复政策及服务白皮书	kang'fu'zheng'ce'ji'fu'wu'bai'pi'shu	10
+弱听	ruo'ting	10
+情绪行为问题	qing'xu'xing'wei'wen'ti	10
+政制及内地事务局	zheng'zhi'ji'nei'di'shi'wu'ju	10
+教育局	jiao'yu'ju	3222
+智力障碍	zhi'li'zhang'ai	806
+曾芷君	ceng'zhi'jun	10
+李菁	li'jing	251
+残疾人权利公约	can'ji'ren'quan'li'gong'yue	10
+残疾歧视条例	can'ji'qi'shi'tiao'li	10
+沟通障碍	gou'tong'zhang'ai	842
+澳门特别行政区	ao'men'te'bie'xing'zheng'qu	10
+爽报	shuang'bao	10
+特殊学习障碍	te'shu'xue'xi'zhang'ai	10
+联合国儿童权利公约	lian'he'guo'er'tong'quan'li'gong'yue	10
+肢体残疾	zhi'ti'can'ji	648
+苹果日报	ping'guo'ri'bao	69
+融合教育	rong'he'jiao'yu	141
+视觉障碍	shi'jue'zhang'ai	107
+身分优先语言	shen'fen'you'xian'yu'yan	10
+身心障碍	shen'xin'zhang'ai	25
+身心障碍文化	shen'xin'zhang'ai'wen'hua	10
+身心障碍歧视	shen'xin'zhang'ai'qi'shi	10
+身心障碍生活津贴	shen'xin'zhang'ai'sheng'huo'jin'tie	10
+身心障碍的医学模式	shen'xin'zhang'ai'de'yi'xue'mo'shi	10
+身心障碍研究	shen'xin'zhang'ai'yan'jiu	10
+身心障碍社会模式	shen'xin'zhang'ai'she'hui'mo'shi	10
+身心障碍艺术	shen'xin'zhang'ai'yi'shu	10
+辅助技术	fu'zhu'ji'shu	10
+过度活跃	guo'du'huo'yue	1
+透明口罩	tou'ming'kou'zhao	10
+通用设计	tong'yong'she'ji	522
+闪灯门钟	shan'deng'men'zhong	10
+食物及衞生局	shi'wu'ji'wei'sheng'ju	10
+香港中学文凭考试	xiang'gang'zhong'xue'wen'ping'kao'shi	10
+香港商报	xiang'gang'shang'bao	1
+香港特别行政区政府	xiang'gang'te'bie'xing'zheng'qu'zheng'fu	10
+香港立法会	xiang'gang'li'fa'hui	10
+香港经济日报	xiang'gang'jing'ji'ri'bao	10
+香港聋人教育	xiang'gang'long'ren'jiao'yu	10
+龙耳	long'er	10
+龙耳手译宝	long'er'shou'yi'bao	10
+龙耳电视	long'er'dian'shi	10

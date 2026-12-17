@@ -1,0 +1,38 @@
+# msime pinyin-next pack: 宝石之国
+# source: 中文维基百科条目「寶石之國」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+井野元英二	jing'ye'yuan'ying'er	10
+写诗小石头	xie'shi'xiao'shi'tou	10
+变石	bian'shi	17
+后浪图书	hou'lang'tu'shu	10
+唱歌小石头	chang'ge'xiao'shi'tou	10
+宝石	bao'shi	3278
+宝石之国	bao'shi'zhi'guo	10
+小白	xiao'bai	44742
+巴尔巴达	ba'er'ba'da	10
+康瓦拉利乌斯	kang'wa'la'li'wu'si	10
+异极矿	yi'ji'kuang	302
+插画集	cha'hua'ji	57
+新岩石生命体	xin'yan'shi'sheng'ming'ti	10
+月人	yue'ren	10
+柱星叶石	zhu'xing'ye'shi	238
+榍石	xie'shi	1
+橄榄石	gan'lan'shi	254
+温特里克斯斯	wen'te'li'ke'si'si	10
+特装	te'zhuang	900
+瓦丽埃加茨斯	wa'li'ai'jia'ci'si	10
+精装解说书	jing'zhuang'jie'shuo'shu	10
+紫水晶	zi'shui'jing	104
+翡翠	fei'cui	1504
+萤石	ying'shi	671
+蓝锥矿	lan'zhui'kuang	310
+赛米	sai'mi	10
+跳舞小石头	tiao'wu'xiao'shi'tou	10
+辰砂	chen'sha	87
+金红石	jin'hong'shi	16
+钻石	zuan'shi	11304
+锆石	gao'shi	164
+阿克雷阿兹斯	a'ke'lei'a'zi'si	10
+青金岩	qing'jin'yan	185
+黑曜石	hei'yao'shi	1099

@@ -1,0 +1,36 @@
+# msime pinyin-next pack: 德顿语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「德顿语」（专业代码 050289T）；词条取自中文维基百科分类 Category:德顿语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+东核心帝汶语群	dong'he'xin'di'wen'yu'qun	10
+印度尼西亚占领东帝汶	yin'du'ni'xi'ya'zhan'ling'dong'di'wen	10
+印度尼西亚行政区划	yin'du'ni'xi'ya'xing'zheng'qu'hua	10
+德顿语	de'dun'yu	360
+核心帝汶语群	he'xin'di'wen'yu'qun	10
+滕格尔方言	teng'ge'er'fang'yan	10
+爪哇印欧语	zhao'wa'yin'ou'yu	10
+特尔纳特语	te'er'na'te'yu	10
+特希特语	te'xi'te'yu	10
+特林古斯语	te'lin'gu'si'yu	10
+特里福语	te'li'fu'yu	10
+班尤马山语	ban'you'ma'shan'yu	10
+班达语	ban'da'yu	10
+班迪语	ban'di'yu	10
+瓦努卡卡语	wa'nu'ka'ka'yu	10
+瓦图贝拉语	wa'tu'bei'la'yu	10
+瓦布梅托语	wa'bu'mei'tuo'yu	10
+瓦拉克语	wa'la'ke'yu	10
+瓦鲁本语	wa'lu'ben'yu	10
+瓦鲁语	wa'lu'yu	10
+甘穆克诺拉语	gan'mu'ke'nuo'la'yu	10
+登卡语	deng'ka'yu	10
+科内劳语	ke'nei'lao'yu	10
+科普卡语	ke'pu'ka'yu	10
+科梅林语	ke'mei'lin'yu	10
+科维埃语	ke'wei'ai'yu	10
+科罗威语	ke'luo'wei'yu	10
+科莫多语	ke'mo'duo'yu	10
+科菲语	ke'fei'yu	10
+科龙语	ke'long'yu	10
+穆纳语	mu'na'yu	10

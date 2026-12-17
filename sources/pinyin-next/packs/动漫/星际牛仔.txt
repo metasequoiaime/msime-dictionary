@@ -1,0 +1,28 @@
+# msime pinyin-next pack: 星际牛仔
+# source: 中文维基百科条目「星際牛仔」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+三沢魔太郎	san'ze'mo'tai'lang	10
+上松范康	shang'song'fan'kang	585
+不明飞行物	bu'ming'fei'xing'wu	10
+中国	zhong'guo	438875
+互联网档案馆	hu'lian'wang'dang'an'guan	1
+人力资源	ren'li'zi'yuan	5482
+人间大浩劫	ren'jian'da'hao'jie	10
+今堀恒雄	jin'ku'heng'xiong	10
+今石洋之	jin'shi'yang'zhi	1
+佐藤大	zuo'teng'da	554
+佐藤育郎	zuo'teng'yu'lang	10
+佐藤顺一	zuo'teng'shun'yi	73
+佐野康夫	zuo'ye'kang'fu	10
+信本敬子	xin'ben'jing'zi	10
+假面骑士空我	jia'mian'qi'shi'kong'wo	10
+偷窃	tou'qie	1448
+公路电影	gong'lu'dian'ying	576
+冰冻	bing'dong	2754
+凯洛与塔斯黛	kai'luo'yu'ta'si'dai	10
+加拿大	jia'na'da	20297
+威夏斯	wei'xia'si	10
+星际牛仔	xing'ji'niu'zai	1
+爱因	ai'yin	10
+茱莉亚	zhu'li'ya	471

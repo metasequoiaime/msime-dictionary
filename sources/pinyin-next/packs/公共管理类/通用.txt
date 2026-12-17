@@ -1,0 +1,40 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》管理学 / 1204 公共管理类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+互联网档案馆	hu'lian'wang'dang'an'guan	1
+人事管理	ren'shi'guan'li	210
+传播学	chuan'bo'xue	2904
+公共事务	gong'gong'shi'wu	349
+公共借阅权	gong'gong'jie'yue'quan	10
+公共关系认证	gong'gong'guan'xi'ren'zheng	10
+公共卫生	gong'gong'wei'sheng	1181
+公共卫生博士	gong'gong'wei'sheng'bo'shi	10
+公共卫生法	gong'gong'wei'sheng'fa	10
+公共工程	gong'gong'gong'cheng	846
+公共政策	gong'gong'zheng'ce	697
+公共服务	gong'gong'fu'wu	1551
+公共服务动机	gong'gong'fu'wu'dong'ji	10
+公共知识分子	gong'gong'zhi'shi'fen'zi	10
+公共管理博士	gong'gong'guan'li'bo'shi	10
+公共管理类	gong'gong'guan'li'lei	10
+公共经济学	gong'gong'jing'ji'xue	10
+公共艺术	gong'gong'yi'shu	868
+公共行政学	gong'gong'xing'zheng'xue	1
+公共行政硕士	gong'gong'xing'zheng'shuo'shi	10
+公共财政	gong'gong'cai'zheng	182
+公共预算	gong'gong'yu'suan	954
+准公共财	zhun'gong'gong'cai	10
+卫生政策	wei'sheng'zheng'ce	10
+国际标准书号	guo'ji'biao'zhun'shu'hao	1
+新公共服务	xin'gong'gong'fu'wu	10
+新公共管理	xin'gong'gong'guan'li	10
+新公共行政	xin'gong'gong'xing'zheng	10
+现场服务管理	xian'chang'fu'wu'guan'li	10
+社会保障	she'hui'bao'zhang	1096
+社会学	she'hui'xue	7709
+管理学	guan'li'xue	5115
+网络安全服务	wang'luo'an'quan'fu'wu	10
+美国	mei'guo	325718
+英国	ying'guo	89738
+非营利组织	fei'ying'li'zu'zhi	10

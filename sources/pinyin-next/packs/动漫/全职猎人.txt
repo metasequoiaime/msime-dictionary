@@ -1,0 +1,16 @@
+# msime pinyin-next pack: 全职猎人
+# source: 中文维基百科条目「HUNTER×HUNTER」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+冷笑大天使	leng'xiao'da'tian'shi	10
+单行本	dan'xing'ben	1510
+友克鑫市篇	you'ke'xin'shi'pian	10
+天空斗技场篇	tian'kong'dou'ji'chang'pian	10
+嵌合蚁	qian'he'yi	490
+嵌合蚁篇	qian'he'yi'pian	10
+揍敌客家族篇	zou'di'ke'jia'zu'pian	10
+日出处天子	ri'chu'chu'tian'zi	10
+来自魔界	lai'zi'mo'jie	297
+猎人试验篇	lie'ren'shi'yan'pian	10
+贪婪之岛篇	tan'lan'zhi'dao'pian	10
+返回鲸鱼岛篇	fan'hui'jing'yu'dao'pian	10

@@ -1,0 +1,19 @@
+# msime pinyin-next pack: 海外利益安全
+# source: 教育部《普通高等学校本科专业目录（2026年）》0301 法学类 的专业「海外利益安全」（专业代码 030112TK）；词条取自中文维基百科分类 Category:海外利益安全 及其子分类的条目标题，以及 法学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+互联网安全	hu'lian'wang'an'quan	1
+人工智能安全	ren'gong'zhi'neng'an'quan	10
+公众利益	gong'zhong'li'yi	223
+关键安全参数	guan'jian'an'quan'can'shu	10
+国家利益	guo'jia'li'yi	1190
+安全关联	an'quan'guan'lian	10
+安全协议	an'quan'xie'yi	914
+安全许可	an'quan'xu'ke	616
+气候安全	qi'hou'an'quan	10
+海外利益安全	hai'wai'li'yi'an'quan	10
+海外文化中心	hai'wai'wen'hua'zhong'xin	10
+粮食安全	liang'shi'an'quan	609
+英国海外公民	ying'guo'hai'wai'gong'min	10
+隐晦式安全	yin'hui'shi'an'quan	10

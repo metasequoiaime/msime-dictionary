@@ -1,0 +1,46 @@
+# msime pinyin-next pack: 社区矫正
+# source: 教育部《普通高等学校本科专业目录（2026年）》0301 法学类 的专业「社区矫正」（专业代码 030107TK）；词条取自中文维基百科分类 Category:社区矫正 及其子分类的条目标题，以及 法学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+丧失民事行为能力	sang'shi'min'shi'xing'wei'neng'li	1
+人格	ren'ge	19028
+人道主义	ren'dao'zhu'yi	1623
+公共秩序犯罪	gong'gong'zhi'xu'fan'zui	10
+刑罚	xing'fa	2398
+刑罚民粹主义	xing'fa'min'cui'zhu'yi	10
+吓阻理论	he'zu'li'lun	10
+囚犯的权利	qiu'fan'de'quan'li	10
+失范	shi'fan	567
+惩罚	cheng'fa	14086
+报复	bao'fu	8845
+报应正义	bao'ying'zheng'yi	10
+拘留	ju'liu	2776
+政府机构	zheng'fu'ji'gou	1840
+政府犯罪	zheng'fu'fan'zui	10
+政治犯罪	zheng'zhi'fan'zui	10
+更生	geng'sheng	153
+有组织犯罪	you'zu'zhi'fan'zui	1
+未成年人犯罪	wei'cheng'nian'ren'fan'zui	10
+毒品	du'pin	7357
+治疗	zhi'liao	87650
+法律与秩序	fa'lv'yu'zhi'xu	10
+犯罪	fan'zui	20061
+犯罪学	fan'zui'xue	301
+犯罪的原因及相关因素	fan'zui'de'yuan'yin'ji'xiang'guan'yin'su	10
+白领犯罪	bai'ling'fan'zui	1
+监狱改革	jian'yu'gai'ge	306
+监禁	jian'jin	2320
+看守所	kan'shou'suo	1055
+破窗效应	po'chuang'xiao'ying	135
+社会化	she'hui'hua	2920
+社区矫正	she'qu'jiao'zheng	122
+社区组织	she'qu'zu'zhi	922
+立法	li'fa	5582
+累犯	lei'fan	207
+罪犯	zui'fan	1149
+蓝领犯罪	lan'ling'fan'zui	10
+虐囚	nve'qiu	518
+西方国家	xi'fang'guo'jia	5165
+越轨社会学	yue'gui'she'hui'xue	10
+转型正义	zhuan'xing'zheng'yi	774

@@ -1,0 +1,52 @@
+# msime pinyin-next pack: 舞蹈治疗
+# source: 教育部《普通高等学校本科专业目录（2026年）》1302 音乐与舞蹈学类 的专业「舞蹈治疗」（专业代码 130214TK）；词条取自中文维基百科分类 Category:舞蹈治疗 及其子分类的条目标题，以及 艺术学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+个人中心治疗	ge'ren'zhong'xin'zhi'liao	10
+临床行为分析	lin'chuang'xing'wei'fen'xi	10
+人文主义	ren'wen'zhu'yi	892
+人际沟通分析	ren'ji'gou'tong'fen'xi	10
+催眠治疗	cui'mian'zhi'liao	10
+分析心理学	fen'xi'xin'li'xue	1
+创意艺术治疗	chuang'yi'yi'shu'zhi'liao	10
+医学主题词	yi'xue'zhu'ti'ci	10
+厌恶疗法	yan'wu'liao'fa	44
+去敏感化	qu'min'gan'hua	202
+叙事实践	xu'shi'shi'jian	10
+咨商心理学	zi'shang'xin'li'xue	10
+团体心理治疗	tuan'ti'xin'li'zhi'liao	10
+多元模式治疗	duo'yuan'mo'shi'zhi'liao	10
+女性主义治疗	nv'xing'zhu'yi'zhi'liao	10
+存在治疗	cun'zai'zhi'liao	10
+家族治疗	jia'zu'zhi'liao	10
+应用行为分析	ying'yong'xing'wei'fen'xi	10
+心理学派	xin'li'xue'pai	10
+心理戏剧	xin'li'xi'ju	10
+心理治疗	xin'li'zhi'liao	2986
+心理治疗中的家庭作业	xin'li'zhi'liao'zhong'de'jia'ting'zuo'ye	10
+情绪取向治疗	qing'xu'qu'xiang'zhi'liao	10
+意义治疗法	yi'yi'zhi'liao'fa	10
+慈悲焦点治疗	ci'bei'jiao'dian'zhi'liao	10
+折衷心理治疗	zhe'zhong'xin'li'zhi'liao	10
+接纳与承诺疗法	jie'na'yu'cheng'nuo'liao'fa	10
+整合性心理治疗	zheng'he'xing'xin'li'zhi'liao	10
+暴险疗法	bao'xian'liao'fa	10
+暴露疗法	bao'lu'liao'fa	670
+格式塔疗法	ge'shi'ta'liao'fa	1
+游戏治疗	you'xi'zhi'liao	10
+澄心	cheng'xin	1852
+现实治疗法	xian'shi'zhi'liao'fa	10
+理性情绪行为疗法	li'xing'qing'xu'xing'wei'liao'fa	10
+生物反馈	sheng'wu'fan'kui	151
+精神分析学	jing'shen'fen'xi'xue	10
+精神动力取向心理治疗	jing'shen'dong'li'qu'xiang'xin'li'zhi'liao	10
+舞蹈治疗	wu'dao'zhi'liao	10
+艺术治疗	yi'shu'zhi'liao	10
+行为治疗	xing'wei'zhi'liao	327
+解说性治疗	jie'shuo'xing'zhi'liao	10
+认知再建构	ren'zhi'zai'jian'gou	10
+认知行为疗法	ren'zhi'xing'wei'liao'fa	1
+跨理论模式	kua'li'lun'mo'shi	10
+辩证行为治疗	bian'zheng'xing'wei'zhi'liao	10
+阿德勒治疗	a'de'le'zhi'liao	10

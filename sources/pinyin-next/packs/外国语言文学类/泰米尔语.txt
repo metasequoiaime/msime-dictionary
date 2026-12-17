@@ -1,0 +1,39 @@
+# msime pinyin-next pack: 泰米尔语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「泰米尔语」（专业代码 050239）；词条取自中文维基百科分类 Category:泰米尔语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+乌拉利语	wu'la'li'yu	10
+伊卢拉语	yi'lu'la'yu	10
+南太平洋	nan'tai'ping'yang	59
+卡尼卡兰语	ka'ni'ka'lan'yu	10
+古泰米尔语	gu'tai'mi'er'yu	10
+国际化域名	guo'ji'hua'yu'ming	10
+坎达萨斯迪护身颂	kan'da'sa'si'di'hu'shen'song	10
+坦米尔语	tan'mi'er'yu	10
+奥拉瑞语	ao'la'rui'yu	10
+巴拉库马兰	ba'la'ku'ma'lan	10
+帕尔基语	pa'er'ji'yu	10
+库龙巴语	ku'long'ba'yu	10
+悉达医学	xi'da'yi'xue	10
+托达语	tuo'da'yu	10
+止韵	zhi'yun	10
+泰米尔婆罗米文	tai'mi'er'po'luo'mi'wen	10
+泰米尔字母	tai'mi'er'zi'mu	10
+泰米尔纳德邦	tai'mi'er'na'de'bang	10
+泰米尔语	tai'mi'er'yu	94
+泰米尔语语法	tai'mi'er'yu'yu'fa	10
+泰米尔语音系	tai'mi'er'yu'yin'xi	10
+泰米尔音位学	tai'mi'er'yin'wei'xue	10
+淡米尔之声	dan'mi'er'zhi'sheng	10
+淡米尔字母	dan'mi'er'zi'mu	10
+淡米尔纳德邦	dan'mi'er'na'de'bang	10
+湿婆悉檀多	shi'po'xi'tan'duo	10
+科塔语	ke'ta'yu	10
+科拉加语	ke'la'jia'yu	10
+耐基语	nai'ji'yu	10
+蒂鲁古拉尔	di'lu'gu'la'er	10
+西拉巴提伽拉姆	xi'la'ba'ti'ga'la'mu	10
+语音系统	yu'yin'xi'tong	239
+马拉维丹语	ma'la'wei'dan'yu	10
+马拉雅拉姆	ma'la'ya'la'mu	10

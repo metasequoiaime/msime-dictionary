@@ -1,0 +1,29 @@
+# msime pinyin-next pack: 我的青春恋爱物语果然有问题
+# source: 中文维基百科条目「果然我的青春戀愛喜劇搞錯了。」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+三浦优美子	san'pu'you'mei'zi	10
+仲町千佳	zhong'ting'qian'jia	10
+叶山隼人	ye'shan'sun'ren	10
+川崎京华	chuan'qi'jing'hua	10
+川崎大志	chuan'qi'da'zhi	10
+川崎沙希	chuan'qi'sha'xi	202
+平冢静	ping'zhong'jing	10
+户冢彩加	hu'zhong'cai'jia	288
+户部翔	hu'bu'xiang	10
+折本佳织	she'ben'jia'zhi	10
+材木座义辉	cai'mu'zuo'yi'hui	10
+比企谷八幡	bi'qi'gu'ba'fan	10
+比企谷小町	bi'qi'gu'xiao'ting	10
+比企谷母亲	bi'qi'gu'mu'qin	10
+比企谷父亲	bi'qi'gu'fu'qin	10
+海老名姬菜	hai'lao'ming'ji'cai	10
+玉绳	yu'sheng	10
+由比滨母亲	you'bi'bin'mu'qin	10
+由比滨结衣	you'bi'bin'jie'yi	10
+相模南	xiang'mo'nan	10
+莎布雷	sha'bu'lei	10
+雪之下母亲	xue'zhi'xia'mu'qin	10
+雪之下阳乃	xue'zhi'xia'yang'nai	10
+雪之下雪乃	xue'zhi'xia'xue'nai	10
+鹤见留美	he'jian'liu'mei	10

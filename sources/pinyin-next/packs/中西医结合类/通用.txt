@@ -1,0 +1,11 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》医学 / 1006 中西医结合类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中西医结合类	zhong'xi'yi'jie'he'lei	10
+医养结合	yi'yang'jie'he	846
+医学	yi'xue	24988
+核结合能	he'jie'he'neng	292
+结合型疫苗	jie'he'xing'yi'miao	10
+结合契约	jie'he'qi'yue	10
+血浆蛋白结合	xue'jiang'dan'bai'jie'he	10

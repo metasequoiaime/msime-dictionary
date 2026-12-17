@@ -1,0 +1,36 @@
+# msime pinyin-next pack: 幽灵公主
+# source: 中文维基百科条目「魔法公主」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+一封明信片	yi'feng'ming'xin'pian	10
+上条恒彦	shang'tiao'heng'yan	10
+世界的阿菊	shi'jie'de'a'ju	10
+中尾佐助	zhong'wei'zuo'zhu	10
+中岛清文	zhong'dao'qing'wen	10
+五彩缤纷	wu'cai'bin'fen	575
+亚克路	ya'ke'lu	10
+人间的条件	ren'jian'de'tiao'jian	10
+佐藤允	zuo'teng'yun	10
+修罗	xiu'luo	885
+修那	xiu'na	10
+全身小说家	quan'shen'xiao'shuo'jia	10
+冬之日	dong'zhi'ri	10
+初逢	chu'feng	118
+向西方的旅程	xiang'xi'fang'de'lv'cheng	10
+小桑	xiao'sang	10
+小清	xiao'qing	10
+山兽神森林	shan'shou'shen'sen'lin	10
+山猫妖	shan'mao'yao	10
+木灵们	mu'ling'men	10
+活下去	huo'xia'qu	11386
+犬神莫娜	quan'shen'mo'na	10
+秽土	hui'tu	207
+萤光巨人	ying'guang'ju'ren	10
+被诅咒的力量	bei'zu'zhou'de'li'liang	10
+被遗忘的人民	bei'yi'wang'de'ren'min	10
+败北	bai'bei	1306
+邪魔神	xie'mo'shen	10
+阿席达卡	a'xi'da'ka	10
+阿斯贝鲁	a'si'bei'lu	10
+魔法公主	mo'fa'gong'zhu	580
+黑帽大人	hei'mao'da'ren	10

@@ -1,0 +1,35 @@
+# msime pinyin-next pack: 五等分的新娘
+# source: 中文维基百科条目「五等分的新娘」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+七三太朗	qi'san'tai'lang	10
+上杉勇也	shang'shan'yong'ye	10
+上杉风太郎	shang'shan'feng'tai'lang	10
+下田	xia'tian	320
+不二凉介	bu'er'liang'jie	10
+中嶋忠二	zhong'dao'zhong'er	10
+中野一花	zhong'ye'yi'hua	10
+中野三玖	zhong'ye'san'jiu	162
+中野二乃	zhong'ye'er'nai	10
+中野四叶	zhong'ye'si'ye	10
+中野零奈	zhong'ye'ling'nai	10
+五等分的新娘	wu'deng'fen'de'xin'niang	10
+作品本身	zuo'pin'ben'shen	932
+前田	qian'tian	442
+历史老师	li'shi'lao'shi	918
+外祖父	wai'zu'fu	528
+女孩	nv'hai	2628
+店长	dian'zhang	5470
+无堂仁之介	wu'tang'ren'zhi'jie	10
+未来的新娘	wei'lai'de'xin'niang	10
+本乡	ben'xiang	157
+松井	song'jing	213
+武田祐辅	wu'tian'you'fu	10
+江场	jiang'chang	10
+江端	jiang'duan	10
+照片中的孩子	zhao'pian'zhong'de'hai'zi	10
+照片中的少女	zhao'pian'zhong'de'shao'nv	10
+特别篇	te'bie'pian	801
+社长	she'zhang	4679
+竹林	zhu'lin	1115
+讲谈社	jiang'tan'she	358

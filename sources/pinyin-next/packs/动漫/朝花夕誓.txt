@@ -1,0 +1,35 @@
+# msime pinyin-next pack: 朝花夕誓
+# source: 中文维基百科条目「道別的早晨就用約定之花點綴吧」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中国大陆	zhong'guo'da'lu	8500
+久野美咲	jiu'ye'mei'xiao	10
+井上俊之	jing'shang'jun'zhi	10
+亦叶亦花	yi'ye'yi'hua	288
+京谷知美	jing'gu'zhi'mei	10
+人民币	ren'min'bi	41583
+佐藤利奈	zuo'teng'li'nai	12
+入野自由	ru'ye'zi'you	57
+冈田有章	gang'tian'you'zhang	10
+冈田麿里	gang'tian'mi'li	52
+净室	jing'shi	46
+分镜	fen'jing	8324
+吉田明彦	ji'tian'ming'yan	378
+堀川宪司	ku'chuan'xian'si	10
+大韩民国	da'han'min'guo	1
+天穗之咲稻姬	tian'sui'zhi'xiao'dao'ji	10
+安藤真裕	an'teng'zhen'yu	10
+对台词	dui'tai'ci	612
+小学馆	xiao'xue'guan	367
+山本彩	shan'ben'cai	22
+山本美月	shan'ben'mei'yue	6
+川井宪次	chuan'jing'xian'ci	1
+巴哈姆特之怒	ba'ha'mu'te'zhi'nu	10
+平松祯史	ping'song'zhen'shi	10
+平田广明	ping'tian'guang'ming	1
+成神之日	cheng'shen'zhi'ri	1
+文化厅	wen'hua'ting	132
+新台币	xin'tai'bi	697
+新海诚	xin'hai'cheng	2305
+新装版	xin'zhuang'ban	10
+玄光社	xuan'guang'she	10

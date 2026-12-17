@@ -1,0 +1,38 @@
+# msime pinyin-next pack: 哈尔的移动城堡
+# source: 中文维基百科条目「哈尔的移动城堡」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+上川路启志	shang'chuan'lu'qi'zhi	10
+不停的战争	bu'ting'de'zhan'zheng	10
+中岛清文	zhong'dao'qing'wen	10
+今夜营业中	jin'ye'ying'ye'zhong	10
+伊崎充则	yi'qi'chong'ze	10
+伍凤春	wu'feng'chun	10
+佐佐木诚二	zuo'zuo'mu'cheng'er	10
+冰雪奇缘	bing'xue'qi'yuan	1630
+哈尔的移动城堡	ha'er'de'yi'dong'cheng'bao	1
+在雨中	zai'yu'zhong	933
+大扫除	da'sao'chu	663
+家族	jia'zu	40597
+干政子	gan'zheng'zi	10
+心动	xin'dong	6101
+心灵的深处	xin'ling'de'shen'chu	10
+战火中的恋情	zhan'huo'zhong'de'lian'qing	10
+搬家	ban'jia	7341
+星星之湖	xing'xing'zhi'hu	10
+沉静的思念	chen'jing'de'si'nian	10
+流浪的苏菲	liu'lang'de'su'fei	10
+清晨的诱惑	qing'chen'de'you'huo	10
+男孩	nan'hai	20030
+秘密的洞穴	mi'mi'de'dong'xue	10
+秘密花园	mi'mi'hua'yuan	342
+移动的城堡	yi'dong'de'cheng'bao	10
+空中散步	kong'zhong'san'bu	10
+脱逃	tuo'tao	308
+花园	hua'yuan	7611
+苏菲的城堡	su'fei'de'cheng'bao	10
+荒地的魔女	huang'di'de'mo'nv	10
+虚荣与友情	xu'rong'yu'you'qing	10
+这就是恋爱呢	zhe'jiu'shi'lian'ai'ne	10
+魔法世界	mo'fa'shi'jie	826
+魔法之门	mo'fa'zhi'men	1

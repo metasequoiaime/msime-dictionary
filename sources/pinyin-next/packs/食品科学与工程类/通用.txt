@@ -1,0 +1,19 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》工学 / 0827 食品科学与工程类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+分子科学与工程	fen'zi'ke'xue'yu'gong'cheng	10
+家政营养学	jia'zheng'ying'yang'xue	10
+工学	gong'xue	1840
+新食品原料	xin'shi'pin'yuan'liao	10
+食品加工业	shi'pin'jia'gong'ye	10
+食品安全	shi'pin'an'quan	2116
+食品容器	shi'pin'rong'qi	9
+食品工程	shi'pin'gong'cheng	662
+食品技术	shi'pin'ji'shu	16
+食品法典	shi'pin'fa'dian	10
+食品研究	shi'pin'yan'jiu	521
+食品科学	shi'pin'ke'xue	484
+食品科学与工程	shi'pin'ke'xue'yu'gong'cheng	10
+食品科学与工程类	shi'pin'ke'xue'yu'gong'cheng'lei	10
+食品辐射照射处理	shi'pin'fu'she'zhao'she'chu'li	10

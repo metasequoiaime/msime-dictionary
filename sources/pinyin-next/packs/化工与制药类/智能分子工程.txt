@@ -1,0 +1,39 @@
+# msime pinyin-next pack: 智能分子工程
+# source: 教育部《普通高等学校本科专业目录（2026年）》0813 化工与制药类 的专业「智能分子工程」（专业代码 081309T）；词条取自中文维基百科分类 Category:智能分子工程 及其子分类的条目标题，以及 工学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+人工智能	ren'gong'zhi'neng	31607
+人工智能代理	ren'gong'zhi'neng'dai'li	10
+人工智能伦理学	ren'gong'zhi'neng'lun'li'xue	10
+人工智能内容检测	ren'gong'zhi'neng'nei'rong'jian'ce	10
+人工智能加速器	ren'gong'zhi'neng'jia'su'qi	10
+人工智能史	ren'gong'zhi'neng'shi	10
+人工智能安全	ren'gong'zhi'neng'an'quan	10
+人工智能对齐	ren'gong'zhi'neng'dui'qi	10
+人工智能数据中心	ren'gong'zhi'neng'shu'ju'zhong'xin	10
+人工智能物联网	ren'gong'zhi'neng'wu'lian'wang	10
+人工智能的过度迎合	ren'gong'zhi'neng'de'guo'du'ying'he	10
+人工智能的进展	ren'gong'zhi'neng'de'jin'zhan	10
+具身智能	ju'shen'zhi'neng	4
+分子工程	fen'zi'gong'cheng	10
+分子建模	fen'zi'jian'mo	10
+分子筛	fen'zi'shai	251
+分子食物	fen'zi'shi'wu	10
+医疗领域的人工智能	yi'liao'ling'yu'de'ren'gong'zhi'neng	10
+单分子实时测序	dan'fen'zi'shi'shi'ce'xu	10
+合成智能	he'cheng'zhi'neng	10
+智能代理	zhi'neng'dai'li	19
+智能分子工程	zhi'neng'fen'zi'gong'cheng	10
+智能控制	zhi'neng'kong'zhi	499
+智能程序	zhi'neng'cheng'xu	774
+智能规划	zhi'neng'gui'hua	536
+智能运维	zhi'neng'yun'wei	129
+智能钞票废止系统	zhi'neng'chao'piao'fei'zhi'xi'tong	10
+混合智能系统	hun'he'zhi'neng'xi'tong	10
+物理人工智能	wu'li'ren'gong'zhi'neng	10
+符号人工智能	fu'hao'ren'gong'zhi'neng	10
+软体智能	ruan'ti'zhi'neng	10
+预应力智能张拉系统	yu'ying'li'zhi'neng'zhang'la'xi'tong	10
+高分子材料	gao'fen'zi'cai'liao	1
+高分子科学	gao'fen'zi'ke'xue	10

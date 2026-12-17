@@ -1,0 +1,13 @@
+# msime pinyin-next pack: 农村区域发展
+# source: 教育部《普通高等学校本科专业目录（2026年）》1203 农业经济管理类 的专业「农村区域发展」（专业代码 120302）；词条取自中文维基百科分类 Category:农村区域发展 及其子分类的条目标题，以及 管理学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+个人发展计划	ge'ren'fa'zhan'ji'hua	10
+农村区域发展	nong'cun'qu'yu'fa'zhan	10
+农村淘宝	nong'cun'tao'bao	850
+发展性地形迷失	fa'zhan'xing'di'xing'mi'shi	10
+绩效管理与发展	ji'xiao'guan'li'yu'fa'zhan	10
+认知发展论	ren'zhi'fa'zhan'lun	10
+领导力发展	ling'dao'li'fa'zhan	10
+香港物流发展局	xiang'gang'wu'liu'fa'zhan'ju	10

@@ -1,0 +1,35 @@
+# msime pinyin-next pack: 龙猫
+# source: 中文维基百科条目「龙猫」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+一封明信片	yi'feng'ming'xin'pian	10
+一点也不可怕	yi'dian'ye'bu'ke'pa	10
+三浦光纪	san'pu'guang'ji	10
+不可能剧团	bu'ke'neng'ju'tuan	10
+世界的阿菊	shi'jie'de'a'ju	10
+中岛清文	zhong'dao'qing'wen	10
+丸山裕子	wan'shan'yu'zi	256
+丹内司	dan'nei'si	10
+书籍	shu'ji	65212
+冢森里的大树	zhong'sen'li'de'da'shu	10
+向医院出发	xiang'yi'yuan'chu'fa	10
+咚咚吭的节庆	dong'dong'keng'de'jie'qing	10
+奇妙的游乐歌	qi'miao'de'you'le'ge	10
+小小的照片	xiao'xiao'de'zhao'pian	10
+小梅不见了	xiao'mei'bu'jian'le	10
+小梅与煤炭球	xiao'mei'yu'mei'tan'qiu	10
+小猫巴士	xiao'mao'ba'shi	10
+小龙猫出现	xiao'long'mao'chu'xian	10
+放心了	fang'xin'le	1466
+散步	san'bu	7056
+月光下的飞行	yue'guang'xia'de'fei'xing	10
+母亲	mu'qin	65070
+注释	zhu'shi	10940
+煤炭球	mei'tan'qiu	10
+猫巴士	mao'ba'shi	10
+迷路的小孩	mi'lu'de'xiao'hai	10
+邻家的龙猫	lin'jia'de'long'mao	10
+雨下的龙猫	yu'xia'de'long'mao	10
+风之通道	feng'zhi'tong'dao	10
+黄昏下的风	huang'hun'xia'de'feng	10
+龙猫	long'mao	2236

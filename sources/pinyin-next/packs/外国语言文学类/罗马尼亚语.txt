@@ -1,0 +1,33 @@
+# msime pinyin-next pack: 罗马尼亚语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「罗马尼亚语」（专业代码 050231）；词条取自中文维基百科分类 Category:罗马尼亚语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+亚历山德鲁	ya'li'shan'de'lu	10
+克里什方言	ke'li'shen'fang'yan	10
+博格丹	bo'ge'dan	630
+后附着	hou'fu'zhuo	10
+大写字母	da'xie'zi'mu	634
+安东内斯库	an'dong'nei'si'ku	10
+德涅斯特河左岸	de'nie'si'te'he'zuo'an	10
+摩尔多瓦方言	mo'er'duo'wa'fang'yan	10
+摩尔多瓦议会	mo'er'duo'wa'yi'hui	10
+摩尔多瓦语	mo'er'duo'wa'yu	10
+摩尔达维亚	mo'er'da'wei'ya	1
+朴比斯古	pu'bi'si'gu	10
+比萨拉比亚	bi'sa'la'bi'ya	10
+特兰西瓦尼亚方言	te'lan'xi'wa'ni'ya'fang'yan	10
+瓦拉几语支	wa'la'ji'yu'zhi	10
+罗马尼亚西里尔字母	luo'ma'ni'ya'xi'li'er'zi'mu	10
+罗马尼亚语	luo'ma'ni'ya'yu	1
+罗马尼亚语历史	luo'ma'ni'ya'yu'li'shi	10
+罗马尼亚语的再拉丁化	luo'ma'ni'ya'yu'de'zai'la'ding'hua	10
+罗马尼亚语西里尔字母	luo'ma'ni'ya'yu'xi'li'er'zi'mu	10
+罗马尼亚语语法	luo'ma'ni'ya'yu'yu'fa	10
+罗马尼亚语音系	luo'ma'ni'ya'yu'yin'xi	10
+罗马帝国行省	luo'ma'di'guo'xing'sheng	10
+莫根施特恩	mo'gen'shi'te'en	10
+葡萄牙	pu'tao'ya	8026
+赫尔扎地区	he'er'zha'di'qu	10
+达基亚	da'ji'ya	360
+齐奥塞斯库	qi'ao'sai'si'ku	10

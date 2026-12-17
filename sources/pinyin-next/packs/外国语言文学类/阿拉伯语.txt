@@ -1,0 +1,56 @@
+# msime pinyin-next pack: 阿拉伯语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「阿拉伯语」（专业代码 050206）；词条取自中文维基百科分类 Category:阿拉伯语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中东	zhong'dong	6845
+中部闪米特语	zhong'bu'shan'mi'te'yu	10
+乌加里特语	wu'jia'li'te'yu	10
+亚拉姆语	ya'la'mu'yu	10
+伊斯兰教中的阿拉伯语	yi'si'lan'jiao'zhong'de'a'la'bo'yu	10
+休达	xiu'da	82
+加许尼文	jia'xu'ni'wen	10
+北阿拉伯语	bei'a'la'bo'yu	10
+北非	bei'fei	1478
+南苏丹	nan'su'dan	138
+南阿拉伯语	nan'a'la'bo'yu	10
+叙利亚字母	xu'li'ya'zi'mu	10
+叙利亚沙漠	xu'li'ya'sha'mo	10
+叙利亚语	xu'li'ya'yu	10
+咽化	yan'hua	10
+唐朝	tang'chao	15995
+回族	hui'zu	716
+回鹘	hui'hu	147
+巴勒斯坦国	ba'le'si'tan'guo	1
+强势音	qiang'shi'yin	10
+敍利亚字母	xu'li'ya'zi'mu	10
+敍利亚语	xu'li'ya'yu	10
+明朝	ming'chao	16460
+构形	gou'xing	1022
+构词	gou'ci	543
+柏柏尔语	bai'bai'er'yu	540
+梅利利亚	mei'li'li'ya	1
+欧拉伯	ou'la'bo	10
+汉字	han'zi	21619
+泰吉威德	tai'ji'wei'de	10
+科威特	ke'wei'te	556
+突厥语	tu'jue'yu	518
+突尼西亚	tu'ni'xi'ya	19
+索马里半岛	suo'ma'li'ban'dao	10
+约旦	yue'dan	747
+组词	zu'ci	414
+腓尼基语	fei'ni'ji'yu	10
+舌根音	she'gen'yin	57
+蒙古族	meng'gu'zu	1052
+词的屈折变化	ci'de'qu'she'bian'hua	10
+闪米特祖语	shan'mi'te'zu'yu	10
+阿拉伯书法	a'la'bo'shu'fa	10
+阿拉伯半岛	a'la'bo'ban'dao	10
+阿拉伯帝国	a'la'bo'di'guo	10
+阿拉伯方言	a'la'bo'fang'yan	10
+阿拉伯语	a'la'bo'yu	3470
+阿拉伯语语言学	a'la'bo'yu'yu'yan'xue	10
+非洲之角	fei'zhou'zhi'jiao	1
+马尔他语	ma'er'ta'yu	1
+马格里布	ma'ge'li'bu	88
+齿间音	chi'jian'yin	10

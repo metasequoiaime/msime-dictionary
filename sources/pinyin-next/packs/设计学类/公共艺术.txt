@@ -1,0 +1,47 @@
+# msime pinyin-next pack: 公共艺术
+# source: 教育部《普通高等学校本科专业目录（2026年）》1305 设计学类 的专业「公共艺术」（专业代码 130506）；词条取自中文维基百科分类 Category:公共艺术 及其子分类的条目标题，以及 艺术学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+世界和平	shi'jie'he'ping	1400
+中华民国文化部	zhong'hua'min'guo'wen'hua'bu	10
+人行道	ren'xing'dao	1061
+伯明罕	bo'ming'han	514
+倒下的宇航员	dao'xia'de'yu'hang'yuan	10
+公共空间	gong'gong'kong'jian	1328
+公共艺术	gong'gong'yi'shu	868
+公共钢琴	gong'gong'gang'qin	10
+吉达喷泉	ji'da'pen'quan	10
+哥斯达黎加巨型石球	ge'si'da'li'jia'ju'xing'shi'qiu	10
+国殇之柱	guo'shang'zhi'zhu	10
+埃尔巴奈西由火山	ai'er'ba'nai'xi'you'huo'shan	10
+太阳之塔	tai'yang'zhi'ta	10
+建筑物	jian'zhu'wu	5671
+彩虹斑马线	cai'hong'ban'ma'xian	10
+手工艺	shou'gong'yi	675
+摩艾石像	mo'ai'shi'xiang	1
+新宿东口的猫	xin'su'dong'kou'de'mao	10
+新宿之眼	xin'su'zhi'yan	10
+方尖碑	fang'jian'bei	267
+日晷	ri'gui	1108
+日本电视台大钟	ri'ben'dian'shi'tai'da'zhong	10
+札幌雪祭	zha'huang'xue'ji	432
+杜拜喷泉	du'bai'pen'quan	10
+柏林城市记忆	bo'lin'cheng'shi'ji'yi	10
+爱神进行时	ai'shen'jin'xing'shi	10
+生命之树	sheng'ming'zhi'shu	778
+磐石	pan'shi	342
+红球计划	hong'qiu'ji'hua	10
+纪念碑	ji'nian'bei	1677
+联合巴迪熊	lian'he'ba'di'xiong	10
+自然纪念物	zi'ran'ji'nian'wu	10
+自由女神像复制品	zi'you'nv'shen'xiang'fu'zhi'pin	10
+街头艺术	jie'tou'yi'shu	846
+路灯	lu'deng	2936
+铜像	tong'xiang	637
+长栍	zhang'sheng	10
+闪电阵	shan'dian'zhen	10
+雪雕	xue'diao	778
+音乐喷泉	yin'yue'pen'quan	188
+风铃	feng'ling	637
+鱼尾狮	yu'wei'shi	122

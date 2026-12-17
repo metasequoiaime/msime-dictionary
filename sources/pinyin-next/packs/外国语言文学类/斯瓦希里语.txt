@@ -1,0 +1,41 @@
+# msime pinyin-next pack: 斯瓦希里语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「斯瓦希里语」（专业代码 050225）；词条取自中文维基百科分类 Category:斯瓦希里语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+东北海岸班图语支	dong'bei'hai'an'ban'tu'yu'zhi	10
+东北班图语支	dong'bei'ban'tu'yu'zhi	10
+乌贾马	wu'jia'ma	10
+元音约减	yuan'yin'yue'jian	10
+内罗毕	nei'luo'bi	266
+前鼻音化擦音	qian'bi'yin'hua'ca'yin	10
+卡普空	ka'pu'kong	958
+原神	yuan'shen	12425
+叠叠乐	die'die'le	107
+哈库那马他他	ha'ku'na'ma'ta'ta	10
+坦噶尼喀	tan'ga'ni'ka	1
+基尔瓦基斯瓦尼	ji'er'wa'ji'si'wa'ni	10
+大象金宝	da'xiang'jin'bao	10
+天主经	tian'zhu'jing	396
+应动语态	ying'dong'yu'tai	10
+德属东非	de'shu'dong'fei	10
+我们的天父	wo'men'de'tian'fu	10
+拉伊斯	la'yi'si	10
+拉穆镇	la'mu'zhen	10
+指大词缀	zhi'da'ci'zhui	10
+指小词缀	zhi'xiao'ci'zhui	10
+文法范畴	wen'fa'fan'chou	10
+斯瓦希里语	si'wa'xi'li'yu	1
+斯瓦希里语语法	si'wa'xi'li'yu'yu'fa	10
+格言时态	ge'yan'shi'tai	10
+桑给巴尔	sang'gei'ba'er	63
+汪光磊	wang'guang'lei	10
+浊硬腭内爆音	zhuo'ying'e'nei'bao'yin	10
+狩猎旅行	shou'lie'lv'xing	10
+狮子王	shi'zi'wang	1972
+空耳	kong'er	587
+纳塔	na'ta	1
+葛莱美奖	ge'lai'mei'jiang	424
+蒙巴萨	meng'ba'sa	69
+阿斯卡里	a'si'ka'li	10
+鲁蛋	lu'dan	10

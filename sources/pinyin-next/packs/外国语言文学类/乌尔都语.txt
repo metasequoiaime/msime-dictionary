@@ -1,0 +1,57 @@
+# msime pinyin-next pack: 乌尔都语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「乌尔都语」（专业代码 050221）；词条取自中文维基百科分类 Category:乌尔都语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+一带一路	yi'dai'yi'lu	2597
+世俗	shi'su	3579
+乌尔都语	wu'er'du'yu	176
+乌尔都语文学	wu'er'du'yu'wen'xue	10
+交际语	jiao'ji'yu	10
+伊斯兰堡	yi'si'lan'bao	10
+伟大领袖旧居	wei'da'ling'xiu'jiu'ju	10
+保佑神圣的土地	bao'you'shen'sheng'de'tu'di	10
+克什米尔	ke'shi'mi'er	220
+勒克瑙	le'ke'nao	544
+卡拉奇	ka'la'qi	66
+古吉兰瓦拉	gu'ji'lan'wa'la	10
+哈扎拉族	ha'zha'la'zu	10
+喜马拉雅雪松	xi'ma'la'ya'xue'song	10
+国家乌尔都语促进会	guo'jia'wu'er'du'yu'cu'jin'hui	10
+国家语言推广署	guo'jia'yu'yan'tui'guang'shu	10
+土库曼族	tu'ku'man'zu	10
+奎达	kui'da	10
+字词	zi'ci	2782
+孟买	meng'mai	798
+孟加拉	meng'jia'la	920
+巴基斯坦决议日纪念塔	ba'ji'si'tan'jue'yi'ri'ji'nian'ta	10
+巴基斯坦国家图书馆	ba'ji'si'tan'guo'jia'tu'shu'guan	10
+巴基斯坦国家象征	ba'ji'si'tan'guo'jia'xiang'zheng	10
+巴基斯坦国徽	ba'ji'si'tan'guo'hui	10
+巴基斯坦国旗	ba'ji'si'tan'guo'qi	10
+巴基斯坦纪念碑	ba'ji'si'tan'ji'nian'bei	10
+开伯尔门	kai'bo'er'men	10
+拉合尔	la'he'er	31
+拉瓦品地	la'wa'pin'di	10
+捻角山羊	nian'jiao'shan'yang	10
+木尔坦	mu'er'tan	468
+查谟和克什米尔	cha'mo'he'ke'shi'mi'er	1
+查谟和克什米尔邦	cha'mo'he'ke'shi'mi'er'bang	10
+梁振英	liang'zhen'ying	44
+波斯湾	bo'si'wan	314
+海得拉巴	hai'de'la'ba	22
+特伦甘纳邦	te'lun'gan'na'bang	10
+班加罗尔	ban'jia'luo'er	94
+白沙瓦	bai'sha'wa	50
+石鸡	shi'ji	70
+精英	jing'ying	17398
+素馨花	su'xin'hua	9
+苏库尔	su'ku'er	10
+西莱基语	xi'lai'ji'yu	10
+费萨尔清真寺	fei'sa'er'qing'zhen'si	10
+费萨拉巴德	fei'sa'la'ba'de	10
+赵常谦	zhao'chang'qian	10
+阳性	yang'xing	6710
+阴性	yin'xing	3695
+领袖陵	ling'xiu'ling	10
+马哈拉施特拉邦	ma'ha'la'shi'te'la'bang	10

@@ -14,6 +14,12 @@
 
 `sources/pinyin-next/packs/教育/大学名称.txt` 的校名来自教育部《全国普通高等学校名单》（截至 2026-06-17），是政府公开名单。
 
+`sources/pinyin-next/packs/教育/本科专业目录.txt` 收录教育部《普通高等学校本科专业目录（2026年）》（教高函〔2026〕2号，2026-04-07 发布，教育部政府门户网站 PDF `W020260427440749576927.pdf`）的 13 个学科门类、92 个专业类（交叉学科门类未设专业类）与 883 个本科专业名称，是政府公开文件。文件头注释按「门类 / 专业类：专业代码 专业名称」列出完整分类；4 个含顿号的专业名称（土木、水利与交通工程；土木、水利与海洋工程；心理、脑与认知科学；政治学、经济学与哲学）因词条只收汉字只列在注释中。读音与权重规则同下。
+
+`sources/pinyin-next/packs/` 下按《普通高等学校本科专业目录（2026年）》的 92 个专业类与交叉学科门类建立 93 个目录，每个目录放该类的 `通用.txt` 和按专业逐个建立的 `<专业名>.txt`（共 883 个专业文件）：`通用.txt` 收专业类名、门类名，以及同时出现在本类两个及以上专业词库的共有词汇和本专业类名称关键词命中的维基百科条目标题；专业文件收该专业名称、中文维基百科同名分类（若有）及其一层子分类的条目标题，以及学科词库中命中该专业名称关键词的条目标题。目录名、专业名与专业代码来自上述教育部公开文件。维基百科条目标题于 2026-12-17 通过 MediaWiki API 获取，内容以 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 发布，各词表沿用 CC BY-SA 4.0，署名为中文维基百科贡献者；条目筛选使用 [Wikidata](https://www.wikidata.org/) 的 P31 属性，Wikidata 数据为 [CC0](https://creativecommons.org/publicdomain/zero/1.0/)。改动：标题用 OpenCC（见下文「OpenCC 简繁转换表」）转成简体，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表、会议、展览、节日等条目；读音与权重优先取 `sources/pinyin-next/base`（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），base 没有的词按 base 子串最长匹配分词与 pypinyin 标注、逐字校验单字读音表，权重为 10。4 个含顿号的专业名称（土木、水利与交通工程；土木、水利与海洋工程；心理、脑与认知科学；政治学、经济学与哲学）按「词条只收汉字」规则不能作为词条，其专业文件保留表头，词条只在同目录 `通用.txt` 或注释中体现。
+
+`sources/pinyin-next/packs/动漫/` 下按作品建立 `缘之空.txt` 等 100 份词表，词条是中文维基百科该作品条目及其同名分类、子分类和条目内链的标题（角色、设定、术语等），2026-12-17 通过 MediaWiki API 获取，同样沿用 CC BY-SA 4.0、署名为中文维基百科贡献者。标题转简体、去掉消歧义括号、只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目，读音与权重规则同上。
+
 ## rime-ice-only 审核差集
 
 `sources/pinyin/rime-ice-only/` 的四份 `*-only-entries.txt` / `*-only-words.txt` 是从本仓 `rime-ice.txt`、`rime-ice-supplement.txt` 筛选的审核资料：以 `sources/pinyin/wanxiang/` 全部词表为排除集合，按词的原始字面排除已收录的词，保留原始读音和权重，按权重排序，附源行号并另生成去重词清单。词条来源为 [iDvel/rime-ice](https://github.com/iDvel/rime-ice)，沿用 GPL-3.0 及原表历史修正和权重改编的来源说明。比较集合来自作者 amzxyz 的万象词库数据仓库 [amzxyz/rime-wanxiang-data](https://github.com/amzxyz/rime-wanxiang-data)（词库数据源自同作者 [RIME-LMDG](https://github.com/amzxyz/RIME-LMDG)），按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 使用。未改写上游原文件，也不将此差集再次加入发布构建；不代表逐词审定的新增词清单。实际输入的上游提交、逐文件 SHA-256、脚本 SHA-256 与生成文件摘要保存在目录内的 `manifest.json`，生成规则与命令见该目录 `README.md`。此目录属于本项目生成的派生审核数据，不声称是上游原样文件；未新增第三方数据来源。

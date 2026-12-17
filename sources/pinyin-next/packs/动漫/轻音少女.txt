@@ -1,0 +1,51 @@
+# msime pinyin-next pack: 轻音少女
+# source: 中文维基百科条目「K-ON！輕音部」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+一文字富	yi'wen'zi'fu	10
+丝密蕾	si'mi'lei	10
+中岛信代	zhong'dao'xin'dai	10
+中野梓	zhong'ye'zi	396
+中青动漫	zhong'qing'dong'man	10
+今宫神社	jin'gong'shen'she	10
+伪娘控	wei'niang'kong	10
+佐佐木曜子	zuo'zuo'mu'yao'zi	10
+佐野圭子	zuo'ye'gui'zi	10
+何宝珊	he'bao'shan	10
+其他活动	qi'ta'huo'dong	1004
+冲山阳二	chong'shan'yang'er	10
+吉井香奈	ji'jing'xiang'nai	10
+吉田菖	ji'tian'chang	10
+名称	ming'cheng	30414
+启介	qi'jie	10
+和田晶	he'tian'jing	10
+奥田直	ao'tian'zhi	10
+小猪	xiao'zhu	3749
+山中佐和子	shan'zhong'zuo'he'zi	10
+山中泽男	shan'zhong'ze'nan	10
+川上小姐	chuan'shang'xiao'jie	10
+平泽唯	ping'ze'wei	38
+平泽夫妇	ping'ze'fu'fu	10
+平泽忧	ping'ze'you	297
+广濑千代	guang'lai'qian'dai	10
+星野瞳	xing'ye'tong	10
+曾我部惠	ceng'wo'bu'hui	10
+木下静香	mu'xia'jing'xiang	10
+木村文惠	mu'cun'wen'hui	10
+林幸	lin'xing	10
+河口纪美	he'kou'ji'mei	10
+琴吹䌷	qin'chui'chou	10
+田井中律	tian'jing'zhong'lv	10
+田井中聪	tian'jing'zhong'cong	10
+真希	zhen'xi	492
+真锅和	zhen'guo'he	10
+秋山澪	qiu'shan'ling	41
+立花姬子	li'hua'ji'zi	10
+美穗子	mei'sui'zi	369
+若王子莓	ruo'wang'zi'mei	10
+萌啊萌啊啾	meng'a'meng'a'jiu	10
+铃木淳司	ling'mu'chun'si	10
+铃木纯	ling'mu'chun	10
+高桥风子	gao'qiao'feng'zi	10
+齐藤	qi'teng	950
+齐藤堇	qi'teng'jin	10

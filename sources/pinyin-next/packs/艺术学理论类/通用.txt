@@ -1,0 +1,27 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》艺术学 / 1301 艺术学理论类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+三维艺术	san'wei'yi'shu	10
+人工智慧艺术	ren'gong'zhi'hui'yi'shu	10
+公共艺术	gong'gong'yi'shu	868
+剧场艺术	ju'chang'yi'shu	572
+动物创作艺术	dong'wu'chuang'zuo'yi'shu	10
+国际法学理论	guo'ji'fa'xue'li'lun	10
+声音艺术	sheng'yin'yi'shu	10
+媒体艺术史	mei'ti'yi'shu'shi	10
+应用艺术	ying'yong'yi'shu	10
+故障艺术	gu'zhang'yi'shu	10
+教学理论	jiao'xue'li'lun	10
+新媒体艺术	xin'mei'ti'yi'shu	10
+艺术与工艺运动	yi'shu'yu'gong'yi'yun'dong	10
+艺术学	yi'shu'xue	757
+艺术学理论类	yi'shu'xue'li'lun'lei	10
+艺术心理学	yi'shu'xin'li'xue	1
+艺术意志	yi'shu'yi'zhi	10
+艺术治疗	yi'shu'zhi'liao	10
+艺术管理	yi'shu'guan'li	738
+艺术联觉	yi'shu'lian'jue	10
+艺术自由	yi'shu'zi'you	10
+行为艺术	xing'wei'yi'shu	1724
+表演艺术	biao'yan'yi'shu	524

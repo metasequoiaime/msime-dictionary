@@ -1,0 +1,31 @@
+# msime pinyin-next pack: 租借女友
+# source: 中文维基百科条目「租借女友」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+一之濑小百合	yi'zhi'lai'xiao'bai'he	10
+一之濑胜人	yi'zhi'lai'sheng'ren	10
+七海麻美	qi'hai'ma'mei	10
+中野海	zhong'ye'hai	10
+今井美春	jin'jing'mei'chun	10
+八重森美仁	ba'chong'sen'mei'ren	10
+千仙战记	qian'xian'zhan'ji	10
+单行本资讯	dan'xing'ben'zi'xun	10
+外传	wai'zhuan	3755
+岛江园子	dao'jiang'yuan'zi	10
+川中裕希	chuan'zhong'yu'xi	10
+新保曜子	xin'bao'yao'zi	10
+更科瑠夏	geng'ke'liu'xia	10
+木之下和	mu'zhi'xia'he	10
+木之下和也	mu'zhi'xia'he'ye	10
+木之下和男	mu'zhi'xia'he'nan	10
+木之下晴美	mu'zhi'xia'qing'mei	10
+木之下金男	mu'zhi'xia'jin'nan	10
+木部芳秋	mu'bu'fang'qiu	10
+栗林骏	li'lin'jun	10
+樱泽墨	ying'ze'mo	10
+汐织	xi'zhi	10
+注释	zhu'shi	10940
+牛出博	niu'chu'bo	10
+租借女友	zu'jie'nv'you	10
+笹野丈史	ti'ye'zhang'shi	10
+资料来源	zi'liao'lai'yuan	1758

@@ -1,0 +1,45 @@
+# msime pinyin-next pack: 钢之炼金术师
+# source: 中文维基百科条目「鋼之鍊金術師」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中央市	zhong'yang'shi	10
+中央监狱	zhong'yang'jian'yu	10
+亚美斯多利斯	ya'mei'si'duo'li'si	10
+人体炼成	ren'ti'lian'cheng	10
+人造人	ren'zao'ren	3768
+伊修瓦尔	yi'xiu'wa'er	10
+但丁	dan'ding	1290
+克塞尔克塞斯	ke'sai'er'ke'sai'si	10
+共同的设定	gong'tong'de'she'ding	10
+军部	jun'bu	524
+加尔巴林	jia'er'ba'lin	10
+古雷达	gu'lei'da	10
+合成兽	he'cheng'shou	513
+国家炼金术师	guo'jia'lian'jin'shu'shi	10
+地下设施	di'xia'she'shi	1
+大总统府	da'zong'tong'fu	10
+奇修亚	qi'xiu'ya	10
+导读手册	dao'du'shou'ce	10
+巴兹库尔	ba'zi'ku'er	10
+布里克斯	bu'li'ke'si	10
+德拉古马	de'la'gu'ma	10
+托林卡姆兄弟	tuo'lin'ka'mu'xiong'di	10
+拉修山谷	la'xiu'shan'gu	10
+斯卡	si'ka	10
+杰诺塔姆	jie'nuo'ta'mu	10
+林特	lin'te	10
+海德	hai'de	1252
+清国	qing'guo	125
+炼丹术	lian'dan'shu	122
+炼成阵	lian'cheng'zhen	10
+炼金术	lian'jin'shu	2298
+特普市	te'pu'shi	10
+瓦尔多拉	wa'er'duo'la	10
+画册	hua'ce	3131
+真理	zhen'li	15546
+真理之门	zhen'li'zhi'men	10
+贤者之石	xian'zhe'zhi'shi	10
+达布里斯	da'bu'li'si	10
+里欧尔	li'ou'er	10
+钢之炼金术师	gang'zhi'lian'jin'shu'shi	10
+阿尔路哥	a'er'lu'ge	10

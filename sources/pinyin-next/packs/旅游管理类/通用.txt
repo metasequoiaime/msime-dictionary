@@ -1,0 +1,14 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》管理学 / 1209 旅游管理类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+团队旅游	tuan'dui'lv'you	675
+旅游保险	lv'you'bao'xian	1143
+旅游税	lv'you'shui	396
+旅游管理	lv'you'guan'li	1044
+旅游管理类	lv'you'guan'li'lei	10
+旅游警示	lv'you'jing'shi	598
+最佳旅游乡村	zui'jia'lv'you'xiang'cun	10
+生态旅游	sheng'tai'lv'you	1210
+管理学	guan'li'xue	5115
+过度旅游	guo'du'lv'you	10

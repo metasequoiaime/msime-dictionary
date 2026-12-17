@@ -1,0 +1,29 @@
+# msime pinyin-next pack: 兽娘动物园
+# source: 中文维基百科条目「動物朋友」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+八百万	ba'bai'wan	543
+动物女孩	dong'wu'nv'hai	10
+动物朋友	dong'wu'peng'you	688
+咕噜噜	gu'lu'lu	229
+大犰狳	da'qiu'yu	171
+大穿山甲	da'chuan'shan'jia	10
+天蓝怪	tian'lan'guai	10
+巴布亚企鹅	ba'bu'ya'qi'e	10
+幸运兽	xing'yun'shou	10
+未来	wei'lai	171764
+杰帕力公园	jie'pa'li'gong'yuan	10
+杰帕力馒头	jie'pa'li'man'tou	10
+汉波德企鹅	han'bo'de'qi'e	10
+浣熊	huan'xiong	559
+狞猫	ning'mao	92
+皇家企鹅	huang'jia'qi'e	10
+皇帝企鹅	huang'di'qi'e	10
+砂之星	sha'zhi'xing	10
+耳廓狐	er'kuo'hu	9
+背包	bei'bao	13552
+葡萄君	pu'tao'jun	522
+薮猫	sou'mao	86
+角川	jiao'chuan	115
+跳岩企鹅	tiao'yan'qi'e	52
+达纪	da'ji	10

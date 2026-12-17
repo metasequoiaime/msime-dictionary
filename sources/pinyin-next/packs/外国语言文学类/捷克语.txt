@@ -1,0 +1,39 @@
+# msime pinyin-next pack: 捷克语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「捷克语」（专业代码 050229）；词条取自中文维基百科分类 Category:捷克语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+哈耶克	ha'ye'ke	1897
+响音	xiang'yin	10
+塞弗特	sai'fu'te	10
+完成体	wan'cheng'ti	706
+小品词	xiao'pin'ci	396
+指小词	zhi'xiao'ci	10
+捷克中心	jie'ke'zhong'xin	10
+捷克共和国	jie'ke'gong'he'guo	10
+捷克斯洛伐克	jie'ke'si'luo'fa'ke	1
+捷克斯洛伐克语言	jie'ke'si'luo'fa'ke'yu'yan	10
+捷克语	jie'ke'yu	192
+捷克语字母	jie'ke'yu'zi'mu	10
+捷克语文法	jie'ke'yu'wen'fa	10
+捷克语格变化	jie'ke'yu'ge'bian'hua	10
+捷克语正字法	jie'ke'yu'zheng'zi'fa	10
+捷克语盲文	jie'ke'yu'mang'wen	10
+捷克语语序	jie'ke'yu'yu'xu	10
+捷克语语法	jie'ke'yu'yu'fa	10
+捷克语音系	jie'ke'yu'yin'xi	10
+摩拉维亚方言	mo'la'wei'ya'fang'yan	10
+斯拉夫语法体	si'la'fu'yu'fa'ti	10
+未完成体	wei'wan'cheng'ti	10
+波希米亚	bo'xi'mi'ya	445
+波希米亚学	bo'xi'mi'ya'xue	10
+狡猾的小狐狸	jiao'hua'de'xiao'hu'li	10
+耶赫	ye'he	10
+被出卖的新嫁娘	bei'chu'mai'de'xin'jia'niang	10
+词尾	ci'wei	2056
+语态	yu'tai	587
+诺伊曼	nuo'yi'man	382
+诺沃特尼	nuo'wo'te'ni	1
+连接词	lian'jie'ci	1470
+雅各宾	ya'ge'bin	10
+露莎卡	lu'sha'ka	10

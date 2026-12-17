@@ -1,0 +1,30 @@
+# msime pinyin-next pack: 僧伽罗语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「僧伽罗语」（专业代码 050219）；词条取自中文维基百科分类 Category:僧伽罗语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+僧伽罗文	seng'qie'luo'wen	10
+僧伽罗盲文	seng'qie'luo'mang'wen	10
+僧伽罗语	seng'jia'luo'yu	1
+分支	fen'zhi	16450
+动词性形容词	dong'ci'xing'xing'rong'ci	10
+卫塞节	wei'sai'jie	3
+埃卢语	ai'lu'yu	10
+复合词	fu'he'ci	257
+大史	da'shi	48
+婆罗多盲文	po'luo'duo'mang'wen	10
+婆罗米文	po'luo'mi'wen	10
+存在动词	cun'zai'dong'ci	10
+文法化	wen'fa'hua	10
+斯里兰卡宪法	si'li'lan'ka'xian'fa	10
+梵天	fan'tian	191
+涅盘	nie'pan	10
+维阇耶	wei'du'ye	10
+羯陵伽	jie'ling'ga	10
+菩萨	pu'sa	2710
+辅音丛	fu'yin'cong	10
+达语语	da'yu'yu	10
+连词	lian'ci	1485
+释迦牟尼	shi'jia'mu'ni	1184
+长辅音	zhang'fu'yin	10
+非限定子句	fei'xian'ding'zi'ju	10

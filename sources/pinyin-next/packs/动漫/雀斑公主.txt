@@ -1,0 +1,19 @@
+# msime pinyin-next pack: 雀斑公主
+# source: 中文维基百科条目「龍與雀斑公主」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中井	zhong'jing	10
+吉谷	ji'gu	10
+喜多	xi'duo	10
+奥本	ao'ben	10
+寺田	si'tian	749
+小铃的母亲	xiao'ling'de'mu'qin	10
+小铃的父亲	xiao'ling'de'fu'qin	10
+畑中	tian'zhong	10
+福加	fu'jia	10
+福斯	fu'si	766
+童书版	tong'shu'ban	10
+耶利内克	ye'li'nei'ke	53
+贾斯汀	jia'si'ting	659
+鲸鱼	jing'yu	3865
+龙与雀斑公主	long'yu'que'ban'gong'zhu	10

@@ -1,0 +1,36 @@
+# msime pinyin-next pack: 航空运动
+# source: 教育部《普通高等学校本科专业目录（2026年）》0402 体育学类 的专业「航空运动」（专业代码 040217TK）；词条取自中文维基百科分类 Category:航空运动 及其子分类的条目标题，以及 教育学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+人力航空器	ren'li'hang'kong'qi	10
+动力悬挂滑翔机	dong'li'xuan'gua'hua'xiang'ji	10
+动力滑翔机	dong'li'hua'xiang'ji	10
+可倾斜旋翼机	ke'qing'xie'xuan'yi'ji	10
+可操纵气球	ke'cao'zong'qi'qiu	10
+太阳能飞行器	tai'yang'neng'fei'xing'qi	10
+悬挂滑翔及滑翔伞	xuan'gua'hua'xiang'ji'hua'xiang'san	10
+接力飞行	jie'li'fei'xing	10
+无人航空器	wu'ren'hang'kong'qi	10
+模型飞机	mo'xing'fei'ji	22
+滑翔机	hua'xiang'ji	606
+滑翔机特技飞行	hua'xiang'ji'te'ji'fei'xing	10
+热气球	re'qi'qiu	933
+特技飞行	te'ji'fei'xing	47
+电动力飞行器	dian'dong'li'fei'xing'qi	10
+直升机	zhi'sheng'ji	7319
+空天飞行器	kong'tian'fei'xing'qi	10
+精确飞行	jing'que'fei'xing	10
+自由气球	zi'you'qi'qiu	52
+自转旋翼机	zi'zhuan'xuan'yi'ji	10
+航天模型	hang'tian'mo'xing	1
+航天飞行	hang'tian'fei'xing	132
+航天飞行器	hang'tian'fei'xing'qi	10
+航空模型	hang'kong'mo'xing	22
+航空运动	hang'kong'yun'dong	1
+超轻型飞行器及动力伞	chao'qing'xing'fei'xing'qi'ji'dong'li'san	10
+跳伞	tiao'san	2368
+通用航空	tong'yong'hang'kong	154
+领航飞行	ling'hang'fei'xing	10
+飞机特技飞行	fei'ji'te'ji'fei'xing	10
+飞艇	fei'ting	2528

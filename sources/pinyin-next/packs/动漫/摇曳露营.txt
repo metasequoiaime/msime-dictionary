@@ -1,0 +1,19 @@
+# msime pinyin-next pack: 摇曳露营
+# source: 中文维基百科条目「搖曳露營△」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+八代遥	ba'dai'yao	10
+北原帆夏	bei'yuan'fan'xia	10
+叡山电铁	rui'shan'dian'tie	10
+在这个地方	zai'zhe'ge'di'fang	1
+夜叉神峠	ye'cha'shen'qia	10
+大畑伸太郎	da'tian'shen'tai'lang	1
+富士宫市	fu'shi'gong'shi	10
+富士急乐园	fu'shi'ji'le'yuan	10
+富士急行	fu'shi'ji'xing	10
+小川香织	xiao'chuan'xiang'zhi	10
+小谷旭	xiao'gu'xu	10
+河本邦弘	he'ben'bang'hong	279
+知多理惠	zhi'duo'li'hui	10
+闪耀幻想曲	shan'yao'huan'xiang'qu	10
+饭田先生	fan'tian'xian'sheng	10
