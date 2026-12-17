@@ -32,6 +32,8 @@
 
 `sources/pinyin-next/packs/电视剧/`、`电影/`、`书籍/` 下按作品建立词库：词条是中文维基百科该作品条目及其同名分类、子分类、内链、角色/人物章节与角色列表页的标题，2026-12-17 通过 MediaWiki API 获取，CC BY-SA 4.0，署名为中文维基百科贡献者。标题转简体、去掉消歧义括号、只收 2-8 个汉字，剔除真人、公司、奖项、列表等条目，读音与权重规则同上。`学校/` 由原 `教育/` 改名，收录大学名称、本科专业目录与高职专科专业目录。
 
+`sources/pinyin-next/packs/品牌/` 下按商品品牌分类建立 `通用.txt` 与 `汽车品牌.txt`、`数码电子品牌.txt`、`食品饮料品牌.txt`、`服饰品牌.txt`、`美妆个护品牌.txt`、`家居品牌.txt`、`互联网平台.txt`、`奢侈品品牌.txt`、`运动品牌.txt`、`钟表珠宝品牌.txt`、`零售品牌.txt`、`其他品牌.txt`：词条取自中文维基百科品牌、商标及相关商品品牌分类的条目标题，2026-12-17 通过 MediaWiki API 获取，CC BY-SA 4.0，署名为中文维基百科贡献者；按 Wikidata P31（CC0）剔除人物、组织、作品等条目，标题转简体、去掉消歧义括号、只收 2-10 个汉字，读音与权重规则同上。
+
 ## rime-ice-only 审核差集
 
 `sources/pinyin/rime-ice-only/` 的四份 `*-only-entries.txt` / `*-only-words.txt` 是从本仓 `rime-ice.txt`、`rime-ice-supplement.txt` 筛选的审核资料：以 `sources/pinyin/wanxiang/` 全部词表为排除集合，按词的原始字面排除已收录的词，保留原始读音和权重，按权重排序，附源行号并另生成去重词清单。词条来源为 [iDvel/rime-ice](https://github.com/iDvel/rime-ice)，沿用 GPL-3.0 及原表历史修正和权重改编的来源说明。比较集合来自作者 amzxyz 的万象词库数据仓库 [amzxyz/rime-wanxiang-data](https://github.com/amzxyz/rime-wanxiang-data)（词库数据源自同作者 [RIME-LMDG](https://github.com/amzxyz/RIME-LMDG)），按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 使用。未改写上游原文件，也不将此差集再次加入发布构建；不代表逐词审定的新增词清单。实际输入的上游提交、逐文件 SHA-256、脚本 SHA-256 与生成文件摘要保存在目录内的 `manifest.json`，生成规则与命令见该目录 `README.md`。此目录属于本项目生成的派生审核数据，不声称是上游原样文件；未新增第三方数据来源。

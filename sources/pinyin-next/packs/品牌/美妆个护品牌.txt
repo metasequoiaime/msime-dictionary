@@ -1,0 +1,16 @@
+# msime pinyin-next pack: 美妆个护品牌
+# source: 中文维基百科与美妆个护品牌相关的品牌分类条目标题（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；按 Wikidata P31（CC0）剔除人物、组织、作品等条目
+# 本目录共有词汇见同目录 通用.txt；处理规则同 通用.txt
+# word	pinyin	weight
+个人护理用品	ge'ren'hu'li'yong'pin	10
+完美日记	wan'mei'ri'ji	74
+尔木萄	er'mu'tao	10
+我的美丽日记	wo'de'mei'li'ri'ji	10
+杰士邦	jie'shi'bang	47
+毛戈平	mao'ge'ping	74
+瑕辟	xia'pi	10
+白人牙膏	bai'ren'ya'gao	10
+美体小铺	mei'ti'xiao'pu	53
+美妆个护品牌	mei'zhuang'ge'hu'pin'pai	10
+自然堂	zi'ran'tang	675
+薇婷	wei'ting	10

@@ -1,0 +1,30 @@
+# msime pinyin-next pack: 汽车品牌
+# source: 中文维基百科与汽车品牌相关的品牌分类条目标题（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；按 Wikidata P31（CC0）剔除人物、组织、作品等条目
+# 本目录共有词汇见同目录 通用.txt；处理规则同 通用.txt
+# word	pinyin	weight
+三菱扶桑卡客车	san'ling'fu'sang'ka'ke'che	10
+东克沃特	dong'ke'wo'te	10
+乐驰	le'chi	580
+信赖汽车	xin'lai'qi'che	10
+利兰	li'lan	10
+君主	jun'zhu	9721
+客车制造	ke'che'zhi'zao	10
+弗隆特纳克	fu'long'te'na'ke	10
+比雅久	bi'ya'jiu	10
+汽车与潜艇相撞事故	qi'che'yu'qian'ting'xiang'zhuang'shi'gu	10
+汽车品牌	qi'che'pin'pai	1319
+皮耶希汽车	pi'ye'xi'qi'che	10
+福特好帮手	fu'te'hao'bang'shou	10
+福特征服者	fu'te'zheng'fu'zhe	10
+福特福克斯	fu'te'fu'ke'si	10
+福特警用车辆	fu'te'jing'yong'che'liang	10
+福特野马	fu'te'ye'ma	814
+福特金牛座	fu'te'jin'niu'zuo	10
+街道与赛车技术	jie'dao'yu'sai'che'ji'shu	10
+观致汽车	guan'zhi'qi'che	680
+诺布尔汽车	nuo'bu'er'qi'che	10
+谢尔比美国	xie'er'bi'mei'guo	10
+迷你	mi'ni	5011
+霍顿	huo'dun	176
+青年莲花汽车	qing'nian'lian'hua'qi'che	10
+马来西亚第二国产车	ma'lai'xi'ya'di'er'guo'chan'che	10
