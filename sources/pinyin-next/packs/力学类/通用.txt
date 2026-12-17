@@ -1,0 +1,19 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》工学 / 0801 力学类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+力学类	li'xue'lei	783
+动态力学分析	dong'tai'li'xue'fen'xi	10
+地球动力学	di'qiu'dong'li'xue	1
+太空动力学	tai'kong'dong'li'xue	10
+岩石力学	yan'shi'li'xue	28
+工业空气动力学	gong'ye'kong'qi'dong'li'xue	10
+工学	gong'xue	1840
+材料力学	cai'liao'li'xue	1193
+核酸热力学	he'suan're'li'xue	10
+水力学	shui'li'xue	122
+生理药代动力学建模	sheng'li'yao'dai'dong'li'xue'jian'mo	10
+社会静力学	she'hui'jing'li'xue	10
+结构力学	jie'gou'li'xue	1476
+腔量子电动力学	qiang'liang'zi'dian'dong'li'xue	10
+药物代谢动力学	yao'wu'dai'xie'dong'li'xue	10

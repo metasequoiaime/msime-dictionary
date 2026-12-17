@@ -1,0 +1,23 @@
+# msime pinyin-next pack: 壮医学
+# source: 教育部《普通高等学校本科专业目录（2026年）》1005 中医学类 的专业「壮医学」（专业代码 100506K）；词条取自中文维基百科分类 Category:壮医学 及其子分类的条目标题，以及 医学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中国传统医学	zhong'guo'chuan'tong'yi'xue	1
+人工智慧幻觉	ren'gong'zhi'hui'huan'jue	10
+口耳相传	kou'er'xiang'chuan	675
+壮医学	zhuang'yi'xue	10
+壮药	zhuang'yao	10
+大型语言模型	da'xing'yu'yan'mo'xing	10
+广西壮族自治区卫生厅	guang'xi'zhuang'zu'zi'zhi'qu'wei'sheng'ting	10
+武鸣区	wu'ming'qu	152
+班秀文	ban'xiu'wen	10
+维吾尔医学	wei'wu'er'yi'xue	10
+罗泊湾一号墓	luo'po'wan'yi'hao'mu	10
+花山岩画	hua'shan'yan'hua	10
+苎麻	zhu'ma	546
+贵港市	gui'gang'shi	13
+非物质文化遗产	fei'wu'zhi'wen'hua'yi'chan	1
+马头镇	ma'tou'zhen	339
+黄汉儒	huang'han'ru	10
+黄瑾明	huang'jin'ming	10

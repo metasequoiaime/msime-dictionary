@@ -1,0 +1,20 @@
+# msime pinyin-next pack: 丧钟为谁而鸣
+# source: 中文维基百科条目「丧钟为谁而鸣」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+丧钟为谁而鸣	sang'zhong'wei'shui'er'ming	10
+安瑟莫	an'se'mo	10
+巴勃罗	ba'bo'luo	1
+急流的春天	ji'liu'de'chun'tian	10
+战地钟声	zhan'di'zhong'sheng	22
+故事集	gu'shi'ji	443
+比拉尔	bi'la'er	28
+河流中的岛	he'liu'zhong'de'dao	10
+海明威英雄	hai'ming'wei'ying'xiong	10
+爱与战争	ai'yu'zhan'zheng	225
+玛丽亚	ma'li'ya	10
+真实的前线	zhen'shi'de'qian'xian	10
+短篇小说集	duan'pian'xiao'shuo'ji	10
+虽有犹无	sui'you'you'wu	10
+雨中的猫	yu'zhong'de'mao	10
+非洲的青山	fei'zhou'de'qing'shan	10

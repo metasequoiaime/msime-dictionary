@@ -1,0 +1,14 @@
+# msime pinyin-next pack: 禁闭岛
+# source: 中文维基百科条目「禁闭岛」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+公众演讲	gong'zhong'yan'jiang	10
+剃须记	ti'xu'ji	10
+希腊新娘	xi'la'xin'niang	10
+疯狗马子	feng'gou'ma'zi	10
+禁闭岛	jin'bi'dao	411
+米兰制造	mi'lan'zhi'zao	10
+致命赌局	zhi'ming'du'ju	10
+隔离岛	ge'li'dao	372
+非恋不可	fei'lian'bu'ke	10
+黑街追缉令	hei'jie'zhui'ji'ling	10

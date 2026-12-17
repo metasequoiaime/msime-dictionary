@@ -1,0 +1,12 @@
+# msime pinyin-next pack: 死魂灵
+# source: 中文维基百科条目「死魂灵」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+五月之夜	wu'yue'zhi'ye	10
+可怕的复仇	ke'pa'de'fu'chou	10
+小品集	xiao'pin'ji	454
+小说片段	xiao'shuo'pian'duan	10
+彼得堡故事	bi'de'bao'gu'shi	10
+旧式地主	jiu'shi'di'zhu	10
+死魂灵	si'hun'ling	69
+米尔戈罗德	mi'er'ge'luo'de	10

@@ -1,0 +1,18 @@
+# msime pinyin-next pack: 阿基拉
+# source: 中文维基百科条目「亚基拉」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+二木真希子	er'mu'zhen'xi'zi	10
+亚基拉	ya'ji'la	10
+伞寿真理子	san'shou'zhen'li'zi	10
+作石贵浩	zuo'shi'gui'hao	10
+入江喜和	ru'jiang'xi'he	10
+冷笑大天使	leng'xiao'da'tian'shi	10
+南胜久	nan'sheng'jiu	10
+山本康人	shan'ben'kang'ren	10
+岛耕作	dao'geng'zuo	43
+平井和正	ping'jing'he'zheng	10
+平田弘史	ping'tian'hong'shi	10
+惠三朗	hui'san'lang	10
+日出处天子	ri'chu'chu'tian'zi	10
+望月峰太郎	wang'yue'feng'tai'lang	10

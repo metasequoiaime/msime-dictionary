@@ -1,0 +1,12 @@
+# msime pinyin-next pack: 未来机器人
+# source: 教育部《普通高等学校本科专业目录（2026年）》1400 未分类 的专业「未来机器人」（专业代码 140001TK）；词条取自中文维基百科分类 Category:未来机器人 及其子分类的条目标题，以及 交叉学科 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+云机器人	yun'ji'qi'ren	10
+人形机器人	ren'xing'ji'qi'ren	10
+未来机器人	wei'lai'ji'qi'ren	10
+机器人	ji'qi'ren	28828
+机器人理财	ji'qi'ren'li'cai	10
+聊天机器人	liao'tian'ji'qi'ren	1
+聊天机器人精神病	liao'tian'ji'qi'ren'jing'shen'bing	10

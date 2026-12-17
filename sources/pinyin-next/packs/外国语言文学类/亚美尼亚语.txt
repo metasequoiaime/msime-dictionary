@@ -1,0 +1,40 @@
+# msime pinyin-next pack: 亚美尼亚语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「亚美尼亚语」（专业代码 050269T）；词条取自中文维基百科分类 Category:亚美尼亚语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+东亚美尼亚语	dong'ya'mei'ni'ya'yu	10
+中古亚美尼亚语	zhong'gu'ya'mei'ni'ya'yu	10
+亚美尼亚共和国	ya'mei'ni'ya'gong'he'guo	1
+亚美尼亚字母	ya'mei'ni'ya'zi'mu	10
+亚美尼亚盲文	ya'mei'ni'ya'mang'wen	10
+亚美尼亚语	ya'mei'ni'ya'yu	10
+亚美尼亚语方言	ya'mei'ni'ya'yu'fang'yan	10
+亚美尼亚语维基百科	ya'mei'ni'ya'yu'wei'ji'bai'ke	10
+亚美尼亚高原	ya'mei'ni'ya'gao'yuan	1
+加利福尼亚州	jia'li'fu'ni'ya'zhou	10
+原始亚美尼亚语	yuan'shi'ya'mei'ni'ya'yu	10
+古典亚美尼亚语	gu'dian'ya'mei'ni'ya'yu	10
+圆唇元音	yuan'chun'yuan'yin	688
+圣梅斯罗布	sheng'mei'si'luo'bu	10
+字母系统	zi'mu'xi'tong	10
+展唇元音	zhan'chun'yuan'yin	10
+巴尔干语言	ba'er'gan'yu'yan	10
+弗里吉亚语	fu'li'ji'ya'yu	10
+弹音	tan'yin	1
+罗美语	luo'mei'yu	10
+西亚美尼亚语	xi'ya'mei'ni'ya'yu	10
+连体字母	lian'ti'zi'mu	10
+键盘	jian'pan	22489
+阿依语	a'yi'yu	10
+阿内姆语	a'nei'mu'yu	10
+阿劳坎语系	a'lao'kan'yu'xi	10
+阿塔语	a'ta'yu	10
+阿尔吉克语系	a'er'ji'ke'yu'xi	10
+阿拉瓦克语族	a'la'wa'ke'yu'zu	10
+阿本语	a'ben'yu	10
+阿鲁纳恰尔语言	a'lu'na'qia'er'yu'yan	10
+霍坎语系	huo'kan'yu'xi	10
+韦达语	wei'da'yu	10
+马宁里达语系	ma'ning'li'da'yu'xi	10
+马雅语系	ma'ya'yu'xi	10

@@ -1,0 +1,42 @@
+# msime pinyin-next pack: 大红灯笼高高挂
+# source: 中文维基百科条目「大红灯笼高高挂」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一夫多妻制	yi'fu'duo'qi'zhi	10
+一秒钟	yi'miao'zhong	3912
+七武士	qi'wu'shi	757
+三枪拍案惊奇	san'qiang'pai'an'jing'qi	10
+下女的诱惑	xia'nv'de'you'huo	10
+中国抗日战争	zhong'guo'kang'ri'zhan'zheng	10
+中央芭蕾舞团	zhong'yang'ba'lei'wu'tuan	10
+中央车站	zhong'yang'che'zhan	882
+丹顿事件	dan'dun'shi'jian	10
+主角	zhu'jue	73680
+人生不过如此	ren'sheng'bu'guo'ru'ci	10
+今生情未了	jin'sheng'qing'wei'liao	10
+代号美洲豹	dai'hao'mei'zhou'bao	10
+何赛飞	he'sai'fei	2415
+侯孝贤	hou'xiao'xian	1674
+侯炳莹	hou'bing'ying	10
+修女伊德	xiu'nv'yi'de	10
+倪震	ni'zhen	1398
+傅雷	fu'lei	270
+公牛	gong'niu	3347
+冲出亚马逊	chong'chu'ya'ma'xun	1
+凤凰琴	feng'huang'qin	35
+出走的孩子	chu'zou'de'hai'zi	10
+切肤欲谋	qie'fu'yu'mou	10
+刘德凯	liu'de'kai	104
+利益区域	li'yi'qu'yu	10
+十六号病房	shi'liu'hao'bing'fang	10
+十字街头	shi'zi'jie'tou	1
+十面埋伏	shi'mian'mai'fu	700
+千里走单骑	qian'li'zou'dan'qi	10
+半斤八两	ban'jin'ba'liang	2229
+卡门	ka'men	1796
+原野	yuan'ye	920
+可可西里	ke'ke'xi'li	1
+吉鸿昌	ji'hong'chang	63
+吴静娴	wu'jing'xian	10
+大红灯笼高高挂	da'hong'deng'long'gao'gao'gua	1
+大转折	da'zhuan'zhe	157

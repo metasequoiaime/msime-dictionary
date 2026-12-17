@@ -1,0 +1,10 @@
+# msime pinyin-next pack: 数码电子品牌
+# source: 中文维基百科与数码电子品牌相关的品牌分类条目标题（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；按 Wikidata P31（CC0）剔除人物、组织、作品等条目
+# 本目录共有词汇见同目录 通用.txt；处理规则同 通用.txt
+# word	pinyin	weight
+基辅牌照相机	ji'fu'pai'zhao'xiang'ji	10
+戴安娜相机	dai'an'na'xiang'ji	10
+数码电子品牌	shu'ma'dian'zi'pin'pai	10
+泽尼特	ze'ni'te	824
+特熙纳	te'xi'na	10
+魔灯	mo'deng	10

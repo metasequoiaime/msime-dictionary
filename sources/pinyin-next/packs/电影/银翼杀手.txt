@@ -1,0 +1,12 @@
+# msime pinyin-next pack: 银翼杀手
+# source: 中文维基百科条目「银翼杀手」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+吴汉章	wu'han'zhang	10
+影音	ying'yin	1620
+早年衰老症候群	zao'nian'shuai'lao'zheng'hou'qun	10
+期刊专题报导	qi'kan'zhuan'ti'bao'dao	10
+银翼杀手	yin'yi'sha'shou	1407
+银翼杀手主题	yin'yi'sha'shou'zhu'ti	10
+银翼杀手系列	yin'yi'sha'shou'xi'lie	10
+雨中泪水独白	yu'zhong'lei'shui'du'bai	10

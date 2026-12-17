@@ -1,0 +1,33 @@
+# msime pinyin-next pack: 雾都孤儿
+# source: 中文维基百科条目「雾都孤儿」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+三联书店	san'lian'shu'dian	945
+号志员	hao'zhi'yuan	10
+块肉余生记	kuai'rou'yu'sheng'ji	10
+奥丽华历险记	ao'li'hua'li'xian'ji	10
+孤星泪	gu'xing'lei	9
+孤星血泪	gu'xing'xue'lei	346
+孤雏泪	gu'chu'lei	446
+小杜丽	xiao'du'li	10
+小气财神	xiao'qi'cai'shen	10
+帮派	bang'pai	3058
+救贫法修正案	jiu'pin'fa'xiu'zheng'an	10
+文言	wen'yan	1853
+无声电影	wu'sheng'dian'ying	1
+殡仪馆	bin'yi'guan	1451
+济贫院	ji'pin'yuan	60
+熊友臻	xiong'you'zhen	10
+狄更斯	di'geng'si	1115
+网上文本	wang'shang'wen'ben	10
+美国纪行	mei'guo'ji'xing	10
+老古玩店	lao'gu'wan'dian	279
+艰难时世	jian'nan'shi'shi	28
+苦海孤雏	ku'hai'gu'chu	274
+荒凉山庄	huang'liang'shan'zhuang	10
+董贝父子	dong'bei'fu'zi	10
+蒋天佐	jiang'tian'zuo	10
+讽刺	feng'ci	21365
+讽刺画	feng'ci'hua	266
+雾都孤儿	wu'du'gu'er	1
+魏易	wei'yi	10

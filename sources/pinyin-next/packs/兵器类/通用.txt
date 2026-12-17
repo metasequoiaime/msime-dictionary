@@ -1,0 +1,12 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》工学 / 0821 兵器类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+兵器类	bing'qi'lei	10
+冷兵器	leng'bing'qi	2415
+分子科学与工程	fen'zi'ke'xue'yu'gong'cheng	10
+工学	gong'xue	1840
+智能控制	zhi'neng'kong'zhi	499
+武器系统	wu'qi'xi'tong	612
+爆炸性武器	bao'zha'xing'wu'qi	10
+食品科学与工程	shi'pin'ke'xue'yu'gong'cheng	10

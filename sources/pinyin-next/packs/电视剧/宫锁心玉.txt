@@ -1,0 +1,17 @@
+# msime pinyin-next pack: 宫锁心玉
+# source: 中文维基百科条目「宫锁心玉」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+中视	zhong'shi	1042
+中视重播	zhong'shi'chong'bo	10
+宫锁心玉	gong'suo'xin'yu	10
+宫锁沉香	gong'suo'chen'xiang	531
+宫锁珠帘	gong'suo'zhu'lian	10
+宫锁连城	gong'suo'lian'cheng	10
+延禧攻略	yan'xi'gong'lve	10
+我为宫狂	wo'wei'gong'kuang	279
+梦回	meng'hui	1127
+深宫谍影	shen'gong'die'ying	10
+苏茉儿传奇	su'mo'er'chuan'qi	10
+金枝欲孽	jin'zhi'yu'nie	10
+金枝欲孽贰	jin'zhi'yu'nie'er	10

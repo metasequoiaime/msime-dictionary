@@ -1,0 +1,36 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》工学 / 0805 能源动力类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+一次能源	yi'ci'neng'yuan	69
+不可再生能源	bu'ke'zai'sheng'neng'yuan	10
+世界能源消耗量	shi'jie'neng'yuan'xiao'hao'liang	10
+储能技术	chu'neng'ji'shu	796
+分子科学与工程	fen'zi'ke'xue'yu'gong'cheng	10
+动力式泵	dong'li'shi'beng	10
+动力机械	dong'li'ji'xie	35
+动力计	dong'li'ji	10
+劳动力市场	lao'dong'li'shi'chang	10
+劳动力市场买方垄断	lao'dong'li'shi'chang'mai'fang'long'duan	10
+台湾农业劳动力老化	tai'wan'nong'ye'lao'dong'li'lao'hua	10
+地球动力学	di'qiu'dong'li'xue	1
+太空动力学	tai'kong'dong'li'xue	10
+工业空气动力学	gong'ye'kong'qi'dong'li'xue	10
+工学	gong'xue	1840
+氢能载具	qing'neng'zai'ju	10
+流体动力	liu'ti'dong'li	1
+生理药代动力学建模	sheng'li'yao'dai'dong'li'xue'jian'mo	10
+能源	neng'yuan	13147
+能源催化剂	neng'yuan'cui'hua'ji	10
+能源动力类	neng'yuan'dong'li'lei	10
+能源外交	neng'yuan'wai'jiao	10
+能源审计	neng'yuan'shen'ji	68
+能源工程	neng'yuan'gong'cheng	10
+能源期货	neng'yuan'qi'huo	10
+能源科学	neng'yuan'ke'xue	1
+能源统计	neng'yuan'tong'ji	10
+能量与动力工程	neng'liang'yu'dong'li'gong'cheng	10
+腔量子电动力学	qiang'liang'zi'dian'dong'li'xue	10
+药物代谢动力学	yao'wu'dai'xie'dong'li'xue	10
+间歇性再生能源	jian'xie'xing'zai'sheng'neng'yuan	10
+食品科学与工程	shi'pin'ke'xue'yu'gong'cheng	10

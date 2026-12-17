@@ -1,0 +1,33 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》理学 / 0705 地理科学类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+产品地理标志	chan'pin'di'li'biao'zhi	1
+农业地理学	nong'ye'di'li'xue	10
+历史地理学	li'shi'di'li'xue	1
+古代的地理学	gu'dai'de'di'li'xue	10
+古地理学	gu'di'li'xue	369
+地理中心	di'li'zhong'xin	639
+地理位置	di'li'wei'zhi	13427
+地理信息系统	di'li'xin'xi'xi'tong	1
+地理区隔定价	di'li'qu'ge'ding'jia	10
+地理哲学	di'li'zhe'xue	10
+地理壳	di'li'ke	10
+地理学	di'li'xue	2415
+地理学史	di'li'xue'shi	297
+地理工程学	di'li'gong'cheng'xue	10
+地理扩散	di'li'kuo'san	10
+地理数量方法	di'li'shu'liang'fang'fa	10
+地理标志保护	di'li'biao'zhi'bao'hu	10
+地理科学类	di'li'ke'xue'lei	1
+地理系统	di'li'xi'tong	284
+地理语言学	di'li'yu'yan'xue	10
+工业地理学	gong'ye'di'li'xue	10
+数理地理	shu'li'di'li	10
+环境规划	huan'jing'gui'hua	63
+理学	li'xue	2289
+经济地理学	jing'ji'di'li'xue	1
+色彩民俗地理	se'cai'min'su'di'li	10
+语言地理学	yu'yan'di'li'xue	10
+食品地理学	shi'pin'di'li'xue	10
+马克思主义地理学	ma'ke'si'zhu'yi'di'li'xue	10

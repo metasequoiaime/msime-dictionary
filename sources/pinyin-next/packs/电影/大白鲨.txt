@@ -1,0 +1,56 @@
+# msime pinyin-next pack: 大白鲨
+# source: 中文维基百科条目「大白鲨」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+三叠纪	san'die'ji	251
+下加利福尼亚	xia'jia'li'fu'ni'ya	10
+中新世	zhong'xin'shi	688
+二叠纪	er'die'ji	242
+二名法	er'ming'fa	3
+亚热带	ya're'dai	625
+交配	jiao'pei	2682
+伏击捕食者	fu'ji'bu'shi'zhe	10
+侏罗纪	zhu'luo'ji	794
+保护动物	bao'hu'dong'wu	741
+保护状况	bao'hu'zhuang'kuang	752
+公牛鲨	gong'niu'sha	10
+冲浪	chong'lang	2842
+前寒武纪	qian'han'wu'ji	126
+动物多样性网	dong'wu'duo'yang'xing'wang	10
+动物界	dong'wu'jie	644
+化石	hua'shi	9144
+半咸水	ban'xian'shui	52
+南非	nan'fei	3423
+卵胎生	luan'tai'sheng	25
+古近纪	gu'jin'ji	44
+同物异名	tong'wu'yi'ming	657
+哈贝尔鲨	ha'bei'er'sha	10
+哺乳类	bu'ru'lei	788
+噬人鲨属	shi'ren'sha'shu	10
+地中海	di'zhong'hai	4669
+夏威夷	xia'wei'yi	2386
+大洋洲	da'yang'zhou	669
+大白鲨	da'bai'sha	967
+大西洋	da'xi'yang	2782
+奥陶纪	ao'tao'ji	157
+子宫	zi'gong	3206
+学名	xue'ming	2185
+官方	guan'fang	92617
+寒武纪	han'wu'ji	1127
+巨牙鲨	ju'ya'sha	25
+干斯拜	gan'si'bai	10
+开放生命之树	kai'fang'sheng'ming'zhi'shu	10
+志留纪	zhi'liu'ji	53
+恢复力稳定性	hui'fu'li'wen'ding'xing	10
+拉丁文	la'ding'wen	1774
+拟噬人鲨属	ni'shi'ren'sha'shu	10
+掠食性鱼类	lve'shi'xing'yu'lei	10
+新近纪	xin'jin'ji	293
+易危物种	yi'wei'wu'zhong	544
+智利	zhi'li	5987
+死亡	si'wang	71046
+泥盆纪	ni'pen'ji	157
+活化石	huo'hua'shi	896
+浅海	qian'hai	379
+浮游生物界	fu'you'sheng'wu'jie	10
+海洋哺乳动物	hai'yang'bu'ru'dong'wu	10

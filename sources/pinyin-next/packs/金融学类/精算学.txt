@@ -1,0 +1,31 @@
+# msime pinyin-next pack: 精算学
+# source: 教育部《普通高等学校本科专业目录（2026年）》0203 金融学类 的专业「精算学」（专业代码 020308T）；词条取自中文维基百科分类 Category:精算学 及其子分类的条目标题，以及 经济学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+会计	kuai'ji	24665
+全日制	quan'ri'zhi	6462
+内含价值	nei'han'jia'zhi	603
+利息	li'xi	26213
+加拿大	jia'na'da	20297
+医科	yi'ke	3683
+半年制	ban'nian'zhi	500
+学士	xue'shi	4054
+工伤保险	gong'shang'bao'xian	1171
+工商管理学士	gong'shang'guan'li'xue'shi	10
+工程	gong'cheng	41056
+概率论	gai'lv'lun	1170
+法国	fa'guo	4521
+理学硕士	li'xue'shuo'shi	283
+硕士	shuo'shi	47972
+社会科学	she'hui'ke'xue	3523
+精算学	jing'suan'xue	141
+精算符号	jing'suan'fu'hao	10
+统计	tong'ji	59261
+罗致光	luo'zhi'guang	10
+证据排除法则	zheng'ju'pai'chu'fa'ze	10
+财务	cai'wu	27170
+贴现	tie'xian	3256
+预期寿命	yu'qi'shou'ming	766
+香港高级程度会考	xiang'gang'gao'ji'cheng'du'hui'kao	10
+高等数学	gao'deng'shu'xue	3413

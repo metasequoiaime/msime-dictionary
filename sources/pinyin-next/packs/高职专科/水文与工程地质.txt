@@ -1,0 +1,27 @@
+# msime pinyin-next pack: 水文与工程地质
+# source: 教育部《职业教育专业目录（2021年）》高职专科 资源环境与安全大类 / 地质类 的专业「水文与工程地质」（专业代码 420202）；词条取自中文维基百科分类 Category:水文与工程地质 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+仿生科学与工程	fang'sheng'ke'xue'yu'gong'cheng	10
+储能科学与工程	chu'neng'ke'xue'yu'gong'cheng	10
+单车运输计划与工程	dan'che'yun'shu'ji'hua'yu'gong'cheng	10
+咖啡科学与工程	ka'fei'ke'xue'yu'gong'cheng	10
+智慧牧业科学与工程	zhi'hui'mu'ye'ke'xue'yu'gong'cheng	10
+木材科学与工程	mu'cai'ke'xue'yu'gong'cheng	10
+武器系统与工程	wu'qi'xi'tong'yu'gong'cheng	10
+水文与工程地质	shui'wen'yu'gong'cheng'di'zhi	10
+深地科学与工程	shen'di'ke'xue'yu'gong'cheng	10
+环境科学与工程	huan'jing'ke'xue'yu'gong'cheng	10
+盐碱地科学与工程	yan'jian'di'ke'xue'yu'gong'cheng	10
+碳中和科学与工程	tan'zhong'he'ke'xue'yu'gong'cheng	10
+碳储科学与工程	tan'chu'ke'xue'yu'gong'cheng	10
+种子科学与工程	zhong'zi'ke'xue'yu'gong'cheng	10
+系统科学与工程	xi'tong'ke'xue'yu'gong'cheng	10
+给排水科学与工程	ji'pai'shui'ke'xue'yu'gong'cheng	1
+能源科学与工程	neng'yuan'ke'xue'yu'gong'cheng	10
+草坪科学与工程	cao'ping'ke'xue'yu'gong'cheng	10
+菌物科学与工程	jun'wu'ke'xue'yu'gong'cheng	10
+资源循环科学与工程	zi'yuan'xun'huan'ke'xue'yu'gong'cheng	10
+软物质科学与工程	ruan'wu'zhi'ke'xue'yu'gong'cheng	10
+防灾减灾科学与工程	fang'zai'jian'zai'ke'xue'yu'gong'cheng	10

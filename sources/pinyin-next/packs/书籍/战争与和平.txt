@@ -1,0 +1,16 @@
+# msime pinyin-next pack: 战争与和平
+# source: 中文维基百科条目「战争与和平」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+亚历山大一世	ya'li'shan'da'yi'shi	1
+俄法战争	e'fa'zhan'zheng	10
+俄罗斯贵族	e'luo'si'gui'zu	10
+共济会	gong'ji'hui	829
+博罗季诺	bo'luo'ji'nuo	486
+博罗金诺	bo'luo'jin'nuo	10
+博罗金诺战役	bo'luo'jin'nuo'zhan'yi	10
+圣彼得堡	sheng'bi'de'bao	1259
+奥地利帝国	ao'di'li'di'guo	1
+库图佐夫	ku'tu'zuo'fu	10
+心理分析	xin'li'fen'xi	706
+战争与和平	zhan'zheng'yu'he'ping	10

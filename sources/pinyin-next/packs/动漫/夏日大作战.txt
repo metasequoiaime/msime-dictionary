@@ -1,0 +1,38 @@
+# msime pinyin-next pack: 夏日大作战
+# source: 中文维基百科条目「夏日大作戰」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+三轮直美	san'lun'zhi'mei	10
+上条安里	shang'tiao'an'li	10
+上田梦人	shang'tian'meng'ren	10
+中村正	zhong'cun'zheng	164
+佐久间敬	zuo'jiu'jian'jing	10
+加笔修正版	jia'bi'xiu'zheng'ban	10
+单行本	dan'xing'ben	1510
+夏日大作战	xia'ri'da'zuo'zhan	10
+小矶健二	xiao'ji'jian'er	10
+池泽佳主马	chi'ze'jia'zhu'ma	10
+池泽圣美	chi'ze'sheng'mei	10
+筿原和雄	xiao'yuan'he'xiong	10
+筿原夏希	xiao'yuan'xia'xi	10
+筿原雪子	xiao'yuan'xue'zi	10
+阵内万作	zhen'nei'wan'zuo	10
+阵内万助	zhen'nei'wan'zhu	10
+阵内万理子	zhen'nei'wan'li'zi	10
+阵内了平	zhen'nei'le'ping	10
+阵内侘助	zhen'nei'cha'zhu	10
+阵内克彦	zhen'nei'ke'yan	10
+阵内典子	zhen'nei'dian'zi	10
+阵内加奈	zhen'nei'jia'nai	10
+阵内太助	zhen'nei'tai'zhu	10
+阵内奈奈	zhen'nei'nai'nai	10
+阵内理一	zhen'nei'li'yi	10
+阵内理香	zhen'nei'li'xiang	10
+阵内由美	zhen'nei'you'mei	10
+阵内真悟	zhen'nei'zhen'wu	10
+阵内真绪	zhen'nei'zhen'xu	10
+阵内祐平	zhen'nei'you'ping	10
+阵内翔太	zhen'nei'xiang'tai	10
+阵内荣	zhen'nei'rong	10
+阵内赖彦	zhen'nei'lai'yan	10
+阵内邦彦	zhen'nei'bang'yan	10

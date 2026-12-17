@@ -1,0 +1,14 @@
+# msime pinyin-next pack: 我不是药神
+# source: 中文维基百科条目「我不是药神」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+候鸟之爱	hou'niao'zhi'ai	10
+出走的决心	chu'zou'de'jue'xin	10
+善男信女	shan'nan'xin'nv	747
+嘻游记	xi'you'ji	10
+坏猴子影业	huai'hou'zi'ying'ye	10
+大地儿女	da'di'er'nv	10
+大山来了	da'shan'lai'le	10
+大汉双雄	da'han'shuang'xiong	10
+天使不寂寞	tian'shi'bu'ji'mo	10
+我不是药神	wo'bu'shi'yao'shen	10

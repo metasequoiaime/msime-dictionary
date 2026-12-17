@@ -1,0 +1,25 @@
+# msime pinyin-next pack: 杀死一只知更鸟
+# source: 中文维基百科条目「杀死一只知更鸟」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+主日学	zhu'ri'xue	3
+假小子	jia'xiao'zi	371
+先驱报	xian'qu'bao	63
+冠蓝鸦	guan'lan'ya	490
+刻板印象	ke'ban'yin'xiang	5869
+勇气	yong'qi	19223
+华尔街日报	hua'er'jie'ri'bao	1
+南北战争	nan'bei'zhan'zheng	1206
+占士邦	zhan'shi'bang	3
+原告	yuan'gao	7775
+反舌鸟	fan'she'niao	414
+同情者	tong'qing'zhe	148
+同理心	tong'li'xin	3325
+吗啡	ma'fei	1501
+国会图书馆	guo'hui'tu'shu'guan	10
+塔斯卡卢萨	ta'si'ka'lu'sa	10
+大地	da'di	5809
+大西洋	da'xi'yang	2782
+奥斯卡金像奖	ao'si'ka'jin'xiang'jiang	10
+挑战性书目	tiao'zhan'xing'shu'mu	10
+杀死一只知更鸟	sha'si'yi'zhi'zhi'geng'niao	10

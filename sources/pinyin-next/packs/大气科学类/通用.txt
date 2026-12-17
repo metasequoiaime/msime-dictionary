@@ -1,0 +1,19 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》理学 / 0706 大气科学类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+地球物理学	di'qiu'wu'li'xue	1
+地球能量收支	di'qiu'neng'liang'shou'zhi	10
+大气扩散模式	da'qi'kuo'san'mo'shi	10
+大气探测	da'qi'tan'ce	10
+大气污染控制	da'qi'wu'ran'kong'zhi	1
+大气污染控制工程	da'qi'wu'ran'kong'zhi'gong'cheng	10
+大气物理学	da'qi'wu'li'xue	10
+大气科学	da'qi'ke'xue	327
+大气科学类	da'qi'ke'xue'lei	10
+大气窗	da'qi'chuang	10
+气象学	qi'xiang'xue	421
+气象站	qi'xiang'zhan	273
+水文气象学	shui'wen'qi'xiang'xue	10
+污染气象学	wu'ran'qi'xiang'xue	10
+理学	li'xue	2289

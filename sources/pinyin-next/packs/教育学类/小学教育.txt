@@ -1,0 +1,30 @@
+# msime pinyin-next pack: 小学教育
+# source: 教育部《普通高等学校本科专业目录（2026年）》0401 教育学类 的专业「小学教育」（专业代码 040107）；词条取自中文维基百科分类 Category:小学教育 及其子分类的条目标题，以及 教育学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+世界人权宣言	shi'jie'ren'quan'xuan'yan	1
+中华人民共和国	zhong'hua'ren'min'gong'he'guo	10
+中华民国国民教育	zhong'hua'min'guo'guo'min'jiao'yu	10
+中正区	zhong'zheng'qu	26
+义务教育法	yi'wu'jiao'yu'fa	10
+九年国民教育	jiu'nian'guo'min'jiao'yu	10
+公共利益	gong'gong'li'yi	659
+千禧年发展目标	qian'xi'nian'fa'zhan'mu'biao	10
+南亚	nan'ya	1821
+台北市	tai'bei'shi	450
+台湾教育	tai'wan'jiao'yu	1
+国民小学	guo'min'xiao'xue	1215
+国民教育	guo'min'jiao'yu	166
+大美百科全书	da'mei'bai'ke'quan'shu	10
+威尔斯	wei'er'si	697
+小学教育	xiao'xue'jiao'yu	732
+工业革命	gong'ye'ge'ming	4123
+撒哈拉以南非洲	sa'ha'la'yi'nan'fei'zhou	1
+教育指数	jiao'yu'zhi'shu	10
+正规教育	zheng'gui'jiao'yu	148
+永续发展目标	yong'xu'fa'zhan'mu'biao	10
+算术	suan'shu	1718
+美国国家教育统计中心	mei'guo'guo'jia'jiao'yu'tong'ji'zhong'xin	10
+英格兰	ying'ge'lan	8252
+读写能力	du'xie'neng'li	380

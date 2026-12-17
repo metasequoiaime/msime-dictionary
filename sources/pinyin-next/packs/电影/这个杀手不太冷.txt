@@ -1,0 +1,36 @@
+# msime pinyin-next pack: 这个杀手不太冷
+# source: 中文维基百科条目「这个杀手不太冷」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+亚特兰提斯	ya'te'lan'ti'si	1
+俄罗斯轮盘	e'luo'si'lun'pan	1
+别惹我	bie're'wo	113
+哥伦比亚影业	ge'lun'bi'ya'ying'ye	10
+回魂夜	hui'hun'ye	217
+圣女贞德	sheng'nv'zhen'de	765
+地下铁	di'xia'tie	157
+多贤	duo'xian	10
+好莱坞	hao'lai'wu	19298
+孙彩瑛	sun'cai'ying	1
+孙红雷	sun'hong'lei	578
+宇多田光	yu'duo'tian'guang	402
+小义大利	xiao'yi'da'li	10
+征服	zheng'fu	11599
+我心之形	wo'xin'zhi'xing	10
+昂山素姬	ang'shan'su'ji	107
+最后决战	zui'hou'jue'zhan	10
+朴明洙	piao'ming'zhu	423
+机能不全家族	ji'neng'bu'quan'jia'zu	10
+榴弹发射器	liu'dan'fa'she'qi	1
+法国法郎	fa'guo'fa'lang	1
+狗神	gou'shen	590
+电影频道	dian'ying'pin'dao	440
+碧海蓝天	bi'hai'lan'tian	386
+第五元素	di'wu'yuan'su	1
+粗肋草属	cu'lei'cao'shu	10
+罗斯福岛	luo'si'fu'dao	10
+莫妮卡	mo'ni'ka	948
+莫文蔚	mo'wen'wei	1124
+这个杀手不太冷	zhe'ge'sha'shou'bu'tai'leng	1
+露西	lu'xi	2744
+霹雳煞	pi'li'sha	270

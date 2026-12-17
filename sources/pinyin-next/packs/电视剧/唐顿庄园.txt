@@ -1,0 +1,21 @@
+# msime pinyin-next pack: 唐顿庄园
+# source: 中文维基百科条目「唐顿庄园」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+世袭贵族	shi'xi'gui'zu	160
+中产阶级	zhong'chan'jie'ji	5972
+中尉	zhong'wei	4060
+乔治五世	qiao'zhi'wu'shi	810
+任亚明	ren'ya'ming	10
+伍博民	wu'bo'min	508
+伍秀霞	wu'xiu'xia	10
+何恺鹏	he'kai'peng	10
+何璐怡	he'lu'yi	10
+余欣沛	yu'xin'pei	364
+侍女	shi'nv	1296
+克罗伯勒	ke'luo'bo'lei	10
+公爵	gong'jue	4314
+再见单人床	zai'jian'dan'ren'chuang	10
+凡尔登战役	fan'er'deng'zhan'yi	10
+唐烨	tang'ye	10
+唐顿庄园	tang'dun'zhuang'yuan	1099

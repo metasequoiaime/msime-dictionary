@@ -1,0 +1,31 @@
+# msime pinyin-next pack: 复活
+# source: 中文维基百科条目「复活」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+伊西斯	yi'xi'si	151
+伯大尼	bo'da'ni	16
+公共普遍朋友	gong'gong'pu'bian'peng'you	10
+古尔维格	gu'er'wei'ge	10
+圣拉撒路教堂	sheng'la'sa'lu'jiao'tang	10
+复活	fu'huo	16199
+孟婆	meng'po	427
+希佩托特克	xi'pei'tuo'te'ke	10
+库柏勒	ku'bai'lei	10
+拉撒路	la'sa'lu	119
+拉撒路圣周六	la'sa'lu'sheng'zhou'liu	10
+拉撒路物种	la'sa'lu'wu'zhong	10
+拉撒路现象	la'sa'lu'xian'xiang	10
+拉撒路综合征	la'sa'lu'zong'he'zheng	10
+撒瓦艾摩勒	sa'wa'ai'mo'lei	10
+普洛塞庇娜	pu'luo'sai'bi'na	10
+植物神	zhi'wu'shen	10
+欧坦主教座堂	ou'tan'zhu'jiao'zuo'tang	10
+欧西里斯	ou'xi'li'si	580
+珀耳塞福涅	po'er'sai'fu'nie	10
+羽蛇神	yu'she'shen	104
+耶稣哭了	ye'su'ku'le	10
+耶稣复活	ye'su'fu'huo	10
+菩提达摩	pu'ti'da'mo	518
+释普化	shi'pu'hua	10
+阿多尼斯	a'duo'ni'si	349
+阿提斯	a'ti'si	10

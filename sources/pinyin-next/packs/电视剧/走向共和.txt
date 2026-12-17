@@ -1,0 +1,14 @@
+# msime pinyin-next pack: 走向共和
+# source: 中文维基百科条目「走向共和」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一声叹息	yi'sheng'tan'xi	1093
+丁柳元	ding'liu'yuan	364
+丁汝昌	ding'ru'chang	113
+仙剑奇缘	xian'jian'qi'yuan	1
+吕布与貂蝉	lv'bu'yu'diao'chan	10
+大汉赋	da'han'fu	10
+建党伟业	jian'dang'wei'ye	10
+片中	pian'zhong	9370
+走向共和	zou'xiang'gong'he	783
+辛丑条约	xin'chou'tiao'yue	273

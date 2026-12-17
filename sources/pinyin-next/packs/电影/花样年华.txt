@@ -1,0 +1,17 @@
+# msime pinyin-next pack: 花样年华
+# source: 中文维基百科条目「花样年华」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+刘敏雄	liu'min'xiong	10
+利国林	li'guo'lin	10
+区丁平	qu'ding'ping	10
+孙佳君	sun'jia'jun	66
+张同祖	zhang'tong'zu	10
+张曼玉	zhang'man'yu	1510
+张耀扬	zhang'yao'yang	240
+梁朝伟	liang'chao'wei	4308
+潘迪华	pan'di'hua	35
+花样年华	hua'yang'nian'hua	1262
+钱似莺	qian'shi'ying	10
+陈万雷饰顾先生	chen'wan'lei'shi'gu'xian'sheng	10
+顾锦华	gu'jin'hua	10

@@ -1,0 +1,19 @@
+# msime pinyin-next pack: 仙剑奇侠传三
+# source: 中文维基百科条目「仙剑奇侠传三」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+中药	zhong'yao	14867
+仙剑奇侠传三	xian'jian'qi'xia'zhuan'san	16
+吴欣叡	wu'xin'rui	10
+唐雪见	tang'xue'jian	50
+徐长卿	xu'chang'qing	1
+景天	jing'tian	860
+王世颖	wang'shi'ying	10
+紫萱	zi'xuan	416
+缪思特	mou'si'te	10
+花楹	hua'ying	814
+邪剑仙	xie'jian'xian	198
+重楼	chong'lou	848
+飞蓬	fei'peng	308
+龙葵	long'kui	264
+龙阳	long'yang	75

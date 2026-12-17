@@ -1,0 +1,38 @@
+# msime pinyin-next pack: 星汉灿烂
+# source: 中文维基百科条目「星汉灿烂」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一屋老友记	yi'wu'lao'you'ji	10
+一笑渡凡间	yi'xiao'du'fan'jian	10
+一舞倾城	yi'wu'qing'cheng	360
+七公主	qi'gong'zhu	91
+三流之路	san'liu'zhi'lu	10
+下流上车族	xia'liu'shang'che'zu	1
+且试天下	qie'shi'tian'xia	1
+东汉光武帝	dong'han'guang'wu'di	10
+乐游原	le'you'yuan	28
+乘胜狙击	cheng'sheng'ju'ji	10
+九重紫	jiu'chong'zi	180
+于晓光	yu'xiao'guang	6
+五月的青春	wu'yue'de'qing'chun	10
+以和为贵	yi'he'wei'gui	361
+任青安	ren'qing'an	3
+传奇大亨	chuan'qi'da'heng	1
+传家	chuan'jia	339
+何以笙箫默	he'yi'sheng'xiao'mo	1
+余承恩	yu'cheng'en	3
+侠医	xia'yi	10
+俗女养成记	su'nv'yang'cheng'ji	10
+保剑锋	bao'jian'feng	20
+做个好心人	zuo'ge'hao'xin'ren	10
+偷偷藏不住	tou'tou'cang'bu'zhu	1
+光烈皇后	guang'lie'huang'hou	10
+克拉恋人	ke'la'lian'ren	10
+入侵者	ru'qin'zhe	1303
+八八六十事	ba'ba'liu'shi'shi	10
+八卦神探	ba'gua'shen'tan	10
+内向的老板	nei'xiang'de'lao'ban	10
+分身乏术	fen'shen'fa'shu	301
+双子情人	shuang'zi'qing'ren	10
+反黑路人甲	fan'hei'lu'ren'jia	1
+星汉灿烂	xing'han'can'lan	1

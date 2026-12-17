@@ -1,0 +1,32 @@
+# msime pinyin-next pack: 纳尼亚传奇
+# source: 中文维基百科条目「纳尼亚传奇」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+亚成地	ya'cheng'di	10
+人羊吐纳思	ren'yang'tu'na'si	10
+人马	ren'ma	3161
+凯尔帕拉瓦宫	kai'er'pa'la'wa'gong	10
+坦摩	tan'mo	10
+奇幻马和传说	qi'huan'ma'he'chuan'shuo	10
+拉曼杜的女儿	la'man'du'de'nv'er	10
+最后的战役	zui'hou'de'zhan'yi	1
+查恩	cha'en	10
+柯瑞金	ke'rui'jin	10
+毛格林	mao'ge'lin	10
+泥杆儿	ni'gan'er	10
+海狸夫妇	hai'li'fu'fu	10
+灯野	deng'ye	10
+界中林	jie'zhong'lin	10
+白女巫	bai'nv'wu	10
+百年寒冬	bai'nian'han'dong	10
+第一次贝路纳之役	di'yi'ci'bei'lu'na'zhi'yi	10
+米拉兹	mi'la'zi	10
+纳尼亚	na'ni'ya	376
+纳尼亚传奇	na'ni'ya'chuan'qi	1
+绿衣女士	lv'yi'nv'shi	10
+老脾气	lao'pi'qi	418
+衣橱	yi'chu	888
+贾思潘王子	jia'si'pan'wang'zi	10
+银椅	yin'yi	10
+魔法师的外甥	mo'fa'shi'de'wai'sheng	10
+黎明行者号	li'ming'xing'zhe'hao	10

@@ -1,0 +1,18 @@
+# msime pinyin-next pack: 服饰品牌
+# source: 中文维基百科与服饰品牌相关的品牌分类条目标题（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；按 Wikidata P31（CC0）剔除人物、组织、作品等条目
+# 本目录共有词汇见同目录 通用.txt；处理规则同 通用.txt
+# word	pinyin	weight
+华斯股份	hua'si'gu'fen	459
+奥黛莉	ao'dai'li	1
+打出名堂	da'chu'ming'tang	10
+曲棍球手套	qu'gun'qiu'shou'tao	10
+服饰品牌	fu'shi'pin'pai	201
+李宁之星自行车队	li'ning'zhi'xing'zi'xing'che'dui	10
+盛锡福	sheng'xi'fu	531
+破二挑战	po'er'tiao'zhan	10
+纳薇	na'wei	10
+荟品仓	hui'pin'cang	10
+蔻依	kou'yi	84
+运动鞋科技	yun'dong'xie'ke'ji	10
+香港李宁大厦	xiang'gang'li'ning'da'sha	10
+高级定制服装	gao'ji'ding'zhi'fu'zhuang	10

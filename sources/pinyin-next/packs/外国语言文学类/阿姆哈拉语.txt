@@ -1,0 +1,19 @@
+# msime pinyin-next pack: 阿姆哈拉语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「阿姆哈拉语」（专业代码 050263T）；词条取自中文维基百科分类 Category:阿姆哈拉语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+冒号	mao'hao	835
+前冒号	qian'mao'hao	10
+埃塞俄比亚正教	ai'sai'e'bi'ya'zheng'jiao	10
+埃塞俄比亚闪米特语支	ai'sai'e'bi'ya'shan'mi'te'yu'zhi	10
+奥罗莫解放阵线	ao'luo'mo'jie'fang'zhen'xian	10
+日文	ri'wen	5457
+肯亚	ken'ya	10
+闪语	shan'yu	10
+阿姆哈拉语	a'mu'ha'la'yu	10
+阿姆哈拉语点字	a'mu'ha'la'yu'dian'zi	10
+阿姆哈拉语著作	a'mu'ha'la'yu'zhu'zuo	10
+阿姆哈拉语语法	a'mu'ha'la'yu'yu'fa	10
+阿姆哈拉语音系	a'mu'ha'la'yu'yin'xi	10
+阿拉伯	a'la'bo	4506

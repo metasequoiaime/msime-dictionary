@@ -1,0 +1,20 @@
+# msime pinyin-next pack: 少女终末旅行
+# source: 中文维基百科条目「少女終末旅行」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+不条理日记	bu'tiao'li'ri'ji	10
+中村和久	zhong'cun'he'jiu	10
+久正人	jiu'zheng'ren	10
+人工智能	ren'gong'zhi'neng	31607
+伊缇哈萨	yi'ti'ha'sa	10
+千都	qian'dou	10
+喵咪	miao'mi	41
+寂静的旅路	ji'jing'de'lv'lu	10
+少女终末旅行	shao'nv'zhong'mo'lv'xing	1
+尤莉	you'li	10
+末世的午后	mo'shi'de'wu'hou	10
+杏鲍菇	xing'bao'gu	524
+爷爷	ye'ye	26263
+石井	shi'jing	185
+金泽	jin'ze	808
+雨滴之歌	yu'di'zhi'ge	10

@@ -1,0 +1,57 @@
+# msime pinyin-next pack: 数控技术
+# source: 教育部《职业教育专业目录（2021年）》高职专科 装备制造大类 / 机械设计制造类 的专业「数控技术」（专业代码 460103）；词条取自中文维基百科分类 Category:数控技术 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+三次元量床	san'ci'yuan'liang'chuang	10
+丝攻和丝板	si'gong'he'si'ban	10
+伺服马达	si'fu'ma'da	6
+公差	gong'chai	942
+切削液	qie'xiao'ye	31
+切屑	qie'xie	3
+卡盘	ka'pan	22
+可靠性	ke'kao'xing	7837
+史都华平台	shi'dou'hua'ping'tai	10
+回转工作台	hui'zhuan'gong'zuo'tai	10
+多轴加工	duo'zhou'jia'gong	10
+富士通	fu'shi'tong	339
+工具机	gong'ju'ji	181
+工研院	gong'yan'yuan	31
+平均修复时间	ping'jun'xiu'fu'shi'jian	1
+平均故障间隔	ping'jun'gu'zhang'jian'ge	10
+座标系	zuo'biao'xi	1
+微处理器	wei'chu'li'qi	286
+微软记事本	wei'ruan'ji'shi'ben	10
+控制器	kong'zhi'qi	4405
+数值	shu'zhi	29359
+数值控制工具机	shu'zhi'kong'zhi'gong'ju'ji	10
+数控技术	shu'kong'ji'shu	63
+旋转传送机	xuan'zhuan'chuan'song'ji	10
+日立制作所	ri'li'zhi'zuo'suo	10
+智慧家庭	zhi'hui'jia'ting	824
+机床	ji'chuang	1212
+极限开关	ji'xian'kai'guan	266
+治具	zhi'ju	248
+珠宝	zhu'bao	3781
+电脑辅助技术	dian'nao'fu'zhu'ji'shu	10
+电脑辅助设计	dian'nao'fu'zhu'she'ji	1
+电钻	dian'zuan	537
+砂纸	sha'zhi	1052
+砂轮	sha'lun	78
+砂轮机	sha'lun'ji	19
+研华科技	yan'hua'ke'ji	324
+磁性底座	ci'xing'di'zuo	10
+磨床	mo'chuang	41
+筒夹	tong'jia	10
+绞刀	jiao'dao	10
+美国空军	mei'guo'kong'jun	675
+自动换刀装置	zi'dong'huan'dao'zhuang'zhi	10
+螺旋桨	luo'xuan'jiang	2647
+计算机辅助工程	ji'suan'ji'fu'zhu'gong'cheng	10
+车床	che'chuang	339
+钻头	zuan'tou	791
+钻头大小	zuan'tou'da'xiao	10
+钻孔	zuan'kong	697
+铣刀	xi'dao	213
+铣床	xi'chuang	337
+顶杆	ding'gan	41

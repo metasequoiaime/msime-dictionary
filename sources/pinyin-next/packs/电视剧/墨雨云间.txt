@@ -1,0 +1,30 @@
+# msime pinyin-next pack: 墨雨云间
+# source: 中文维基百科条目「墨雨云间」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+丰楚轩	feng'chu'xuan	6
+事故故事	shi'gu'gu'shi	10
+亓航	qi'hang	67
+余梦慈	yu'meng'ci	10
+倪菘阳	ni'song'yang	10
+偷心画师	tou'xin'hua'shi	1
+冷纪元	leng'ji'yuan	16
+刘一鸣	liu'yi'ming	10
+刘亚鹏	liu'ya'peng	216
+刘广厚	liu'guang'hou	15
+刘浩群	liu'hao'qun	12
+刘背实	liu'bei'shi	1
+刘雪婷	liu'xue'ting	10
+匡玉婷	kuang'yu'ting	10
+千香	qian'xiang	10
+卢茜	lu'qian	29
+叶思浵	ye'si'tong	15
+司藤	si'teng	10
+同盗中人	tong'dao'zhong'ren	10
+向夏	xiang'xia	10
+向星雨	xiang'xing'yu	10
+吴岚	wu'lan	10
+商虹	shang'hong	10
+喜卷常乐城	xi'juan'chang'le'cheng	10
+嗯呐朱莉	ng'na'zhu'li	10
+墨雨云间	mo'yu'yun'jian	10

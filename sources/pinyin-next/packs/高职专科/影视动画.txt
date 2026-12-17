@@ -1,0 +1,18 @@
+# msime pinyin-next pack: 影视动画
+# source: 教育部《职业教育专业目录（2021年）》高职专科 新闻传播大类 / 广播影视类 的专业「影视动画」（专业代码 560206）；词条取自中文维基百科分类 Category:影视动画 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+原创动画录影带	yuan'chuang'dong'hua'lu'ying'dai	10
+唐人影视	tang'ren'ying'shi	10
+少年悍将	shao'nian'han'jiang	10
+影视动画	ying'shi'dong'hua	339
+数字媒体技术专业	shu'zi'mei'ti'ji'shu'zhuan'ye	10
+王壹	wang'yi	10
+米奇妙妙屋	mi'qi'miao'miao'wu	10
+腾讯影业	teng'xun'ying'ye	603
+许愿神龙	xu'yuan'shen'long	10
+超级肥皂	chao'ji'fei'zao	10
+金大班	jin'da'ban	1
+马丁的早晨	ma'ding'de'zao'chen	10
+魔方大厦	mo'fang'da'sha	1

@@ -1,0 +1,50 @@
+# msime pinyin-next pack: 波兰语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「波兰语」（专业代码 050228）；词条取自中文维基百科分类 Category:波兰语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+上西里西亚	shang'xi'li'xi'ya	10
+东布罗夫斯基	dong'bu'luo'fu'si'ji	10
+中古波兰语	zhong'gu'bo'lan'yu	10
+兰多夫斯基	lan'duo'fu'si'ji	10
+兰格	lan'ge	983
+列克提克亚语支	lie'ke'ti'ke'ya'yu'zhi	10
+半闭央不圆唇元音	ban'bi'yang'bu'yuan'chun'yuan'yin	10
+华沙方言	hua'sha'fang'yan	10
+古斯拉夫语	gu'si'la'fu'yu	10
+古波兰语	gu'bo'lan'yu	10
+古白俄罗斯语	gu'bai'e'luo'si'yu	10
+吉普赛语	ji'pu'sai'yu	10
+大波兰	da'bo'lan	10
+完整体	wan'zheng'ti	107
+小波兰	xiao'bo'lan	391
+布列斯特	bu'lie'si'te	157
+德乌戈什	de'wu'ge'shen	10
+斯雷布里斯文	si'lei'bu'li'si'wen	10
+格涅兹诺诏书	ge'nie'zi'nuo'zhao'shu	10
+格罗德诺	ge'luo'de'nuo	16
+武卡谢维奇	wu'ka'xie'wei'qi	10
+波兰信使报	bo'lan'xin'shi'bao	10
+波兰学	bo'lan'xue	10
+波兰斯基	bo'lan'si'ji	933
+波兰语	bo'lan'yu	496
+波兰语字母	bo'lan'yu'zi'mu	10
+波兰语手语	bo'lan'yu'shou'yu	10
+波兰语正字法	bo'lan'yu'zheng'zi'fa	10
+波兰语版圣经	bo'lan'yu'ban'sheng'jing	10
+波兰语盲文	bo'lan'yu'mang'wen	10
+波兰语语法	bo'lan'yu'yu'fa	10
+波兰语音系	bo'lan'yu'yin'xi	10
+波尼亚托夫斯基家族	bo'ni'ya'tuo'fu'si'ji'jia'zu	10
+浊后齿龈擦音	zhuo'hou'chi'yin'ca'yin	10
+清后齿龈擦音	qing'hou'chi'yin'ca'yin	10
+清龈腭塞擦音	qing'ken'e'se'ca'yin	10
+立陶宛共和国	li'tao'wan'gong'he'guo	1
+绕口令	rao'kou'ling	882
+选举报	xuan'ju'bao	10
+锐音符	rui'yin'fu	10
+雷克提克亚语支	lei'ke'ti'ke'ya'yu'zhi	10
+非完整体	fei'wan'zheng'ti	10
+马佐夫舍	ma'zuo'fu'she	10
+马祖里方言	ma'zu'li'fang'yan	10
+齿龈边音	chi'yin'bian'yin	10

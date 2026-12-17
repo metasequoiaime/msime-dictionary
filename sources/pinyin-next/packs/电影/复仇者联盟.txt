@@ -1,0 +1,12 @@
+# msime pinyin-next pack: 复仇者联盟
+# source: 中文维基百科条目「复仇者联盟」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+不插电复仇者	bu'cha'dian'fu'chou'zhe	10
+不朽者	bu'xiu'zhe	500
+世界之主	shi'jie'zhi'zhu	364
+中央公园	zhong'yang'gong'yuan	433
+复仇者联盟	fu'chou'zhe'lian'meng	10
+弹指事件	tan'zhi'shi'jian	10
+洛基	luo'ji	2681
+萨诺斯	sa'nuo'si	225

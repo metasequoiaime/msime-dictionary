@@ -1,0 +1,23 @@
+# msime pinyin-next pack: 未闻花名
+# source: 中文维基百科条目「我們仍未知道那天所看見的花的名字。」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+一之濑将飞	yi'zhi'lai'jiang'fei	10
+上田晴美	shang'tian'qing'mei	10
+中岛和子	zhong'dao'he'zi	10
+久川铁道	jiu'chuan'tie'dao	10
+亚纪	ya'ji	1
+安城鸣子	an'cheng'ming'zi	10
+宿海仁太	su'hai'ren'tai	189
+宿海塔子	su'hai'ta'zi	10
+宿海笃	su'hai'du	10
+春菜	chun'cai	131
+本间伊伦	ben'jian'yi'lun	10
+本间学	ben'jian'xue	10
+本间聪志	ben'jian'cong'zhi	10
+本间芽衣子	ben'jian'ya'yi'zi	10
+松雪集	song'xue'ji	10
+给面麻的信	gei'mian'ma'de'xin	10
+阿聪	a'cong	10
+鹤子	he'zi	10
+鹤见知利子	he'jian'zhi'li'zi	10

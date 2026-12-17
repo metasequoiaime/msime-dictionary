@@ -1,0 +1,22 @@
+# msime pinyin-next pack: 生物医药数据科学
+# source: 教育部《普通高等学校本科专业目录（2026年）》1400 未分类 的专业「生物医药数据科学」（专业代码 140008T）；词条取自中文维基百科分类 Category:生物医药数据科学 及其子分类的条目标题，以及 交叉学科 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+合成生物学	he'cheng'sheng'wu'xue	10
+异源生物学	yi'yuan'sheng'wu'xue	10
+数据科学	shu'ju'ke'xue	5709
+时间生物学	shi'jian'sheng'wu'xue	10
+环境生物学	huan'jing'sheng'wu'xue	1
+生物信息学	sheng'wu'xin'xi'xue	10
+生物医药数据科学	sheng'wu'yi'yao'shu'ju'ke'xue	10
+生物多样性	sheng'wu'duo'yang'xing	10
+生物晶片	sheng'wu'jing'pian	266
+生物朋克	sheng'wu'peng'ke	10
+生物检定法	sheng'wu'jian'ding'fa	10
+生物浓缩性	sheng'wu'nong'suo'xing	10
+生物统计学	sheng'wu'tong'ji'xue	10
+生物识别技术	sheng'wu'shi'bie'ji'shu	10
+系统生物学	xi'tong'sheng'wu'xue	1
+计算生物学	ji'suan'sheng'wu'xue	10
+非生物因子	fei'sheng'wu'yin'zi	10

@@ -1,0 +1,16 @@
+# msime pinyin-next pack: 网络与新媒体
+# source: 教育部《普通高等学校本科专业目录（2026年）》0503 新闻传播学类 的专业「网络与新媒体」（专业代码 050306T）；词条取自中文维基百科分类 Category:网络与新媒体 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+人工神经网络	ren'gong'shen'jing'wang'luo	1
+信任网络	xin'ren'wang'luo	10
+加权相关网络分析	jia'quan'xiang'guan'wang'luo'fen'xi	10
+基因共表达网络	ji'yin'gong'biao'da'wang'luo	10
+片上网络	pian'shang'wang'luo	10
+生成对抗网络	sheng'cheng'dui'kang'wang'luo	10
+神经网络缩放定律	shen'jing'wang'luo'suo'fang'ding'lv	10
+网络与新媒体	wang'luo'yu'xin'mei'ti	10
+网络战	wang'luo'zhan	60
+网络搜索引擎	wang'luo'sou'suo'yin'qing	10
+网络攻击链	wang'luo'gong'ji'lian	10

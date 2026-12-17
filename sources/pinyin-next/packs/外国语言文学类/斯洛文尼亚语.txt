@@ -1,0 +1,49 @@
+# msime pinyin-next pack: 斯洛文尼亚语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「斯洛文尼亚语」（专业代码 050254）；词条取自中文维基百科分类 Category:斯洛文尼亚语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+上卡尼奥拉	shang'ka'ni'ao'la	10
+上奥地利州	shang'ao'di'li'zhou	1
+下卡尼奥拉	xia'ka'ni'ao'la	10
+下奥地利州	xia'ao'di'li'zhou	1
+乌迪内省	wu'di'nei'xing	10
+亲疏尊卑称谓	qin'shu'zun'bei'cheng'wei	10
+伊利里亚运动	yi'li'li'ya'yun'dong	10
+俄亥俄州	e'hai'e'zhou	967
+克恩顿州	ke'en'dun'zhou	630
+克拉根福	ke'la'gen'fu	10
+克罗地亚扎戈列	ke'luo'di'ya'zha'ge'lie	10
+内卡尼奥拉	nei'ka'ni'ao'la	10
+区域居民称谓词	qu'yu'ju'min'cheng'wei'ci	10
+南斯拉夫人民军	nan'si'la'fu'ren'min'jun	10
+南斯拉夫王国	nan'si'la'fu'wang'guo	10
+卢布尔雅那	lu'bu'er'ya'na	1
+德奥合并	de'ao'he'bing	10
+戈里齐亚	ge'li'qi'ya	10
+戈里齐亚省	ge'li'qi'ya'sheng	10
+斯洛文尼亚语	si'luo'wen'ni'ya'yu	10
+斯洛文尼语变格	si'luo'wen'ni'yu'bian'ge	10
+斯洛文尼语字母	si'luo'wen'ni'yu'zi'mu	10
+斯洛文尼语数词	si'luo'wen'ni'yu'shu'ci	10
+斯洛文尼语方言	si'luo'wen'ni'yu'fang'yan	10
+斯洛文尼语语法	si'luo'wen'ni'yu'yu'fa	10
+斯洛文尼语音系	si'luo'wen'ni'yu'yin'xi	10
+斯洛维尼亚之地	si'luo'wei'ni'ya'zhi'di	10
+施泰尔马克州	shi'tai'er'ma'ke'zhou	10
+梅吉穆列县	mei'ji'mu'lie'xian	10
+法西斯意大利	fa'xi'si'yi'da'li	10
+泛斯拉夫主义	fan'si'la'fu'zhu'yi	10
+浪漫民族主义	lang'man'min'zu'zhu'yi	10
+烹饪	peng'ren	13898
+的里雅斯特	de'li'ya'si'te	10
+的里雅斯特省	de'li'ya'si'te'sheng	10
+菲拉赫	fei'la'he	10
+萨格勒布	sa'ge'le'bu	1
+西南斯拉夫亚语支	xi'nan'si'la'fu'ya'yu'zhi	10
+语码转换	yu'ma'zhuan'huan	10
+路德宗	lu'de'zong	75
+轴心国	zhou'xin'guo	609
+通用语言	tong'yong'yu'yan	506
+里耶卡	li'ye'ka	603
+雷西亚	lei'xi'ya	810

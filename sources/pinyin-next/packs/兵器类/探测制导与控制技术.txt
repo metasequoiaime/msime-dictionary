@@ -1,0 +1,42 @@
+# msime pinyin-next pack: 探测制导与控制技术
+# source: 教育部《普通高等学校本科专业目录（2026年）》0821 兵器类 的专业「探测制导与控制技术」（专业代码 082103）；词条取自中文维基百科分类 Category:探测制导与控制技术 及其子分类的条目标题，以及 工学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+充电控制器	chong'dian'kong'zhi'qi	10
+冥王星探测	ming'wang'xing'tan'ce	10
+分散式控制系统	fen'san'shi'kong'zhi'xi'tong	10
+制导律	zhi'dao'lv	10
+前馈控制	qian'kui'kong'zhi	360
+噪音控制	zao'yin'kong'zhi	358
+大气污染控制	da'qi'wu'ran'kong'zhi	1
+大气污染控制工程	da'qi'wu'ran'kong'zhi'gong'cheng	10
+工业控制系统	gong'ye'kong'zhi'xi'tong	1
+工程控制论	gong'cheng'kong'zhi'lun	10
+弹性反冲探测分析	tan'xing'fan'chong'tan'ce'fen'xi	10
+探测制导与控制技术	tan'ce'zhi'dao'yu'kong'zhi'ji'shu	10
+探测车	tan'ce'che	94
+控制回路	kong'zhi'hui'lu	50
+控制工程	kong'zhi'gong'cheng	383
+控制污染物排放政策	kong'zhi'wu'ran'wu'pai'fang'zheng'ce	10
+控制系统	kong'zhi'xi'tong	2028
+控制论	kong'zhi'lun	1140
+控制重构	kong'zhi'chong'gou	10
+数字信号控制器	shu'zi'xin'hao'kong'zhi'qi	10
+木星探测	mu'xing'tan'ce	10
+模糊控制	mo'hu'kong'zhi	68
+水星探测	shui'xing'tan'ce	315
+水污染控制	shui'wu'ran'kong'zhi	10
+水污染控制工程	shui'wu'ran'kong'zhi'gong'cheng	10
+污染物排放控制	wu'ran'wu'pai'fang'kong'zhi	10
+测量控制网	ce'liang'kong'zhi'wang	10
+火星探测	huo'xing'tan'ce	754
+版本控制	ban'ben'kong'zhi	713
+环境污染控制	huan'jing'wu'ran'kong'zhi	10
+电子控制器	dian'zi'kong'zhi'qi	10
+经典控制理论	jing'dian'kong'zhi'li'lun	10
+网络化控制系统	wang'luo'hua'kong'zhi'xi'tong	10
+软碟控制器	ruan'die'kong'zhi'qi	10
+运动控制	yun'dong'kong'zhi	314
+阶层式控制系统	jie'ceng'shi'kong'zhi'xi'tong	10
+阻抗控制	zu'kang'kong'zhi	10

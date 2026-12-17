@@ -1,0 +1,24 @@
+# msime pinyin-next pack: 麦克白
+# source: 中文维基百科条目「麦克白」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+三个凶手	san'ge'xiong'shou	10
+吕柏伸	lv'bai'shen	10
+小西华德	xiao'xi'hua'de	10
+弗里恩斯	fu'li'en'si	10
+欲望城国	yu'wang'cheng'guo	10
+法夫	fa'fu	10
+洛斯	luo'si	10
+班柯	ban'ke	10
+西华德	xi'hua'de	10
+西登	xi'deng	1
+贵夫人	gui'fu'ren	257
+赫卡忒	he'ka'te	10
+道纳本	dao'na'ben	10
+门房	men'fang	358
+马克白	ma'ke'bai	634
+马克白夫人	ma'ke'bai'fu'ren	10
+马尔康	ma'er'kang	356
+麦克德夫夫人	mai'ke'de'fu'fu'ren	10
+麦克德夫的儿子	mai'ke'de'fu'de'er'zi	10
+麦克白	mai'ke'bai	728

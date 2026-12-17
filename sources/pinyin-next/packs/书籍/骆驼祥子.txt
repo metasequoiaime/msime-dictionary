@@ -1,0 +1,12 @@
+# msime pinyin-next pack: 骆驼祥子
+# source: 中文维基百科条目「骆驼祥子」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+小福子	xiao'fu'zi	88
+康拉德	kang'la'de	480
+徐瑛	xu'ying	10
+易立明	yi'li'ming	10
+祥子	xiang'zi	628
+虎妞	hu'niu	226
+顾威	gu'wei	10
+骆驼祥子	luo'tuo'xiang'zi	424

@@ -1,0 +1,56 @@
+# msime pinyin-next pack: 图书馆学
+# source: 教育部《普通高等学校本科专业目录（2026年）》1205 图书情报与档案管理类 的专业「图书馆学」（专业代码 120501）；词条取自中文维基百科分类 Category:图书馆学 及其子分类的条目标题，以及 管理学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中国	zhong'guo	438875
+中国图书分类法	zhong'guo'tu'shu'fen'lei'fa	10
+中国图书馆图书分类法	zhong'guo'tu'shu'guan'tu'shu'fen'lei'fa	1
+中国机读编目格式	zhong'guo'ji'du'bian'mu'ge'shi	10
+中文图书分类法	zhong'wen'tu'shu'fen'lei'fa	10
+亚历山大图书馆	ya'li'shan'da'tu'shu'guan	10
+传播学	chuan'bo'xue	2904
+信息学	xin'xi'xue	678
+修道院	xiu'dao'yuan	2330
+公共图书馆	gong'gong'tu'shu'guan	1
+冒号图书分类法	mao'hao'tu'shu'fen'lei'fa	10
+古罗马	gu'luo'ma	3266
+图书分类法	tu'shu'fen'lei'fa	1
+图书资讯学	tu'shu'zi'xun'xue	10
+图书馆	tu'shu'guan	34848
+图书馆信息学	tu'shu'guan'xin'xi'xue	10
+图书馆史	tu'shu'guan'shi	10
+图书馆学	tu'shu'guan'xue	144
+图书馆学家	tu'shu'guan'xue'jia	10
+图书馆建筑学	tu'shu'guan'jian'zhu'xue	10
+图书馆技术	tu'shu'guan'ji'shu	10
+图书馆教育学	tu'shu'guan'jiao'yu'xue	10
+图书馆社会学	tu'shu'guan'she'hui'xue	10
+图书馆管理学	tu'shu'guan'guan'li'xue	10
+图书馆经济学	tu'shu'guan'jing'ji'xue	10
+埃及	ai'ji	17587
+基督教	ji'du'jiao	5341
+布立斯图书分类法	bu'li'si'tu'shu'fen'lei'fa	10
+希腊	xi'la	14165
+开放内容教科书	kai'fang'nei'rong'jiao'ke'shu	10
+德国	de'guo	71611
+心理学	xin'li'xue	32706
+抄写员	chao'xie'yuan	78
+教会	jiao'hui	13430
+教育学	jiao'yu'xue	5793
+文献学	wen'xian'xue	509
+文艺复兴	wen'yi'fu'xing	4208
+普通图书馆学	pu'tong'tu'shu'guan'xue	10
+杜威十进制图书分类法	du'wei'shi'jin'zhi'tu'shu'fen'lei'fa	10
+比较图书馆学	bi'jiao'tu'shu'guan'xue	1
+目录学	mu'lu'xue	135
+知识资源	zhi'shi'zi'yuan	688
+社会学	she'hui'xue	7709
+经济学	jing'ji'xue	44698
+计算机科学	ji'suan'ji'ke'xue	10
+语言学	yu'yan'xue	5548
+读者心理学	du'zhe'xin'li'xue	10
+辞目汇编	ci'mu'hui'bian	10
+通用十进制图书分类法	tong'yong'shi'jin'zhi'tu'shu'fen'lei'fa	10
+阮甘纳桑	ruan'gan'na'sang	10
+黑暗时代	hei'an'shi'dai	845

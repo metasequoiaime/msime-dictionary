@@ -1,0 +1,24 @@
+# msime pinyin-next pack: 海兽之子
+# source: 中文维基百科条目「海獸之子」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+五彩缤纷	wu'cai'bin'fen	575
+冬之日	dong'zhi'ri	10
+加藤久仁生	jia'teng'jiu'ren'sheng	10
+北久保弘之	bei'jiu'bao'hong'zhi	10
+吉姆	ji'mu	1259
+孟庆府	meng'qing'fu	10
+安格拉	an'ge'la	1
+安海加奈子	an'hai'jia'nai'zi	10
+安海正明	an'hai'zheng'ming	10
+安海琉花	an'hai'liu'hua	10
+榊原澄人	shen'yuan'cheng'ren	10
+浦上晟周	pu'shang'cheng'zhou	10
+浮楼	fu'lou	10
+海兽之子	hai'shou'zhi'zi	10
+渡边彻	du'bian'che	10
+田中泯	tian'zhong'min	10
+画集	hua'ji	370
+祈愿物语	qi'yuan'wu'yu	10
+老师	lao'shi	10767
+蒂蒂	di'di	505

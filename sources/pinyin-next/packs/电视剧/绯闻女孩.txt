@@ -1,0 +1,15 @@
+# msime pinyin-next pack: 绯闻女孩
+# source: 中文维基百科条目「绯闻女孩」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+他是一个很浪漫	ta'shi'yi'ge'hen'lang'man	10
+他经常与女生约会	ta'jing'chang'yu'nv'sheng'yue'hui	10
+在书中	zai'shu'zhong	3482
+在头三本书中	zai'tou'san'ben'shu'zhong	10
+在最后的书中	zai'zui'hou'de'shu'zhong	10
+在第五季中	zai'di'wu'ji'zhong	10
+她的父亲很疼爱她	ta'de'fu'qin'hen'teng'ai'ta	10
+白齐克	bai'qi'ke	10
+第凡内早餐	di'fan'nei'zao'can	10
+绯闻女孩	fei'wen'nv'hai	10
+花边教主	hua'bian'jiao'zhu	10

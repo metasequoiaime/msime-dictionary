@@ -1,0 +1,33 @@
+# msime pinyin-next pack: 天气之子
+# source: 中文维基百科条目「天气之子」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+佐佐木巡查	zuo'zuo'mu'xun'cha	10
+公映通信社	gong'ying'tong'xin'she	10
+冰雪奇缘	bing'xue'qi'yuan	1630
+前田有一	qian'tian'you'yi	10
+勅使河原克彦	chi'shi'he'yuan'ke'yan	10
+占卜婆婆	zhan'bu'po'po	104
+名取早耶香	ming'qu'zao'ye'xiang	10
+天气之子	tian'qi'zhi'zi	1
+天野凪	tian'ye'zhi	10
+天野阳菜	tian'ye'yang'cai	31
+安井刑警	an'jing'xing'jing	10
+宫水三叶	gong'shui'san'ye	63
+宫水四叶	gong'shui'si'ye	6
+小雨	xiao'yu	16746
+木村	mu'cun	1251
+森嶋帆高	sen'dao'fan'gao	10
+神主	shen'zhu	879
+立花富美	li'hua'fu'mei	10
+立花泷	li'hua'long	66
+绫音	ling'yin	10
+荒木研究官	huang'mu'yan'jiu'guan	10
+间宫夫人	jian'gong'fu'ren	10
+须贺圭介	xu'he'gui'jie	10
+须贺夏美	xu'he'xia'mei	10
+须贺明日花	xu'he'ming'ri'hua	10
+须贺萌花	xu'he'meng'hua	10
+香菜	xiang'cai	6132
+高井刑警	gao'jing'xing'jing	10
+高井高司	gao'jing'gao'si	10

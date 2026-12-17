@@ -1,0 +1,17 @@
+# msime pinyin-next pack: 爱的迫降
+# source: 中文维基百科条目「爱的迫降」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一箱情缘	yi'xiang'qing'yuan	10
+上海	shang'hai	57547
+上瓦尔登州	shang'wa'er'deng'zhou	10
+不可能的婚礼	bu'ke'neng'de'hun'li	10
+不幸的幸会	bu'xing'de'xing'hui	10
+中谷一博	zhong'gu'yi'bo	10
+乌兰巴托站	wu'lan'ba'tuo'zhan	10
+九尾狐传	jiu'wei'hu'zhuan	1
+京城怪物	jing'cheng'guai'wu	10
+全振宇	quan'zhen'yu	10
+古泽勇人	gu'ze'yong'ren	10
+吴汉杰	wu'han'jie	10
+爱的迫降	ai'de'po'jiang	1

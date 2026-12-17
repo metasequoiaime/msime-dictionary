@@ -1,0 +1,16 @@
+# msime pinyin-next pack: 玩具总动员
+# source: 中文维基百科条目「玩具总动员」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+冲天遥控车	chong'tian'yao'kong'che	10
+反斗奇兵大本营	fan'dou'qi'bing'da'ben'ying	10
+夏威夷假期	xia'wei'yi'jia'qi	10
+巴斯光年电影版	ba'si'guang'nian'dian'ying'ban	10
+牧羊女宝贝	mu'yang'nv'bao'bei	10
+玩具兵团跳降伞	wan'ju'bing'tuan'tiao'jiang'san	10
+玩具总动员	wan'ju'zong'dong'yuan	1
+玩具总动员系列	wan'ju'zong'dong'yuan'xi'lie	10
+玩具总动员酒店	wan'ju'zong'dong'yuan'jiu'dian	10
+翠丝	cui'si	765
+胡迪	hu'di	89
+转转弹弓狗	zhuan'zhuan'dan'gong'gou	10

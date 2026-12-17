@@ -1,0 +1,18 @@
+# msime pinyin-next pack: 阿甘正传
+# source: 中文维基百科条目「阿甘正传」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一亲芳泽	yi'qin'fang'ze	69
+云中行走	yun'zhong'xing'zou	1
+人民选择奖	ren'min'xuan'ze'jiang	10
+人鬼情未了	ren'gui'qing'wei'liao	10
+佛利伍麦克	fu'li'wu'mai'ke	10
+公主新娘	gong'zhu'xin'niang	10
+共和党革命	gong'he'dang'ge'ming	10
+凡夫俗子	fan'fu'su'zi	663
+反文化	fan'wen'hua	662
+咫尺闪灵	zhi'chi'shan'ling	10
+美国喜剧奖	mei'guo'xi'ju'jiang	10
+金甲虫奖	jin'jia'chong'jiang	310
+阿曼达奖	a'man'da'jiang	10
+阿甘正传	a'gan'zheng'zhuan	1159

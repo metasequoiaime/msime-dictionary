@@ -1,0 +1,18 @@
+# msime pinyin-next pack: 动漫制作技术
+# source: 教育部《职业教育专业目录（2021年）》高职专科 电子与信息大类 / 计算机类 的专业「动漫制作技术」（专业代码 510215）；词条取自中文维基百科分类 Category:动漫制作技术 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中国动漫金龙奖	zhong'guo'dong'man'jin'long'jiang	10
+动漫制作技术	dong'man'zhi'zuo'ji'shu	10
+动漫粉丝圈	dong'man'fen'si'quan	10
+华强方特	hua'qiang'fang'te	10
+太平洋游戏网	tai'ping'yang'you'xi'wang	10
+奥飞娱乐	ao'fei'yu'le	639
+手办	shou'ban	6308
+漫威影业	man'wei'ying'ye	355
+秦时明月之百步飞剑	qin'shi'ming'yue'zhi'bai'bu'fei'jian	10
+腾讯动漫	teng'xun'dong'man	10
+蓝弧文化	lan'hu'wen'hua	10
+超兽武装	chao'shou'wu'zhuang	10
+雷锋的故事	lei'feng'de'gu'shi	10

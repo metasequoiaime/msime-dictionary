@@ -1,0 +1,39 @@
+# msime pinyin-next pack: 特警
+# source: 教育部《职业教育专业目录（2021年）》高职专科 公安与司法大类 / 公安管理类 的专业「特警」（专业代码 580103K）；词条取自中文维基百科分类 Category:特警 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中国人民武装警察部队	zhong'guo'ren'min'wu'zhuang'jing'cha'bu'dui	1
+伦敦警察厅	lun'dun'jing'cha'ting	10
+入境事务处	ru'jing'shi'wu'chu	10
+内政部警政署	nei'zheng'bu'jing'zheng'shu	1
+北美洲	bei'mei'zhou	1156
+反恐	fan'kong	672
+反恐特警组	fan'kong'te'jing'zu	10
+司法警察局	si'fa'jing'cha'ju	10
+国家宪兵	guo'jia'xian'bing	10
+国家宪兵干预组	guo'jia'xian'bing'gan'yu'zu	10
+国家警察	guo'jia'jing'cha	41
+宪兵特勤队	xian'bing'te'qin'dui	10
+州警察	zhou'jing'cha	6
+廉政公署	lian'zheng'gong'shu	1
+惩教管理局	cheng'jiao'guan'li'ju	10
+执法机构	zhi'fa'ji'gou	317
+治安官	zhi'an'guan	314
+洛杉矶警察局	luo'shan'ji'jing'cha'ju	10
+海关	hai'guan	4914
+海岸巡防队	hai'an'xun'fang'dui	10
+海巡特勤队	hai'xun'te'qin'dui	10
+特别行动单位	te'bie'xing'dong'dan'wei	10
+特种武器和战术部队	te'zhong'wu'qi'he'zhan'shu'bu'dui	10
+特种部队	te'zhong'bu'dui	1466
+特警	te'jing	961
+特警队	te'jing'dui	75
+监狱	jian'yu	1912
+纽西兰	niu'xi'lan	60
+联邦州	lian'bang'zhou	110
+联邦警察	lian'bang'jing'cha	652
+警队	jing'dui	1030
+费城	fei'cheng	3347
+边境警卫队	bian'jing'jing'wei'dui	10
+香港惩教署	xiang'gang'cheng'jiao'shu	10

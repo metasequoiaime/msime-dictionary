@@ -1,0 +1,48 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》工学 / 0806 电气类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+一次能源	yi'ci'neng'yuan	69
+不可再生能源	bu'ke'zai'sheng'neng'yuan	10
+世界能源消耗量	shi'jie'neng'yuan'xiao'hao'liang	10
+人工智能	ren'gong'zhi'neng	31607
+人工智能代理	ren'gong'zhi'neng'dai'li	10
+人工智能伦理学	ren'gong'zhi'neng'lun'li'xue	10
+人工智能内容检测	ren'gong'zhi'neng'nei'rong'jian'ce	10
+人工智能加速器	ren'gong'zhi'neng'jia'su'qi	10
+人工智能史	ren'gong'zhi'neng'shi	10
+人工智能安全	ren'gong'zhi'neng'an'quan	10
+人工智能对齐	ren'gong'zhi'neng'dui'qi	10
+人工智能数据中心	ren'gong'zhi'neng'shu'ju'zhong'xin	10
+人工智能物联网	ren'gong'zhi'neng'wu'lian'wang	10
+人工智能的过度迎合	ren'gong'zhi'neng'de'guo'du'ying'he	10
+人工智能的进展	ren'gong'zhi'neng'de'jin'zhan	10
+具身智能	ju'shen'zhi'neng	4
+医疗领域的人工智能	yi'liao'ling'yu'de'ren'gong'zhi'neng	10
+合成智能	he'cheng'zhi'neng	10
+工业人工智能	gong'ye'ren'gong'zhi'neng	10
+工学	gong'xue	1840
+智能代理	zhi'neng'dai'li	19
+智能控制	zhi'neng'kong'zhi	499
+智能程序	zhi'neng'cheng'xu	774
+智能规划	zhi'neng'gui'hua	536
+智能运维	zhi'neng'yun'wei	129
+智能钞票废止系统	zhi'neng'chao'piao'fei'zhi'xi'tong	10
+混合智能系统	hun'he'zhi'neng'xi'tong	10
+物理人工智能	wu'li'ren'gong'zhi'neng	10
+电动机	dian'dong'ji	2057
+电动机械学	dian'dong'ji'xie'xue	10
+电机	dian'ji	13718
+电气类	dian'qi'lei	509
+符号人工智能	fu'hao'ren'gong'zhi'neng	10
+能源	neng'yuan	13147
+能源催化剂	neng'yuan'cui'hua'ji	10
+能源外交	neng'yuan'wai'jiao	10
+能源审计	neng'yuan'shen'ji	68
+能源工程	neng'yuan'gong'cheng	10
+能源期货	neng'yuan'qi'huo	10
+能源科学	neng'yuan'ke'xue	1
+能源统计	neng'yuan'tong'ji	10
+软体智能	ruan'ti'zhi'neng	10
+间歇性再生能源	jian'xie'xing'zai'sheng'neng'yuan	10
+预应力智能张拉系统	yu'ying'li'zhi'neng'zhang'la'xi'tong	10

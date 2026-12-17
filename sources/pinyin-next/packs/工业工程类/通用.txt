@@ -1,0 +1,28 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》管理学 / 1207 工业工程类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+二轻工业	er'qing'gong'ye	10
+保护工业产权巴黎公约	bao'hu'gong'ye'chan'quan'ba'li'gong'yue	1
+劳力密集工业	lao'li'mi'ji'gong'ye	10
+化学工业	hua'xue'gong'ye	264
+医药工业复合体	yi'yao'gong'ye'fu'he'ti	10
+工业与组织心理学	gong'ye'yu'zu'zhi'xin'li'xue	10
+工业人工智能	gong'ye'ren'gong'zhi'neng	10
+工业以太网	gong'ye'yi'tai'wang	10
+工业地理学	gong'ye'di'li'xue	10
+工业导向型教育	gong'ye'dao'xiang'xing'jiao'yu	10
+工业工程学	gong'ye'gong'cheng'xue	10
+工业工程类	gong'ye'gong'cheng'lei	10
+工业所有权	gong'ye'suo'you'quan	10
+工业控制系统	gong'ye'kong'zhi'xi'tong	1
+工业烘干机	gong'ye'hong'gan'ji	10
+工业生态学	gong'ye'sheng'tai'xue	10
+工业社会	gong'ye'she'hui	641
+工业空气动力学	gong'ye'kong'qi'dong'li'xue	10
+工业设计	gong'ye'she'ji	4946
+工业通风	gong'ye'tong'feng	10
+工业遗产	gong'ye'yi'chan	670
+管理学	guan'li'xue	5115
+轻工业	qing'gong'ye	710
+食品加工业	shi'pin'jia'gong'ye	10

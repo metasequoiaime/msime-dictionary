@@ -1,0 +1,16 @@
+# msime pinyin-next pack: 飞屋环游记
+# source: 中文维基百科条目「飞屋环游记」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+俄罗斯金鹰奖	e'luo'si'jin'ying'jiang	10
+卡尔有约	ka'er'you'yue	10
+天外奇迹	tian'wai'qi'ji	10
+小逗的日子	xiao'dou'de'ri'zi	10
+爱尔兰影视奖	ai'er'lan'ying'shi'jiang	10
+葛莱美奖	ge'lai'mei'jiang	424
+视觉效果工会	shi'jue'xiao'guo'gong'hui	10
+逗逗的特殊使命	dou'dou'de'te'shu'shi'ming	10
+金番茄奖	jin'fan'qie'jiang	10
+雨果奖	yu'guo'jiang	878
+青少年选择奖	qing'shao'nian'xuan'ze'jiang	10
+飞屋环游记	fei'wu'huan'you'ji	10

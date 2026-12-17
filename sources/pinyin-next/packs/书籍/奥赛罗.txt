@@ -1,0 +1,17 @@
+# msime pinyin-next pack: 奥赛罗
+# source: 中文维基百科条目「奥赛罗」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+伊阿古	yi'a'gu	10
+凯西奥	kai'xi'ao	10
+勃拉班修	bo'la'ban'xiu	10
+塞浦路斯	sai'pu'lu'si	631
+奥赛罗	ao'sai'luo	113
+官长	guan'zhang	1284
+小丑	xiao'chou	23098
+比恩卡	bi'en'ka	10
+洛特利哥	luo'te'li'ge	10
+爱米利亚	ai'mi'li'ya	10
+狂杀情焰	kuang'sha'qing'yan	10
+罗多维科	luo'duo'wei'ke	10
+苔丝狄蒙娜	tai'si'di'meng'na	10

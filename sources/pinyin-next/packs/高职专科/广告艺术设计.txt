@@ -1,0 +1,43 @@
+# msime pinyin-next pack: 广告艺术设计
+# source: 教育部《职业教育专业目录（2021年）》高职专科 文化艺术大类 / 艺术设计类 的专业「广告艺术设计」（专业代码 550113）；词条取自中文维基百科分类 Category:广告艺术设计 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+分类广告	fen'lei'guang'gao	28
+动画广告	dong'hua'guang'gao	10
+半版广告	ban'ban'guang'gao	10
+原生广告	yuan'sheng'guang'gao	10
+可持续广告	ke'chi'xu'guang'gao	10
+可持续性广告	ke'chi'xu'xing'guang'gao	10
+国际广告	guo'ji'guang'gao	1
+家庭广告	jia'ting'guang'gao	10
+对于广告化的批评	dui'yu'guang'gao'hua'de'pi'ping	10
+巴士广告	ba'shi'guang'gao	10
+广告伦理	guang'gao'lun'li	10
+广告前画面	guang'gao'qian'hua'mian	10
+广告史	guang'gao'shi	10
+广告商节目	guang'gao'shang'jie'mu	10
+广告媒体	guang'gao'mei'ti	210
+广告学	guang'gao'xue	816
+广告心理学	guang'gao'xin'li'xue	10
+广告插画	guang'gao'cha'hua	10
+广告摄影	guang'gao'she'ying	1
+广告效果模型	guang'gao'xiao'guo'mo'xing	10
+广告牌	guang'gao'pai	1915
+广告管理	guang'gao'guan'li	10
+广告艺术设计	guang'gao'yi'shu'she'ji	10
+广告行业	guang'gao'hang'ye	1030
+广告讯息诉求	guang'gao'xun'xi'su'qiu	10
+广告设计	guang'gao'she'ji	550
+广告软体	guang'gao'ruan'ti	10
+户外广告机	hu'wai'guang'gao'ji	10
+报眉广告	bao'mei'guang'gao	10
+拟定广告策略	ni'ding'guang'gao'ce'lve	10
+摇一摇广告	yao'yi'yao'guang'gao	1
+攻击性广告	gong'ji'xing'guang'gao	10
+整版广告	zheng'ban'guang'gao	536
+目标式广告	mu'biao'shi'guang'gao	10
+直邮广告	zhi'you'guang'gao	10
+线下广告	xian'xia'guang'gao	10
+资讯型广告	zi'xun'xing'guang'gao	10
+通栏广告	tong'lan'guang'gao	25

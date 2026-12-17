@@ -1,0 +1,15 @@
+# msime pinyin-next pack: 辛德勒的名单
+# source: 中文维基百科条目「辛德勒的名单」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一飞冲天	yi'fei'chong'tian	1400
+保卫莱茵河	bao'wei'lai'yin'he	10
+再见爱丽丝	zai'jian'ai'li'si	10
+凡夫俗女	fan'fu'su'nv	10
+勒亢鲁希安	lei'kang'lu'xi'an	10
+卡露的情人	ka'lou'de'qing'ren	10
+印度之旅	yin'du'zhi'lv	10
+唱诗班	chang'shi'ban	361
+帕尔曼	pa'er'man	220
+记者	ji'zhe	22947
+辛德勒的名单	xin'de'le'de'ming'dan	1

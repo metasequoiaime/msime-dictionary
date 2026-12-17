@@ -1,0 +1,14 @@
+# msime pinyin-next pack: 苍兰诀
+# source: 中文维基百科条目「苍兰诀」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一念江南	yi'nian'jiang'nan	10
+七夜雪	qi'ye'xue	410
+井迪儿	jing'di'er	12
+余情	yu'qing	16
+循环初恋	xun'huan'chu'lian	10
+折月亮	zhe'yue'liang	10
+李常超	li'chang'chao	116
+沧月绘	cang'yue'hui	10
+流光之城	liu'guang'zhi'cheng	1
+苍兰诀	cang'lan'jue	47

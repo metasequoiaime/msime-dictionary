@@ -1,0 +1,43 @@
+# msime pinyin-next pack: 高分子合成技术
+# source: 教育部《职业教育专业目录（2021年）》高职专科 生物与化工大类 / 化工技术类 的专业「高分子合成技术」（专业代码 470206）；词条取自中文维基百科分类 Category:高分子合成技术 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+人工合成元素	ren'gong'he'cheng'yuan'su	10
+人工合成结晶牛胰岛素	ren'gong'he'cheng'jie'jing'niu'yi'dao'su	10
+减法合成	jian'fa'he'cheng	10
+加法合成	jia'fa'he'cheng	10
+化能合成	hua'neng'he'cheng	356
+千新星核合成	qian'xin'xing'he'he'cheng	10
+口腔模型合成	kou'qiang'mo'xing'he'cheng	10
+合成	he'cheng	24592
+合成函数	he'cheng'han'shu	3
+合成力	he'cheng'li	10
+合成数	he'cheng'shu	3
+合成数据	he'cheng'shu'ju	59
+合成机油	he'cheng'ji'you	13
+合成气	he'cheng'qi	594
+合成油	he'cheng'you	22
+合成润滑油	he'cheng'run'hua'you	10
+合成润滑脂	he'cheng'run'hua'zhi	10
+合成照片	he'cheng'zhao'pian	10
+合成病毒学	he'cheng'bing'du'xue	10
+合成纤维	he'cheng'xian'wei	261
+合成词	he'cheng'ci	239
+合成资料	he'cheng'zi'liao	10
+国家实力合成指数	guo'jia'shi'li'he'cheng'zhi'shu	10
+太初核合成	tai'chu'he'he'cheng	10
+恒星核合成	heng'xing'he'he'cheng	10
+核合成	he'he'cheng	524
+正弦波合成	zheng'xian'bo'he'cheng	10
+深度学习语音合成	shen'du'xue'xi'yu'yin'he'cheng	10
+语音合成标记语言	yu'yin'he'cheng'biao'ji'yu'yan	10
+超新星核合成	chao'xin'xing'he'he'cheng	10
+高分子	gao'fen'zi	1055
+高分子化合物	gao'fen'zi'hua'he'wu	10
+高分子合成技术	gao'fen'zi'he'cheng'ji'shu	10
+高分子物理	gao'fen'zi'wu'li	10
+高分子科学	gao'fen'zi'ke'xue	10
+高分子结晶	gao'fen'zi'jie'jing	10
+高合成数	gao'he'cheng'shu	10
+高度合成数	gao'du'he'cheng'shu	10

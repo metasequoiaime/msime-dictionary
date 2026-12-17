@@ -1,0 +1,45 @@
+# msime pinyin-next pack: 风之谷
+# source: 中文维基百科条目「風之谷 (電影)」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+与王虫的交流	yu'wang'chong'de'jiao'liu	10
+中岛清文	zhong'dao'qing'wen	10
+中村光毅	zhong'cun'guang'yi	10
+人间大浩劫	ren'jian'da'hao'jie	10
+克纳笛	ke'na'di	10
+克罗托瓦	ke'luo'tuo'wa	10
+克蕾莉丝	ke'lei'li'si	10
+冷笑大天使	leng'xiao'da'tian'shi	10
+卡伊	ka'yi	107
+古伊	gu'yi	10
+土鬼军的逆袭	tu'gui'jun'de'ni'xi	10
+在腐海里	zai'fu'hai'li	10
+培吉特市	pei'ji'te'shi	10
+基利	ji'li	10
+基尔	ji'er	405
+多鲁美奇亚	duo'lu'mei'qi'ya	10
+娜乌西卡	na'wu'xi'ka	729
+巨神兵	ju'shen'bing	562
+库夏娜	ku'xia'na	10
+库夏娜的侵略	ku'xia'na'de'qin'lve	10
+御风使	yu'feng'shi	10
+戈尔	ge'er	235
+战斗	zhan'dou	54711
+拉丝黛儿	la'si'dai'er	10
+朵爱特	duo'ai'te	10
+滑翔翼凧	hua'xiang'yi'zheng	10
+灭亡的培吉特	mie'wang'de'pei'ji'te	10
+犹巴	you'ba	10
+王虫	wang'chong	10
+王虫的暴走	wang'chong'de'bao'zou	10
+祖奶奶	zu'nai'nai	107
+米特	mi'te	10
+腐海	fu'hai	10
+苏醒的巨神兵	su'xing'de'ju'shen'bing	10
+迪多	di'duo	10
+阿斯贝鲁	a'si'bei'lu	10
+风之传说	feng'zhi'chuan'shuo	310
+风之妖精	feng'zhi'yao'jing	10
+风之谷	feng'zhi'gu	1711
+鸟人	niao'ren	1488
+鸟马	niao'ma	10

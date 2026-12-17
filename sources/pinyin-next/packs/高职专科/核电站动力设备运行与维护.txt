@@ -1,0 +1,21 @@
+# msime pinyin-next pack: 核电站动力设备运行与维护
+# source: 教育部《职业教育专业目录（2021年）》高职专科 能源动力与材料大类 / 热能与发电工程类 的专业「核电站动力设备运行与维护」（专业代码 430207）；词条取自中文维基百科分类 Category:核电站动力设备运行与维护 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中华人民共和国核工业	zhong'hua'ren'min'gong'he'guo'he'gong'ye	10
+中美贸易战	zhong'mei'mao'yi'zhan	1
+充电式电动车辆	chong'dian'shi'dian'dong'che'liang	10
+先进重水反应炉	xian'jin'zhong'shui'fan'ying'lu	10
+切尔诺贝利核事故	qie'er'nuo'bei'li'he'shi'gu	10
+华龙一号	hua'long'yi'hao	608
+卡卢加州	ka'lu'jia'zhou	558
+地震预警系统	di'zhen'yu'jing'xi'tong	1
+太空核能	tai'kong'he'neng	10
+彭士禄	peng'shi'lu	28
+新核电站的经济意义	xin'he'dian'zhan'de'jing'ji'yi'yi	10
+核电站动力设备运行与维护	he'dian'zhan'dong'li'she'bei'yun'xing'yu'wei'hu	10
+熔盐堆	rong'yan'dui	10
+粒子物理学	li'zi'wu'li'xue	10
+美国的核能安全	mei'guo'de'he'neng'an'quan	10
+韩国科技	han'guo'ke'ji	10

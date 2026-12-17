@@ -1,0 +1,22 @@
+# msime pinyin-next pack: 现代流行音乐
+# source: 教育部《职业教育专业目录（2021年）》高职专科 文化艺术大类 / 表演艺术类 的专业「现代流行音乐」（专业代码 550210）；词条取自中文维基百科分类 Category:现代流行音乐 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+以父之名	yi'fu'zhi'ming	546
+华语流行音乐	hua'yu'liu'xing'yin'yue	1
+台湾音乐	tai'wan'yin'yue	1
+台语流行音乐	tai'yu'liu'xing'yin'yue	10
+客语流行音乐	ke'yu'liu'xing'yin'yue	10
+对唱	dui'chang	440
+当代基督教音乐	dang'dai'ji'du'jiao'yin'yue	10
+日本流行音乐	ri'ben'liu'xing'yin'yue	10
+流行	liu'xing	37438
+流行音乐	liu'xing'yin'yue	8651
+现代流行音乐	xian'dai'liu'xing'yin'yue	1
+电子流行乐	dian'zi'liu'xing'le	10
+童丽	tong'li	19
+粤语流行音乐	yue'yu'liu'xing'yin'yue	10
+美国音乐	mei'guo'yin'yue	100
+芬兰音乐	fen'lan'yin'yue	10
+香港粤语流行音乐	xiang'gang'yue'yu'liu'xing'yin'yue	10

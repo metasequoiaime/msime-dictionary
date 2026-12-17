@@ -1,0 +1,41 @@
+# msime pinyin-next pack: 经济工程
+# source: 教育部《普通高等学校本科专业目录（2026年）》0201 经济学类 的专业「经济工程」（专业代码 020108T）；词条取自中文维基百科分类 Category:经济工程 及其子分类的条目标题，以及 经济学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+东亚模式	dong'ya'mo'shi	10
+交换经济	jiao'huan'jing'ji	10
+价格体系	jia'ge'ti'xi	487
+党国资本主义	dang'guo'zi'ben'zhu'yi	10
+兰格模型	lan'ge'mo'xing	10
+共享经济	gong'xiang'jing'ji	1238
+北欧模式	bei'ou'mo'shi	10
+参与型经济	can'yu'xing'jing'ji	10
+国家主义	guo'jia'zhu'yi	333
+国家资本主义	guo'jia'zi'ben'zhu'yi	10
+国有制	guo'you'zhi	104
+国有化	guo'you'hua	656
+国际政治经济学	guo'ji'zheng'zhi'jing'ji'xue	10
+威权资本主义	wei'quan'zi'ben'zhu'yi	10
+定居文化	ding'ju'wen'hua	10
+平台经济	ping'tai'jing'ji	59
+按劳分配	an'lao'fen'pei	267
+散财宴	san'cai'yan	10
+新经济机制	xin'jing'ji'ji'zhi	10
+民主资本主义	min'zhu'zi'ben'zhu'yi	10
+狩猎采集	shou'lie'cai'ji	765
+社会主义社会	she'hui'zhu'yi'she'hui	1
+社会主义经济体制	she'hui'zhu'yi'jing'ji'ti'zhi	10
+社会主义计算争论	she'hui'zhu'yi'ji'suan'zheng'lun	10
+社会所有制	she'hui'suo'you'zhi	10
+福利资本主义	fu'li'zi'ben'zhu'yi	10
+科技封建主义	ke'ji'feng'jian'zhu'yi	10
+系统性风险	xi'tong'xing'feng'xian	1
+系统风险	xi'tong'feng'xian	471
+紫色经济	zi'se'jing'ji	10
+经济工程	jing'ji'gong'cheng	10
+经济民主	jing'ji'min'zhu	10
+经济计划	jing'ji'ji'hua	60
+自由市场	zi'you'shi'chang	1648
+资讯市场	zi'xun'shi'chang	10
+跨文化研究	kua'wen'hua'yan'jiu	10

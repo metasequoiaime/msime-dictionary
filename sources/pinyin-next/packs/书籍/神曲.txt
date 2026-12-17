@@ -1,0 +1,12 @@
+# msime pinyin-next pack: 神曲
+# source: 中文维基百科条目「神曲」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+与但丁讨论神曲	yu'dan'ding'tao'lun'shen'qu	1
+但丁的地狱之旅	dan'ding'de'di'yu'zhi'lv	10
+固定的星星	gu'ding'de'xing'xing	10
+地狱之门	di'yu'zhi'men	289
+狄斯	di'si	10
+神曲	shen'qu	3646
+音频	yin'pin	19559
+马拉科达	ma'la'ke'da	10

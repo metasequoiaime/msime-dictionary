@@ -1,0 +1,13 @@
+# msime pinyin-next pack: 让子弹飞
+# source: 中文维基百科条目「让子弹飞」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一声叹息	yi'sheng'tan'xi	1093
+丁亚民	ding'ya'min	10
+你情我愿	ni'qing'wo'yuan	747
+傅凯羚	fu'kai'ling	10
+入册	ru'ce	100
+再见英雄	zai'jian'ying'xiong	10
+冤家父子	yuan'jia'fu'zi	10
+初一十五	chu'yi'shi'wu	814
+让子弹飞	rang'zi'dan'fei	1727

@@ -1,0 +1,14 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》医学 / 1011 护理学类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+产后护理	chan'hou'hu'li	644
+医学	yi'xue	24988
+护理人员	hu'li'ren'yuan	311
+护理伦理	hu'li'lun'li	10
+护理学	hu'li'xue	622
+护理学类	hu'li'xue'lei	342
+护理教育	hu'li'jiao'yu	1
+护理站	hu'li'zhan	428
+护理霸凌	hu'li'ba'ling	10
+长期护理服务	chang'qi'hu'li'fu'wu	10

@@ -1,0 +1,29 @@
+# msime pinyin-next pack: 功夫熊猫
+# source: 中文维基百科条目「功夫熊猫」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+东方梦工厂	dong'fang'meng'gong'chang	10
+中华大刀螳	zhong'hua'da'dao'tang	10
+丹顶鹤	dan'ding'he	91
+五拳	wu'quan	10
+何超仪	he'chao'yi	35
+何韵诗	he'yun'shi	239
+侯佩岑	hou'pei'cen	565
+全民超人	quan'min'chao'ren	1
+内裤队长	nei'ku'dui'zhang	1
+冬至	dong'zhi	3134
+刘杰	liu'jie	685
+刘玉玲	liu'yu'ling	198
+刘风	liu'feng	10
+功夫熊猫	gong'fu'xiong'mao	1008
+功夫熊猫世界	gong'fu'xiong'mao'shi'jie	10
+功夫熊猫系列	gong'fu'xiong'mao'xi'lie	10
+动画电影	dong'hua'dian'ying	4258
+勇闯黄金城	yong'chuang'huang'jin'cheng	10
+华南虎	hua'nan'hu	154
+危急关头游戏	wei'ji'guan'tou'you'xi	10
+史瑞克三世	shi'rui'ke'san'shi	10
+史瑞克系列	shi'rui'ke'xi'lie	10
+吕寅荣	lv'yin'rong	10
+吴文伦	wu'wen'lun	10
+盖世五侠的秘密	gai'shi'wu'xia'de'mi'mi	10

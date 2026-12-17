@@ -1,0 +1,18 @@
+# msime pinyin-next pack: 人才发展与管理
+# source: 教育部《普通高等学校本科专业目录（2026年）》1204 公共管理类 的专业「人才发展与管理」（专业代码 120421TK）；词条取自中文维基百科分类 Category:人才发展与管理 及其子分类的条目标题，以及 管理学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+个人发展计划	ge'ren'fa'zhan'ji'hua	10
+人才发展与管理	ren'cai'fa'zhan'yu'guan'li	10
+人才学	ren'cai'xue	0
+人才竞争力	ren'cai'jing'zheng'li	10
+人才管理	ren'cai'guan'li	873
+发展性地形迷失	fa'zhan'xing'di'xing'mi'shi	10
+科技人才入境计划	ke'ji'ren'cai'ru'jing'ji'hua	10
+绩效管理与发展	ji'xiao'guan'li'yu'fa'zhan	10
+认知发展论	ren'zhi'fa'zhan'lun	10
+输入内地人才计划	shu'ru'nei'di'ren'cai'ji'hua	10
+领导力发展	ling'dao'li'fa'zhan	10
+香港物流发展局	xiang'gang'wu'liu'fa'zhan'ju	10
+高端人才通行证计划	gao'duan'ren'cai'tong'xing'zheng'ji'hua	10

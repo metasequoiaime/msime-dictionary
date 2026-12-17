@@ -1,0 +1,20 @@
+# msime pinyin-next pack: 孤独摇滚
+# source: 中文维基百科条目「孤獨搖滾！」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+伊地知星歌	yi'di'zhi'xing'ge	10
+伊地知虹夏	yi'di'zhi'hong'xia	10
+吉田银次郎	ji'tian'yin'ci'lang	10
+吉米亨	ji'mi'heng	10
+后藤一里	hou'teng'yi'li	10
+后藤二里	hou'teng'er'li	10
+后藤直树	hou'teng'zhi'shu	10
+后藤美智代	hou'teng'mei'zhi'dai	10
+喜多郁代	xi'duo'yu'dai	10
+孤独摇滚	gu'du'yao'gun	10
+寿司侍	shou'si'shi	10
+山田凉	shan'tian'liang	10
+岩下志麻	yan'xia'zhi'ma	16
+广井菊理	guang'jing'ju'li	10
+清水伊莱莎	qing'shui'yi'lai'sha	10
+音戏有翔	yin'xi'you'xiang	10

@@ -1,0 +1,50 @@
+# msime pinyin-next pack: 名侦探柯南
+# source: 中文维基百科条目「名偵探柯南」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中森银三	zhong'sen'yin'san	320
+冲田总司	chong'tian'zong'si	612
+可伦坡餐厅	ke'lun'po'can'ting	10
+名侦探柯南	ming'zhen'tan'ke'nan	1
+名侦探柯南特别篇	ming'zhen'tan'ke'nan'te'bie'pian	10
+呼吸器老人	hu'xi'qi'lao'ren	10
+墨镜男子	mo'jing'nan'zi	10
+大冈红叶	da'gang'hong'ye	10
+女性鉴识员	nv'xing'jian'shi'yuan	10
+宫野厚司	gong'ye'hou'si	10
+宫野明美	gong'ye'ming'mei	10
+宫野艾莲娜	gong'ye'ai'lian'na	10
+小岛元太	xiao'dao'yuan'tai	22
+少年侦探团	shao'nian'zhen'tan'tuan	10
+尼吉	ni'ji	10
+工藤优作	gong'teng'you'zuo	544
+帝丹	di'dan	10
+日本史侦探柯南	ri'ben'shi'zhen'tan'ke'nan	10
+服部平次	fu'bu'ping'ci	630
+服部平藏	fu'bu'ping'cang	297
+杯户町	bei'hu'ting	10
+毛利兰	mao'li'lan	3209
+毛利小五郎	mao'li'xiao'wu'lang	1
+江古田町	jiang'gu'tian'ting	10
+江户川柯南	jiang'hu'chuan'ke'nan	1
+灰原哀	hui'yuan'ai	2276
+炸弹犯	zha'dan'fan	306
+犯案怪	fan'an'guai	10
+白罗咖啡厅	bai'luo'ka'fei'ting	10
+白鸟任三郎	bai'niao'ren'san'lang	10
+米花町	mi'hua'ting	10
+红叶的祖父	hong'ye'de'zu'fu	10
+赤井务武	chi'jing'wu'wu	10
+赤井真纯	chi'jing'zhen'chun	10
+赤井秀一	chi'jing'xiu'yi	10
+赤井秀吉	chi'jing'xiu'ji	10
+远山和叶	yuan'shan'he'ye	436
+远山银司郎	yuan'shan'yin'si'lang	10
+铃木园子	ling'mu'yuan'zi	56
+阿笠定子	a'li'ding'zi	10
+阿笠栗介	a'li'li'jie	10
+降谷零	jiang'gu'ling	138
+魔术快斗	mo'shu'kuai'dou	10
+鹰杖老人	ying'zhang'lao'ren	10
+黑暗组织	hei'an'zu'zhi	10
+黑羽快斗	hei'yu'kuai'dou	482

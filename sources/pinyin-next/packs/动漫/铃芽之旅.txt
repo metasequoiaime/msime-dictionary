@@ -1,0 +1,52 @@
+# msime pinyin-next pack: 铃芽之旅
+# source: 中文维基百科条目「鈴芽之旅」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+丘上的要石	qiu'shang'de'yao'shi	10
+东京上空	dong'jing'shang'kong	10
+丹治匠	dan'zhi'jiang	10
+二之宫瑠美	er'zhi'gong'liu'mei	10
+二人的时光	er'ren'de'shi'guang	10
+二人的相遇	er'ren'de'xiang'yu	10
+伊予方言	yi'yu'fang'yan	10
+信每赏	xin'mei'shang	10
+关门	guan'men	6773
+关门师	guan'men'shi	10
+冈部稔	gang'bu'ren	10
+卡萝	ka'luo	738
+去草太的身边	qu'cao'tai'de'shen'bian	10
+双人骑车	shuang'ren'qi'che	10
+后门	hou'men	3517
+夜晚的渡轮	ye'wan'de'du'lun	10
+大臣	da'chen	9539
+宗像羊朗	zong'xiang'yang'lang	10
+宗像草太	zong'xiang'cao'tai	180
+寻猫	xun'mao	62
+岩户椿芽	yan'hu'chun'ya	10
+岩户环	yan'hu'huan	10
+岩户铃芽	yan'hu'ling'ya	13
+左大臣	zuo'da'chen	644
+常世	chang'shi	10
+废弃学校之景	fei'qi'xue'xiao'zhi'jing	10
+废弃的温泉街	fei'qi'de'wen'quan'jie	10
+彼方遥远	bi'fang'yao'yuan	10
+战士小憩	zhan'shi'xiao'qi	10
+搭便车	da'bian'che	615
+救治	jiu'zhi	2411
+新干线之旅	xin'gan'xian'zhi'lv	10
+海部千果	hai'bu'qian'guo	10
+游乐园废墟	you'le'yuan'fei'xu	10
+狐狸附身	hu'li'fu'shen	10
+祈祷	qi'dao	5752
+绢代	juan'dai	10
+美纪	mei'ji	1
+芹泽朋也	qin'ze'peng'ye	10
+蚯蚓	qiu'yin	1068
+要石	yao'shi	10
+追逐猫咪	zhui'zhu'mao'mi	10
+那不是梦	na'bu'shi'meng	10
+铃芽之旅	ling'ya'zhi'lv	1
+铃芽之泪	ling'ya'zhi'lei	10
+铃芽的椅子	ling'ya'de'yi'zi	10
+预兆	yu'zhao	521
+麻美	ma'mei	963

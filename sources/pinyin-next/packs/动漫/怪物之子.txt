@@ -1,0 +1,25 @@
+# msime pinyin-next pack: 怪物之子
+# source: 中文维基百科条目「怪物的孩子」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+一郎彦	yi'lang'yan	10
+九太的母亲	jiu'tai'de'mu'qin	10
+九太的父亲	jiu'tai'de'fu'qin	10
+二郎丸	er'lang'wan	3
+伊贺大介	yi'he'da'jie	10
+传影互动	chuan'ying'hu'dong	10
+冰川龙介	bing'chuan'long'jie	10
+古川耕	gu'chuan'geng	10
+多多良	duo'duo'liang	38
+大野百花	da'ye'bai'hua	10
+奇可	qi'ke	10
+尾崎和孝	wei'qi'he'xiao	10
+山下孝明	shan'xia'xiao'ming	10
+山下高明	shan'xia'gao'ming	10
+张雅婕	zhang'ya'jie	10
+怪物	guai'wu	23355
+怪物的孩子	guai'wu'de'hai'zi	10
+涩天街	se'tian'jie	10
+熊彻	xiong'che	10
+猪王山	zhu'wang'shan	10
+百秋坊	bai'qiu'fang	10

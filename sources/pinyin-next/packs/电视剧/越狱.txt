@@ -1,0 +1,27 @@
+# msime pinyin-next pack: 越狱
+# source: 中文维基百科条目「越狱」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+三便士歌剧	san'bian'shi'ge'ju	10
+台南双警遇袭命案	tai'nan'shuang'jing'yu'xi'ming'an	10
+基度山恩仇记	ji'du'shan'en'chou'ji	10
+大报复	da'bao'fu	10
+妙警贼探	miao'jing'zei'tan	10
+岩湾事件	yan'wan'shi'jian	194
+新复仇者	xin'fu'chou'zhe	10
+暴动越狱罪	bao'dong'yue'yu'zui	10
+朱贤健	zhu'xian'jian	10
+杀手信徒	sha'shou'xin'tu	10
+熊谷市连环杀人案	xiong'gu'shi'lian'huan'sha'ren'an	10
+白鸟由荣	bai'niao'you'rong	207
+监狱兔	jian'yu'tu	284
+监狱学园	jian'yu'xue'yuan	10
+石之海	shi'zhi'hai	418
+西川寅吉	xi'chuan'yin'ji	10
+越狱	yue'yu	4810
+追缉	zhui'ji	185
+青盲	qing'mang	414
+高金钟	gao'jin'zhong	10
+高雄监狱挟持事件	gao'xiong'jian'yu'xie'chi'shi'jian	10
+魔街理发师	mo'jie'li'fa'shi	10
+黑白来看守所	hei'bai'lai'kan'shou'suo	10

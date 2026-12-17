@@ -1,0 +1,57 @@
+# msime pinyin-next pack: 阿非利卡语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「阿非利卡语」（专业代码 050273T）；词条取自中文维基百科分类 Category:阿非利卡语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+付费电视频道	fu'fei'dian'shi'pin'dao	10
+低地日耳曼语	di'di'ri'er'man'yu	10
+共和制	gong'he'zhi	308
+共和国	gong'he'guo	6657
+剧本	ju'ben	43495
+南非历史	nan'fei'li'shi	10
+南非国民党	nan'fei'guo'min'dang	10
+南非宪法	nan'fei'xian'fa	10
+南非种族隔离	nan'fei'zhong'zu'ge'li	10
+南非联邦	nan'fei'lian'bang	10
+卡地亚	ka'di'ya	1454
+司法	si'fa	5388
+基督新教	ji'du'xin'jiao	44
+壁纸	bi'zhi	8886
+奥兰治自由邦	ao'lan'zhi'zi'you'bang	10
+字位	zi'wei	148
+布尔战争	bu'er'zhan'zheng	616
+平面媒体	ping'mian'mei'ti	182
+开普半岛	kai'pu'ban'dao	10
+开普敦	kai'pu'dun	144
+开普殖民地	kai'pu'zhi'min'di	10
+德兰士瓦共和国	de'lan'shi'wa'gong'he'guo	10
+德兰士瓦殖民地	de'lan'shi'wa'zhi'min'di	10
+意识型态	yi'shi'xing'tai	10
+教师	jiao'shi	32910
+新教徒	xin'jiao'tu	349
+曼德拉	man'de'la	436
+望加锡	wang'jia'xi	22
+民族意识	min'zu'yi'shi	411
+水手	shui'shou	2976
+牛车大迁徙	niu'che'da'qian'xi	10
+牧师	mu'shi	4047
+知识份子	zhi'shi'fen'zi	10
+种族主义	zhong'zu'zhu'yi	1564
+种族歧视	zhong'zu'qi'shi	3887
+科伊语	ke'yi'yu	10
+科萨语	ke'sa'yu	9
+第二次布尔战争	di'er'ci'bu'er'zhan'zheng	10
+索维托	suo'wei'tuo	10
+索维托起义	suo'wei'tuo'qi'yi	10
+纳塔尔省	na'ta'er'sheng	576
+纳米比亚宪法	na'mi'bi'ya'xian'fa	10
+罢工	ba'gong	2901
+胡格诺派	hu'ge'nuo'pai	10
+荷兰帝国	he'lan'di'guo	10
+荷兰语文法	he'lan'yu'wen'fa	10
+荷属马六甲	he'shu'ma'liu'jia	10
+警察	jing'cha	43586
+阿非利卡语	a'fei'li'ka'yu	10
+阿鲁巴	a'lu'ba	91
+马六甲战役	ma'liu'jia'zhan'yi	10
+马来半岛	ma'lai'ban'dao	1

@@ -1,0 +1,34 @@
+# msime pinyin-next pack: 长安十二时辰
+# source: 中文维基百科条目「长安十二时辰」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+上元节	shang'yuan'jie	85
+不良人	bu'liang'ren	828
+东宫	dong'gong	888
+九州缥缈录	jiu'zhou'piao'miao'lu	10
+今夕何夕	jin'xi'he'xi	154
+今生有你	jin'sheng'you'ni	346
+伊利多斯	yi'li'duo'si	10
+优酷	you'ku	9646
+何晨	he'chen	10
+余皑磊	yu'ai'lei	25
+你微笑时很美	ni'wei'xiao'shi'hen'mei	10
+元宵节	yuan'xiao'jie	546
+元载	yuan'zai	548
+八大第一台	ba'da'di'yi'tai	10
+公磊	gong'lei	290
+公诉	gong'su	474
+冯嘉怡	feng'jia'yi	41
+冯神威	feng'shen'wei	10
+冰糖炖雪梨	bing'tang'dun'xue'li	10
+冰雨火	bing'yu'huo	225
+凤弈	feng'yi	10
+创业时代	chuang'ye'shi'dai	10
+初恋那件小事	chu'lian'na'jian'xiao'shi	10
+前男友不是人	qian'nan'you'bu'shi'ren	10
+剑王朝	jian'wang'chao	6
+千古玦尘	qian'gu'jue'chen	1
+南方有乔木	nan'fang'you'qiao'mu	1
+历史小说	li'shi'xiao'shuo	732
+周陆啦	zhou'lu'la	15
+长安十二时辰	chang'an'shi'er'shi'chen	10

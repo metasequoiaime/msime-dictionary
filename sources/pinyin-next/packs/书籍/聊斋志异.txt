@@ -1,0 +1,22 @@
+# msime pinyin-next pack: 聊斋志异
+# source: 中文维基百科条目「聊斋志异」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+人妖	ren'yao	826
+喻焜	yu'kun	10
+太医	tai'yi	383
+寒夜青灯	han'ye'qing'deng	171
+淞滨琐话	song'bin'suo'hua	266
+淞隐漫录	song'yin'man'lu	297
+猫论	mao'lun	6
+神仙道	shen'xian'dao	675
+罗刹海市	luo'cha'hai'shi	266
+耳中人	er'zhong'ren	10
+聊斋俚曲	liao'zhai'li'qu	162
+聊斋图说	liao'zhai'tu'shuo	10
+聊斋志异	liao'zhai'zhi'yi	644
+聊斋艳谭	liao'zhai'yan'tan	324
+花为媒	hua'wei'mei	28
+鬼叫春	gui'jiao'chun	10
+鬼话连篇	gui'hua'lian'pian	47
+齐天大圣	qi'tian'da'sheng	1388

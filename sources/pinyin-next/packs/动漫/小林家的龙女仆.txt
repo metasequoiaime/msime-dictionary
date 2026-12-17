@@ -1,0 +1,31 @@
+# msime pinyin-next pack: 小林家的龙女仆
+# source: 中文维基百科条目「小林家的龍女僕」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+七海娱乐	qi'hai'yu'le	10
+丸木宣明	wan'mu'xuan'ming	10
+乔治	qiao'zhi	11816
+乳乳乳乳	ru'ru'ru'ru	10
+伊露露	yi'lu'lu	1
+会田武	hui'tian'wu	10
+佩特菈	pei'te'la	10
+克雷梅涅	ke'lei'mei'nie	10
+剑的王国	jian'de'wang'guo	10
+地狱巡春	di'yu'xun'chun	10
+妖怪合租	yao'guai'he'zu	10
+小林	xiao'lin	5413
+小林家的龙女仆	xiao'lin'jia'de'long'nv'pu	10
+尤塔拉玛	you'ta'la'ma	10
+才川苗	cai'chuan'miao	10
+才川莉子	cai'chuan'li'zi	10
+柯萝伊	ke'luo'yi	10
+法夫尼尔	fa'fu'ni'er	10
+泷谷真	long'gu'zhen	10
+真土	zhen'tu	78
+真土沙织	zhen'tu'sha'zhi	10
+真土翔太	zhen'tu'xiang'tai	10
+神剑	shen'jian	389
+缇妮	ti'ni	10
+翔太之父	xiang'tai'zhi'fu	10
+艾露玛	ai'lu'ma	1
+达摩克利斯	da'mo'ke'li'si	1

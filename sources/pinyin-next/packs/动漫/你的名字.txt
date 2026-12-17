@@ -1,0 +1,24 @@
+# msime pinyin-next pack: 你的名字
+# source: 中文维基百科条目「你的名字。」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+三叶上学	san'ye'shang'xue	10
+你的名字	ni'de'ming'zi	3799
+俩人的异状	lia'ren'de'yi'zhuang	10
+前前前世	qian'qian'qian'shi	10
+口嚼酒之旅	kou'jue'jiu'zhi'lv	10
+唤起记忆的泷	huan'qi'ji'yi'de'long	10
+图书馆	tu'shu'guan	34848
+御神体	yu'shen'ti	10
+旅馆之夜	lv'guan'zhi'ye	10
+梦灯笼	meng'deng'long	10
+消失的小镇	xiao'shi'de'xiao'zhen	10
+秋日祭典	qiu'ri'ji'dian	10
+秋月孝雄	qiu'yue'xiao'xiong	22
+糸守町	mi'shou'ting	10
+糸守高中	mi'shou'gao'zhong	144
+约会	yue'hui	6930
+落合巴士站	luo'he'ba'shi'zhan	10
+说服镇长	shuo'fu'zhen'zhang	10
+飞驒探访	fei'tuo'tan'fang	10
+高潮	gao'chao	13851

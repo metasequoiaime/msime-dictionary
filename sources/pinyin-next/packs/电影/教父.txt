@@ -1,0 +1,11 @@
+# msime pinyin-next pack: 教父
+# source: 中文维基百科条目「教父」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+基督宗教	ji'du'zong'jiao	850
+教父	jiao'fu	8528
+教父团	jiao'fu'tuan	10
+教父母	jiao'fu'mu	603
+美商艺电	mei'shang'yi'dian	544
+领袖	ling'xiu	11141
+黑手党	hei'shou'dang	1674

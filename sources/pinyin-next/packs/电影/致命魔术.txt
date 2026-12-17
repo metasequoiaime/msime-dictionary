@@ -1,0 +1,21 @@
+# msime pinyin-next pack: 致命魔术
+# source: 中文维基百科条目「致命魔术」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+世界奇幻奖	shi'jie'qi'huan'jiang	10
+华纳兄弟	hua'na'xiong'di	524
+博伟	bo'wei	87
+叙事结构	xu'shi'jie'gou	819
+奇术师	qi'shu'shi	396
+奎氏兄弟	kui'shi'xiong'di	10
+奥德赛	ao'de'sai	4000
+奥本海默	ao'ben'hai'mo	587
+惊悚电影	jing'song'dian'ying	909
+托儿	tuo'er	1438
+狮蚁	shi'yi	10
+白夜追凶	bai'ye'zhui'xiong	1
+致命魔术	zhi'ming'mo'shu	1
+试金石影片	shi'jin'shi'ying'pian	10
+追随	zhui'sui	6399
+顶尖对决	ding'jian'dui'jue	10
+魔术	mo'shu	6779

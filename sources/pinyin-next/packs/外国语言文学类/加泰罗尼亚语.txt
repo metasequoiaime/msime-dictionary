@@ -1,0 +1,51 @@
+# msime pinyin-next pack: 加泰罗尼亚语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「加泰罗尼亚语」（专业代码 050267T）；词条取自中文维基百科分类 Category:加泰罗尼亚语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+下辛卡	xia'xin'ka	10
+东比利牛斯省	dong'bi'li'niu'si'sheng	10
+东部地带	dong'bu'di'dai	10
+义大利语言	yi'da'li'yu'yan	10
+利特拉	li'te'la	10
+加泰罗尼亚大百科全书	jia'tai'luo'ni'ya'da'bai'ke'quan'shu	10
+加泰罗尼亚手语	jia'tai'luo'ni'ya'shou'yu	10
+加泰罗尼亚文学	jia'tai'luo'ni'ya'wen'xue	10
+加泰罗尼亚语	jia'tai'luo'ni'ya'yu	10
+加泰罗尼亚语字母	jia'tai'luo'ni'ya'yu'zi'mu	10
+加泰罗尼亚语盲文	jia'tai'luo'ni'ya'yu'mang'wen	10
+加泰罗尼亚语语法	jia'tai'luo'ni'ya'yu'yu'fa	10
+加泰隆尼亚	jia'tai'long'ni'ya	10
+加泰隆尼亚独立运动	jia'tai'long'ni'ya'du'li'yun'dong	10
+加泰隆尼亚自治政府	jia'tai'long'ni'ya'zi'zhi'zheng'fu	10
+加泰隆尼亚语地区	jia'tai'long'ni'ya'yu'di'qu	10
+加泰隆尼亚语通用词典	jia'tai'long'ni'ya'yu'tong'yong'ci'dian	10
+北加泰罗尼亚	bei'jia'tai'luo'ni'ya	10
+卡尔切	ka'er'qie	10
+卡斯蒂利亚语	ka'si'di'li'ya'yu	10
+奥克西坦语	ao'ke'xi'tan'yu	10
+奥克西塔尼大区	ao'ke'xi'ta'ni'da'qu	10
+巴伦西亚	ba'lun'xi'ya	1
+巴伦西亚自治区	ba'lun'xi'ya'zi'zhi'qu	10
+巴伦西亚语	ba'lun'xi'ya'yu	10
+巴利阿里群岛	ba'li'a'li'qun'dao	10
+巴塞隆纳	ba'sai'long'na	6
+庇里牛斯山	bi'li'niu'si'shan	10
+撒丁	sa'ding	126
+撒丁岛	sa'ding'dao	60
+法国语言	fa'guo'yu'yan	10
+浪漫主义	lang'man'zhu'yi	4518
+濒危语言红皮书	bin'wei'yu'yan'hong'pi'shu	10
+瓦伦西亚	wa'lun'xi'ya	1
+瓦伦西亚王国	wa'lun'xi'ya'wang'guo	10
+瓦伦西亚自治区	wa'lun'xi'ya'zi'zhi'qu	10
+穆尔西亚地区	mu'er'xi'ya'di'qu	10
+萨丁尼亚岛	sa'ding'ni'ya'dao	1
+西班牙自治区	xi'ban'ya'zi'zhi'qu	10
+西部地带	xi'bu'di'dai	10
+里瓦戈尔萨	li'wa'ge'er'sa	10
+阿尔盖罗	a'er'gai'luo	10
+阿拉贡	a'la'gong	1950
+阿拉贡帝国	a'la'gong'di'guo	10
+马塔拉尼亚	ma'ta'la'ni'ya	10
+鲁西永	lu'xi'yong	10

@@ -1,0 +1,42 @@
+# msime pinyin-next pack: 芬兰语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「芬兰语」（专业代码 050246）；词条取自中文维基百科分类 Category:芬兰语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+丹麦文	dan'mai'wen	13
+内格	nei'ge	10
+出格	chu'ge	1190
+卡累利阿共和国	ka'lei'li'a'gong'he'guo	10
+图尔库新闻	tu'er'ku'xin'wen	10
+埃里	ai'li	10
+密西根州	mi'xi'gen'zhou	72
+手段格	shou'duan'ge	10
+托尔讷河谷	tuo'er'ne'he'gu	10
+挪威文	nuo'wei'wen	16
+接格	jie'ge	10
+新约	xin'yue	1207
+晚报	wan'bao	5438
+晚间新闻	wan'jian'xin'wen	144
+晨报	chen'bao	157
+样格	yang'ge	10
+欠格	qian'ge	10
+电子计算机	dian'zi'ji'suan'ji	1
+电话	dian'hua	46136
+芬兰人名	fen'lan'ren'ming	10
+芬兰的语言纷争	fen'lan'de'yu'yan'fen'zheng	10
+芬兰语	fen'lan'yu	418
+芬兰语化	fen'lan'yu'hua	10
+芬兰语正写法	fen'lan'yu'zheng'xie'fa	10
+芬兰语语法	fen'lan'yu'yu'fa	10
+芬马克郡	fen'ma'ke'jun	10
+英凯丽	ying'kai'li	10
+萨米语	sa'mi'yu	10
+诺基亚	nuo'ji'ya	8465
+赫尔辛基新闻	he'er'xin'ji'xin'wen	10
+转移格	zhuan'yi'ge	10
+软盘	ruan'pan	571
+辅音交替	fu'yin'jiao'ti	10
+部分格	bu'fen'ge	10
+阿尔托	a'er'tuo	10
+阿尔托拉	a'er'tuo'la	10
+阿里奥	a'li'ao	10

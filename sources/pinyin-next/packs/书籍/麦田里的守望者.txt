@@ -1,0 +1,34 @@
+# msime pinyin-next pack: 麦田里的守望者
+# source: 中文维基百科条目「麦田里的守望者」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+勇敢船长	yong'gan'chuan'zhang	10
+反英雄	fan'ying'xiong	681
+可乐	ke'le	10265
+同人小说	tong'ren'xiao'shuo	267
+同性恋	tong'xing'lian	4688
+吸烟	xi'yan	6506
+喝酒	he'jiu	21239
+塔尔萨	ta'er'sa	590
+大中央车站	da'zhong'yang'che'zhan	10
+奥克拉荷马州	ao'ke'la'he'ma'zhou	1
+年轻成人小说	nian'qing'cheng'ren'xiao'shuo	10
+施咸荣	shi'xian'rong	10
+旋转木马	xuan'zhuan'mu'ma	1
+欲盖弥彰	yu'gai'mi'zhang	531
+泰晤士报	tai'wu'shi'bao	1
+爱斯基摩人	ai'si'ji'mo'ren	10
+禁书	jin'shu	596
+第一人称	di'yi'ren'cheng	2669
+简装本	jian'zhuang'ben	10
+精装本	jing'zhuang'ben	116
+纽约城	niu'yue'cheng	173
+纽约客	niu'yue'ke	571
+纽约时报	niu'yue'shi'bao	2945
+经过麦田	jing'guo'mai'tian	10
+美国作家	mei'guo'zuo'jia	521
+美国总统	mei'guo'zong'tong	2810
+美国文学	mei'guo'wen'xue	217
+老鸨	lao'bao	222
+麦田捕手	mai'tian'bu'shou	19
+麦田里的守望者	mai'tian'li'de'shou'wang'zhe	10

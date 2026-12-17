@@ -1,0 +1,28 @@
+# msime pinyin-next pack: 生活大爆炸
+# source: 中文维基百科条目「生活大爆炸」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+主唱	zhu'chang	6609
+佩妮	pei'ni	624
+其他参考资料	qi'ta'can'kao'zi'liao	10
+加利福尼亚州	jia'li'fu'ni'ya'zhou	10
+加拿大	jia'na'da	20297
+北美	bei'mei	17728
+印度	yin'du	38430
+另类摇滚	ling'lei'yao'gun	10
+吉他手	ji'ta'shou	5674
+天体物理学	tian'ti'wu'li'xue	1
+好汉两个半	hao'han'liang'ge'ban	10
+娱乐周刊	yu'le'zhou'kan	82
+宇宙	yu'zhou	79737
+实验物理学	shi'yan'wu'li'xue	10
+少年谢尔顿	shao'nian'xie'er'dun	1
+帕萨迪纳	pa'sa'di'na	85
+情景喜剧	qing'jing'xi'ju	1394
+未播出试播集	wei'bo'chu'shi'bo'ji	10
+杜比数位	du'bi'shu'wei	10
+极客	ji'ke	2157
+理工	li'gong	8622
+理论物理学	li'lun'wu'li'xue	1
+生活大爆炸	sheng'huo'da'bao'zha	10
+霍金刺激	huo'jin'ci'ji	10

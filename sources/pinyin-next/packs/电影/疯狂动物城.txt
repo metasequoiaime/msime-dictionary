@@ -1,0 +1,39 @@
+# msime pinyin-next pack: 疯狂动物城
+# source: 中文维基百科条目「疯狂动物城」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+三趾树懒	san'zhi'shu'lan	1
+中间名	zhong'jian'ming	82
+任亚明	ren'ya'ming	10
+克莱兹代尔马	ke'lai'zi'dai'er'ma	10
+加拉帕戈斯象龟	jia'la'pa'ge'si'xiang'gui	10
+加拿大猞猁	jia'na'da'she'li	10
+加新社	jia'xin'she	10
+双嵴冠蜥	shuang'ji'guan'xi	10
+哈斯图	ha'si'tu	10
+哈邦妮	ha'bang'ni	10
+大食蚁兽	da'shi'yi'shou	360
+家猪	jia'zhu	361
+山羊	shan'yang	1784
+李兰陵	li'lan'ling	1
+汤氏瞪羚	tang'shi'deng'ling	10
+沈衣芳	shen'yi'fang	10
+海岛竹叶青	hai'dao'zhu'ye'qing	10
+海象	hai'xiang	788
+深层政府	shen'ceng'zheng'fu	10
+牦牛	mao'niu	719
+猎豹	lie'bao	1975
+疯狂动物城	feng'kuang'dong'wu'cheng	10
+短尾矮袋鼠	duan'wei'ai'dai'shu	1
+穴兔	xue'tu	60
+绵羊	mian'yang	1303
+羊毛艾德	yang'mao'ai'de	10
+美洲河狸	mei'zhou'he'li	10
+耳廓狐	er'kuo'hu	9
+赤狐	chi'hu	69
+陈旭恒	chen'xu'heng	10
+露露	lu'lu	276
+非洲水牛	fei'zhou'shui'niu	1
+驼鹿	tuo'lu	267
+黑犀	hei'xi	83
+鼩鼱	qu'jing	77

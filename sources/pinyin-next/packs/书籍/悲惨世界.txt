@@ -1,0 +1,15 @@
+# msime pinyin-next pack: 悲惨世界
+# source: 中文维基百科条目「悲惨世界」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+冉阿让	ran'a'rang	135
+士兵	shi'bing	24655
+尚万强	shang'wan'qiang	598
+悲惨世界	bei'can'shi'jie	1005
+我曾有梦	wo'ceng'you'meng	10
+沙威	sha'wei	81
+珂赛特	ke'sai'te	138
+米里哀主教	mi'li'ai'zhu'jiao	10
+芳汀	fang'ting	867
+贾维尔	jia'wei'er	41
+起义	qi'yi	5240

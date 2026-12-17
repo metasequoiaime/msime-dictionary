@@ -1,0 +1,43 @@
+# msime pinyin-next pack: 计算金融
+# source: 教育部《普通高等学校本科专业目录（2026年）》1201 管理科学与工程类 的专业「计算金融」（专业代码 120110T）；词条取自中文维基百科分类 Category:计算金融 及其子分类的条目标题，以及 管理学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+个人理财	ge'ren'li'cai	1410
+中性原子量子计算机	zhong'xing'yuan'zi'liang'zi'ji'suan'ji	10
+会计计算机	kuai'ji'ji'suan'ji	1
+保险	bao'xian	68480
+公共财政	gong'gong'cai'zheng	182
+可信计算	ke'xin'ji'suan	1
+含噪声中尺度量子计算	han'zao'sheng'zhong'chi'du'liang'zi'ji'suan	10
+国际金融学	guo'ji'jin'rong'xue	10
+实验金融学	shi'yan'jin'rong'xue	10
+投资管理	tou'zi'guan'li	1039
+收益	shou'yi	108198
+数理金融学	shu'li'jin'rong'xue	10
+无风险收益率	wu'feng'xian'shou'yi'lv	1
+涌现计算	yong'xian'ji'suan	10
+经济物理学	jing'ji'wu'li'xue	10
+行为金融学	xing'wei'jin'rong'xue	1
+计算机围棋	ji'suan'ji'wei'qi	10
+计算生物学	ji'suan'sheng'wu'xue	10
+计算神经科学	ji'suan'shen'jing'ke'xue	10
+计算符号学	ji'suan'fu'hao'xue	10
+计算解剖学	ji'suan'jie'pou'xue	10
+计算语言学	ji'suan'yu'yan'xue	10
+计算金融	ji'suan'jin'rong	10
+认知计算	ren'zhi'ji'suan	702
+货币银行学	huo'bi'yin'hang'xue	1
+软计算	ruan'ji'suan	19
+进化计算	jin'hua'ji'suan	1
+量子计算优越性	liang'zi'ji'suan'you'yue'xing	10
+量子计算机	liang'zi'ji'suan'ji	10
+量子金融学	liang'zi'jin'rong'xue	10
+金融学	jin'rong'xue	10051
+金融工程	jin'rong'gong'cheng	5247
+金融市场	jin'rong'shi'chang	10280
+金融科技	jin'rong'ke'ji	1516
+金融衍生工具	jin'rong'yan'sheng'gong'ju	1
+金融计量经济学	jin'rong'ji'liang'jing'ji'xue	10
+非计算	fei'ji'suan	10
+风险	feng'xian	134489

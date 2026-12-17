@@ -1,0 +1,20 @@
+# msime pinyin-next pack: 步步惊心
+# source: 中文维基百科条目「步步惊心」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+于娜	yu'na	9
+何中华	he'zhong'hua	536
+刘诗诗	liu'shi'shi	619
+吴奇隆	wu'qi'long	226
+朱晓翔	zhu'xiao'xiang	10
+李准基	li'zhun'ji	113
+杨佑宁	yang'you'ning	16
+桐华	tong'hua	119
+步步惊心	bu'bu'jing'xin	1
+步步惊情	bu'bu'jing'qing	513
+沈磊	shen'lei	10
+穿越小说	chuan'yue'xiao'shuo	279
+窦骁	dou'xiao	313
+郑嘉颖	zheng'jia'ying	28
+陈意涵	chen'yi'han	932
+龚晓	gong'xiao	10

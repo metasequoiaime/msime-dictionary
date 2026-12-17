@@ -1,0 +1,17 @@
+# msime pinyin-next pack: 士兵突击
+# source: 中文维基百科条目「士兵突击」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+中国戏剧节	zhong'guo'xi'ju'jie	10
+军队信息化	jun'dui'xin'xi'hua	10
+士兵突击	shi'bing'tu'ji	10
+张国强	zhang'guo'qiang	66
+张译	zhang'yi	137
+李博	li'bo	616
+李晨	li'chen	835
+段奕宏	duan'yi'hong	502
+王宝强	wang'bao'qiang	1680
+邢佳栋	xing'jia'dong	13
+陈思成	chen'si'cheng	10
+马帅	ma'shuai	500
+高锦	gao'jin	10

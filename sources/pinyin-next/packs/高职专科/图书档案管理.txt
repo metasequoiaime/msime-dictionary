@@ -1,0 +1,48 @@
+# msime pinyin-next pack: 图书档案管理
+# source: 教育部《职业教育专业目录（2021年）》高职专科 文化艺术大类 / 文化服务类 的专业「图书档案管理」（专业代码 550407）；词条取自中文维基百科分类 Category:图书档案管理 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+上海图书馆	shang'hai'tu'shu'guan	1
+世界语图书馆	shi'jie'yu'tu'shu'guan	10
+中国国家图书馆	zhong'guo'guo'jia'tu'shu'guan	1
+中国图书馆图书分类法	zhong'guo'tu'shu'guan'tu'shu'fen'lei'fa	1
+中文图书分类法	zhong'wen'tu'shu'fen'lei'fa	10
+亚历山大图书馆	ya'li'shan'da'tu'shu'guan	10
+俄罗斯国立图书馆	e'luo'si'guo'li'tu'shu'guan	10
+公共图书馆	gong'gong'tu'shu'guan	1
+冒号图书分类法	mao'hao'tu'shu'fen'lei'fa	10
+南京图书馆	nan'jing'tu'shu'guan	10
+古今图书集成	gu'jin'tu'shu'ji'cheng	1
+图书	tu'shu	13216
+图书分类法	tu'shu'fen'lei'fa	1
+图书档案管理	tu'shu'dang'an'guan'li	10
+图书资讯学	tu'shu'zi'xun'xue	10
+图书馆	tu'shu'guan	34848
+图书馆信息学	tu'shu'guan'xin'xi'xue	10
+图书馆史	tu'shu'guan'shi	10
+图书馆学	tu'shu'guan'xue	144
+图书馆学家	tu'shu'guan'xue'jia	10
+图书馆技术	tu'shu'guan'ji'shu	10
+图书馆教育学	tu'shu'guan'jiao'yu'xue	10
+图书馆社会学	tu'shu'guan'she'hui'xue	10
+图书馆管理学	tu'shu'guan'guan'li'xue	10
+图书馆经济学	tu'shu'guan'jing'ji'xue	10
+图书馆选址	tu'shu'guan'xuan'zhi	10
+学校图书馆	xue'xiao'tu'shu'guan	1
+巴基斯坦国家图书馆	ba'ji'si'tan'guo'jia'tu'shu'guan	10
+布立斯图书分类法	bu'li'si'tu'shu'fen'lei'fa	10
+影子图书馆	ying'zi'tu'shu'guan	10
+数据图书馆	shu'ju'tu'shu'guan	10
+新加坡国家图书馆	xin'jia'po'guo'jia'tu'shu'guan	10
+普通图书馆学	pu'tong'tu'shu'guan'xue	10
+杜威十进制图书分类法	du'wei'shi'jin'zhi'tu'shu'fen'lei'fa	10
+档案管理	dang'an'guan'li	320
+档案管理员	dang'an'guan'li'yuan	10
+档案管理学	dang'an'guan'li'xue	10
+梵蒂冈宗座图书馆	fan'di'gang'zong'zuo'tu'shu'guan	10
+比较图书馆学	bi'jiao'tu'shu'guan'xue	1
+漫画图书馆	man'hua'tu'shu'guan	10
+电子图书	dian'zi'tu'shu	305
+通用十进制图书分类法	tong'yong'shi'jin'zhi'tu'shu'fen'lei'fa	10
+音乐图书馆学	yin'yue'tu'shu'guan'xue	10

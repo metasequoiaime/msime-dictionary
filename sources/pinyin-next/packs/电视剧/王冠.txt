@@ -1,0 +1,13 @@
+# msime pinyin-next pack: 王冠
+# source: 中文维基百科条目「王冠」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+伊丽莎白王后冠	yi'li'sha'bai'wang'hou'guan	10
+圣爱德华王冠	sheng'ai'de'hua'wang'guan	10
+帝国王冠	di'guo'wang'guan	10
+带状王冠	dai'zhuang'wang'guan	10
+王冠	wang'guan	1180
+维多利亚小钻石冠	wei'duo'li'ya'xiao'zuan'shi'guan	10
+苏格兰王冠	su'ge'lan'wang'guan	10
+都铎王冠	du'duo'wang'guan	10
+饰环	shi'huan	10

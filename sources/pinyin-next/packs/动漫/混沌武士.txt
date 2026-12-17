@@ -1,0 +1,22 @@
+# msime pinyin-next pack: 混沌武士
+# source: 中文维基百科条目「混沌武士」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中泽弥生	zhong'ze'mi'sheng	10
+伊东伸高	yi'dong'shen'gao	10
+佐佐木诚二	zuo'zuo'mu'cheng'er	10
+佐藤银平	zuo'teng'yin'ping	0
+信本敬子	xin'ben'jing'zi	10
+古田信幸	gu'tian'xin'xing	10
+坂口候一	ban'kou'hou'yi	10
+坂口哲夫	ban'kou'zhe'fu	207
+寺内顺惠	si'nei'shun'hui	10
+小原信治	xiao'yuan'xin'zhi	10
+小森秀人	xiao'sen'xiu'ren	10
+山口健	shan'kou'jian	10
+挂须秀一	gua'xu'xiu'yi	10
+无幻	wu'huan	10
+混沌武士	hun'dun'wu'shi	10
+第一部江户篇	di'yi'bu'jiang'hu'pian	10
+第三部关西篇	di'san'bu'guan'xi'pian	10
+第二部长崎篇	di'er'bu'chang'qi'pian	10

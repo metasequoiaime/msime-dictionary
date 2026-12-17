@@ -1,0 +1,32 @@
+# msime pinyin-next pack: 命运石之门
+# source: 中文维基百科条目「命運石之門」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+三角大	san'jiao'da	10
+上田理絵	shang'tian'li'hui	10
+上野浩司	shang'ye'hao'si	10
+下浦贵敬	xia'pu'gui'jing	10
+丸山未那子	wan'shan'wei'na'zi	10
+主持	zhu'chi	9269
+佃井皆美	dian'jing'jie'mei	10
+佐久间祐人	zuo'jiu'jian'you'ren	10
+冈部伦太郎	gang'bu'lun'tai'lang	10
+各话标题	ge'hua'biao'ti	10
+命运石之萌	ming'yun'shi'zhi'meng	10
+命运石之门	ming'yun'shi'zhi'men	10
+天王寺绹	tian'wang'si'tao	10
+天王寺裕吾	tian'wang'si'yu'wu	10
+工作人员	gong'zuo'ren'yuan	25500
+挿入歌	cha'ru'ge	10
+桐生萌郁	tong'sheng'meng'yu	10
+桥田至	qiao'tian'zhi	10
+椎名真由理	zhui'ming'zhen'you'li	10
+概要	gai'yao	552
+比屋定真帆	bi'wu'ding'zhen'fan	10
+漆原琉华	qi'yuan'liu'hua	10
+漆原荣辅	qi'yuan'rong'fu	10
+牧濑红莉栖	mu'lai'hong'li'qi	10
+秋叶幸高	qiu'ye'xing'gao	10
+舞台	wu'tai	25506
+阿万音由季	a'wan'yin'you'ji	10
+阿万音铃羽	a'wan'yin'ling'yu	10

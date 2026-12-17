@@ -1,0 +1,36 @@
+# msime pinyin-next pack: 监狱学
+# source: 教育部《普通高等学校本科专业目录（2026年）》0301 法学类 的专业「监狱学」（专业代码 030103T）；词条取自中文维基百科分类 Category:监狱学 及其子分类的条目标题，以及 法学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+人质司法	ren'zhi'si'fa	10
+加洛法罗	jia'luo'fa'luo	10
+地牢	di'lao	2641
+塔中的王子	ta'zhong'de'wang'zi	10
+强迫失踪	qiang'po'shi'zong	10
+战俘营	zhan'fu'ying	744
+抹大拉洗衣房	mo'da'la'xi'yi'fang	10
+捕绳术	bu'sheng'shu	10
+新潟少女监禁案	xin'xi'shao'nv'jian'jin'an	10
+无理逮捕及拘禁	wu'li'dai'bu'ji'ju'jin	10
+有条件释放	you'tiao'jian'shi'fang	10
+李茂生	li'mao'sheng	39
+沸水战术	fei'shui'zhan'shu	10
+洛克	luo'ke	1274
+流放地	liu'fang'di	292
+特殊精神病院	te'shu'jing'shen'bing'yuan	10
+犯罪心理学	fan'zui'xin'li'xue	1
+犯罪生物学	fan'zui'sheng'wu'xue	10
+监狱学	jian'yu'xue	558
+监狱工业复合体	jian'yu'gong'ye'fu'he'ti	10
+矫正	jiao'zheng	8874
+罪刑法定主义	zui'xing'fa'ding'zhu'yi	10
+自费监禁	zi'fei'jian'jin	10
+良心犯	liang'xin'fan	1
+莱茵草原大营	lai'yin'cao'yuan'da'ying	10
+行政拘留	xing'zheng'ju'liu	911
+贝加利亚	bei'jia'li'ya	10
+霍布斯	huo'bu'si	2936
+非法拘禁	fei'fa'ju'jin	261
+预防性拘留	yu'fang'xing'ju'liu	1
+黑站	hei'zhan	10

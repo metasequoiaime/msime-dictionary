@@ -1,0 +1,12 @@
+# msime pinyin-next pack: 文物与博物馆学
+# source: 教育部《普通高等学校本科专业目录（2026年）》0601 历史学类 的专业「文物与博物馆学」（专业代码 060104）；词条取自中文维基百科分类 Category:文物与博物馆学 及其子分类的条目标题，以及 历史学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+博物馆之友	bo'wu'guan'zhi'you	10
+博物馆商店	bo'wu'guan'shang'dian	10
+博物馆展示	bo'wu'guan'zhan'shi	10
+博物馆志愿人员	bo'wu'guan'zhi'yuan'ren'yuan	10
+博物馆文创	bo'wu'guan'wen'chuang	10
+希尔手稿博物馆	xi'er'shou'gao'bo'wu'guan	10
+文物与博物馆学	wen'wu'yu'bo'wu'guan'xue	10

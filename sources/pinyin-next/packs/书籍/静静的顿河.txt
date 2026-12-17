@@ -1,0 +1,35 @@
+# msime pinyin-next pack: 静静的顿河
+# source: 中文维基百科条目「静静的顿河」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+乔治十字勋章	qiao'zhi'shi'zi'xun'zhang	10
+俄国二月革命	e'guo'er'yue'ge'ming	1
+俄国白军	e'guo'bai'jun	10
+俄罗斯总统	e'luo'si'zong'tong	1
+克里姆林宫	ke'li'mu'lin'gong	10
+共青团真理报	gong'qing'tuan'zhen'li'bao	10
+内战	nei'zhan	6760
+十月	shi'yue	4691
+十月革命	shi'yue'ge'ming	813
+吉尔荣	ji'er'rong	10
+库达绍夫	ku'da'shao'fu	10
+彼得格勒革命	bi'de'ge'le'ge'ming	10
+斯塔夫斯基	si'ta'fu'si'ji	10
+斯大林奖金	si'da'lin'jiang'jin	10
+新世界	xin'shi'jie	5862
+新垦地	xin'ken'di	10
+无产阶级	wu'chan'jie'ji	4346
+游击战	you'ji'zhan	823
+潘菲奥罗夫	pan'fei'ao'luo'fu	10
+现实主义	xian'shi'zhu'yi	4129
+白俄罗斯	bai'e'luo'si	1740
+白军	bai'jun	213
+科尔尼洛夫	ke'er'ni'luo'fu	1
+维奥申斯卡亚	wei'ao'shen'si'ka'ya	10
+罗斯托夫州	luo'si'tuo'fu'zhou	10
+艺术家	yi'shu'jia	26423
+苏德战争	su'de'zhan'zheng	245
+苏维埃俄国	su'wei'ai'e'guo	1
+苏联国家奖	su'lian'guo'jia'jiang	10
+西线无战事	xi'xian'wu'zhan'shi	1
+静静的顿河	jing'jing'de'dun'he	10

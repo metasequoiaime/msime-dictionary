@@ -1,0 +1,26 @@
+# msime pinyin-next pack: CLANNAD
+# source: 中文维基百科条目「CLANNAD」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+一之濑琴美	yi'zhi'lai'qin'mei	10
+仁科理惠	ren'ke'li'hui	10
+伊吹公子	yi'chui'gong'zi	10
+伊吹风子	yi'chui'feng'zi	10
+冈崎史乃	gang'qi'shi'nai	10
+冈崎敦子	gang'qi'dun'zi	10
+冈崎汐	gang'qi'xi	266
+冈崎直幸	gang'qi'zhi'xing	10
+古河早苗	gu'he'zao'miao	234
+古河渚	gu'he'zhu	454
+古河秋生	gu'he'qiu'sheng	144
+坂上智代	ban'shang'zhi'dai	328
+宫泽有纪宁	gong'ze'you'ji'ning	10
+幸村俊夫	xing'cun'jun'fu	10
+志麻贺津纪	zhi'ma'he'jin'ji	10
+春原芽衣	chun'yuan'ya'yi	171
+春原阳平	chun'yuan'yang'ping	297
+柊胜平	zhong'sheng'ping	10
+相乐美佐枝	xiang'le'mei'zuo'zhi	10
+芳野祐介	fang'ye'you'jie	10
+藤林杏	teng'lin'xing	274
+藤林椋	teng'lin'liang	10

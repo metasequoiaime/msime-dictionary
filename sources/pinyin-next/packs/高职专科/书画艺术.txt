@@ -1,0 +1,19 @@
+# msime pinyin-next pack: 书画艺术
+# source: 教育部《职业教育专业目录（2021年）》高职专科 文化艺术大类 / 艺术设计类 的专业「书画艺术」（专业代码 550107）；词条取自中文维基百科分类 Category:书画艺术 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+书画艺术	shu'hua'yi'shu	16
+书画频道	shu'hua'pin'dao	10
+余旭红	yu'xu'hong	10
+刘炳森	liu'bing'sen	65
+吴茀之	wu'fu'zhi	10
+孙伯翔	sun'bo'xiang	10
+崔连山	cui'lian'shan	10
+张可可	zhang'ke'ke	1
+张大千	zhang'da'qian	468
+李铎	li'duo	10
+梅墨生	mei'mo'sheng	3
+王学仲	wang'xue'zhong	28
+高唐县	gao'tang'xian	186
+黄强	huang'qiang	10

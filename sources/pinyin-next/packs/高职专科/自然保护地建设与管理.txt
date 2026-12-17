@@ -1,0 +1,17 @@
+# msime pinyin-next pack: 自然保护地建设与管理
+# source: 教育部《职业教育专业目录（2021年）》高职专科 农林牧渔大类 / 林业类 的专业「自然保护地建设与管理」（专业代码 410209）；词条取自中文维基百科分类 Category:自然保护地建设与管理 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中华人民共和国建设部	zhong'hua'ren'min'gong'he'guo'jian'she'bu	1
+丽宝建设	li'bao'jian'she	10
+公开金钥基础建设	gong'kai'jin'yao'ji'chu'jian'she	10
+冠德建设	guan'de'jian'she	10
+和平建设	he'ping'jian'she	10
+基础建设	ji'chu'jian'she	1413
+富品建设	fu'pin'jian'she	10
+建设性干涉	jian'she'xing'gan'she	10
+建设管理	jian'she'guan'li	1066
+授权管理基础建设	shou'quan'guan'li'ji'chu'jian'she	10
+社会主义建设总路线	she'hui'zhu'yi'jian'she'zong'lu'xian	10
+自然保护地建设与管理	zi'ran'bao'hu'di'jian'she'yu'guan'li	10

@@ -1,0 +1,19 @@
+# msime pinyin-next pack: 老人与海
+# source: 中文维基百科条目「老人与海」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+世界之都	shi'jie'zhi'du	1
+中央情报局	zhong'yang'qing'bao'ju	1
+中央日报	zhong'yang'ri'bao	107
+中断点	zhong'duan'dian	9
+主保圣人	zhu'bao'sheng'ren	698
+亡兵纪念日	wang'bing'ji'nian'ri	10
+伊甸园	yi'dian'yuan	1281
+伦勃朗	lun'bo'lang	722
+余光中	yu'guang'zhong	1
+使徒	shi'tu	1538
+劳动节	lao'dong'jie	380
+劳特利奇	lao'te'li'qi	378
+午后之死	wu'hou'zhi'si	10
+老人与海	lao'ren'yu'hai	637
+胜者一无所获	sheng'zhe'yi'wu'suo'huo	10

@@ -1,0 +1,16 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》管理学 / 1205 图书情报与档案管理类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+人力资源管理	ren'li'zi'yuan'guan'li	1
+人力资源管理系统	ren'li'zi'yuan'guan'li'xi'tong	1
+元数据编码和传输标准	yuan'shu'ju'bian'ma'he'chuan'shu'biao'zhun	10
+图书情报与档案管理类	tu'shu'qing'bao'yu'dang'an'guan'li'lei	10
+图书馆学	tu'shu'guan'xue	144
+图书馆选址	tu'shu'guan'xuan'zhi	10
+档案学	dang'an'xue	151
+档案管理	dang'an'guan'li	320
+档案管理员	dang'an'guan'li'yuan	10
+环境资源管理	huan'jing'zi'yuan'guan'li	10
+管理学	guan'li'xue	5115
+行动销售时点情报系统	xing'dong'xiao'shou'shi'dian'qing'bao'xi'tong	10

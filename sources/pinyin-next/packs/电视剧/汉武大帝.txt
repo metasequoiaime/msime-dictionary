@@ -1,0 +1,31 @@
+# msime pinyin-next pack: 汉武大帝
+# source: 中文维基百科条目「汉武大帝」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+万仓	wan'cang	10
+万昌浩	wan'chang'hao	10
+丰旗	feng'qi	10
+付丽	fu'li	10
+任伟	ren'wei	10
+任舞	ren'wu	10
+伍伟	wu'wei	10
+何明	he'ming	1094
+佟仲琪	tong'zhong'qi	10
+侯祥玲	hou'xiang'ling	310
+俄仁图娅	e'ren'tu'ya	10
+僧格仁钦	seng'ge'ren'qin	0
+刘振宝	liu'zhen'bao	10
+刘玷欣	liu'dian'xin	10
+刘莎	liu'sha	10
+刘长山	liu'chang'shan	10
+努茜	nu'qian	10
+博弘	bo'hong	10
+卢映	lu'ying	10
+厨子当官	chu'zi'dang'guan	234
+周迎萍	zhou'ying'ping	10
+和奇	he'qi	10
+哈斯巴特	ha'si'ba'te	10
+哑巴新娘	ya'ba'xin'niang	10
+夏志祥	xia'zhi'xiang	10
+大明天子	da'ming'tian'zi	428
+汉武大帝	han'wu'da'di	220

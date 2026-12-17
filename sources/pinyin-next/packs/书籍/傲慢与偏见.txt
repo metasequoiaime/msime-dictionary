@@ -1,0 +1,33 @@
+# msime pinyin-next pack: 傲慢与偏见
+# source: 中文维基百科条目「傲慢与偏见」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+不可理喻	bu'ke'li'yu	1488
+伊丽莎白拒婚	yi'li'sha'bai'ju'hun	10
+似这般的聚会	si'zhei'ban'de'ju'hui	10
+傲慢与偏见	ao'man'yu'pian'jian	10
+劝导	quan'dao	936
+史蒂文顿	shi'di'wen'dun	10
+哈特福郡	ha'te'fu'jun	10
+奔跑与偏见	ben'pao'yu'pian'jian	10
+奥斯汀乐园	ao'si'ting'le'yuan	10
+女性气质	nv'xing'qi'zhi	698
+威尔	wei'er	3265
+宝莱坞	bao'lai'wu	656
+将往何处	jiang'wang'he'chu	10
+常存不变	chang'cun'bu'bian	10
+幸福	xing'fu	25751
+彭伯利庄园	peng'bo'li'zhuang'yuan	10
+彭伯利谋杀案	peng'bo'li'mou'sha'an	10
+德比郡	de'bi'jun	116
+憍傲	jiao'ao	10
+摄政时代	she'zheng'shi'dai	10
+新娘与偏见	xin'niang'yu'pian'jian	10
+朗博恩	lang'bo'en	10
+校对	jiao'dui	4807
+汉普郡	han'pu'jun	53
+火烧岛	huo'shao'dao	28
+爱丝维娅莉	ai'si'wei'ya'li	10
+爱玛	ai'ma	301
+特丽莎娜	te'li'sha'na	10
+达西先生	da'xi'xian'sheng	78

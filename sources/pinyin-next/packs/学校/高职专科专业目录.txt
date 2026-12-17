@@ -1,0 +1,962 @@
+# msime pinyin-next pack: 高职专科专业目录
+# source: 教育部《职业教育专业目录（2021年）》高职专科部分：19 个专业大类、97 个专业类、744 个专业；与本科《普通高等学校本科专业目录（2026年）》专业名称重复的 66 个专业在下方注释标「与本科同名，不单独建库」，其余 678 个专业在 高职专科/ 下建库
+# 处理规则：专业名称、专业大类、专业类与代码取自官方目录；读音与权重优先取 pinyin-next/base，其余用 pypinyin 标注并校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# 分类（专业大类 / 专业类：专业代码 专业名称）：
+# 农林牧渔大类 / 农业类：410101 种子生产与经营；410102 作物生产与经营管理；410103 现代农业技术；410104 生态农业技术；410105 园艺技术；410106 植物保护与检疫技术；410107 茶叶生产与加工技术；410108 中草药栽培与加工技术；410109 烟草栽培与加工技术；410110 饲草生产技术；410111 食用菌生产与加工技术；410112 设施农业与装备；410113 现代农业装备应用技术；410114 农产品加工与质量检测；410115 绿色食品生产技术；410116 农产品流通与管理；410117 棉花加工与经营管理；410118 休闲农业经营与管理；410119 现代农业经济管理；410120 农村新型经济组织管理
+# 农林牧渔大类 / 林业类：410201 林业技术；410202 园林技术；410203 草业技术；410204 花卉生产与花艺；410205 经济林培育与利用；410206 森林和草原资源保护；410207 林草生态保护与修复；410208 野生动植物资源保护与利用；410209 自然保护地建设与管理；410210 森林生态旅游与康养；410211 林业信息技术应用；410212 木业智能装备应用技术；410213 木业产品设计与制造
+# 农林牧渔大类 / 畜牧业类：410301 动物医学（与本科同名，不单独建库）；410302 动物药学（与本科同名，不单独建库）；410303 畜牧兽医；410304 中兽医；410305 宠物医疗技术；410306 动物防疫与检疫；410307 畜禽智能化养殖；410308 特种动物养殖技术；410309 宠物养护与驯导；410310 动物营养与饲料；410311 蚕桑技术
+# 农林牧渔大类 / 渔业类：410401 水产养殖技术；410402 海洋渔业技术；410403 水族科学与技术（与本科同名，不单独建库）；410404 水生动物医学（与本科同名，不单独建库）
+# 资源环境与安全大类 / 资源勘查类：420101 国土资源调查与管理；420102 地质调查与矿产普查；420103 生态地质调查；420104 矿产地质勘查；420105 煤田地质勘查；420106 岩矿分析与鉴定；420107 宝玉石鉴定与加工
+# 资源环境与安全大类 / 地质类：420201 工程地质勘查；420202 水文与工程地质；420203 矿山地质；420204 钻探工程技术；420205 岩土工程技术；420206 地球物理勘探技术；420207 地质灾害调查与防治；420208 环境地质工程；420209 城市地质勘查
+# 资源环境与安全大类 / 测绘地理信息类：420301 工程测量技术；420302 测绘工程技术；420303 测绘地理信息技术；420304 摄影测量与遥感技术；420305 地籍测绘与土地管理；420306 国土空间规划与测绘；420307 无人机测绘技术；420308 矿山测量；420309 导航与位置服务；420310 空间数字建模与应用技术
+# 资源环境与安全大类 / 石油与天然气类：420401 油气储运技术；420402 油气地质勘探技术；420403 钻井技术；420404 油气智能开采技术；420405 油田化学应用技术；420406 石油工程技术
+# 资源环境与安全大类 / 煤炭类：420501 煤矿智能开采技术；420502 矿井建设工程技术；420503 通风技术与安全管理；420504 矿山机电与智能装备；420505 煤炭清洁利用技术；420506 煤层气采输技术
+# 资源环境与安全大类 / 金属与非金属矿类：420601 矿山智能开采技术；420602 矿物加工技术
+# 资源环境与安全大类 / 气象类：420701 大气科学技术；420702 大气探测技术；420703 应用气象技术；420704 雷电防护技术
+# 资源环境与安全大类 / 环境保护类：420801 环境监测技术；420802 环境工程技术；420803 生态保护技术；420804 生态环境大数据技术；420805 环境管理与评价；420806 生态环境修复技术；420807 绿色低碳技术；420808 资源综合利用技术；420809 水净化与安全技术；420810 核与辐射检测防护技术；420811 智能环保装备技术
+# 资源环境与安全大类 / 安全类：420901 安全技术与管理；420902 化工安全技术；420903 工程安全评价与监理；420904 安全智能监测技术；420905 应急救援技术；420906 消防救援技术；420907 森林草原防火技术；420908 职业健康安全技术
+# 能源动力与材料大类 / 电力技术类：430101 发电厂及电力系统；430102 水电站机电设备与自动化；430103 水电站与电力网技术；430104 分布式发电与智能微电网技术；430105 电力系统自动化技术；430106 电力系统继电保护技术；430107 输配电工程技术；430108 供用电技术；430109 农业电气化技术；430110 机场电工技术；430111 电力客户服务与管理
+# 能源动力与材料大类 / 热能与发电工程类：430201 热能动力工程技术；430202 城市热能应用技术；430203 地热开发技术；430204 太阳能光热技术与应用；430205 发电运行技术；430206 热工自动化技术；430207 核电站动力设备运行与维护；430208 电厂化学与环保技术
+# 能源动力与材料大类 / 新能源发电工程类：430301 光伏工程技术；430302 风力发电工程技术；430303 生物质能应用技术；430304 氢能技术应用；430305 工业节能技术；430306 节电技术与管理；430307 新能源材料应用技术
+# 能源动力与材料大类 / 黑色金属材料类：430401 钢铁智能冶金技术；430402 智能轧钢技术；430403 钢铁冶金设备维护；430404 金属材料检测技术
+# 能源动力与材料大类 / 有色金属材料类：430501 有色金属智能冶金技术；430502 金属智能加工技术；430503 金属精密成型技术；430504 储能材料技术；430505 稀土材料技术
+# 能源动力与材料大类 / 非金属材料类：430601 材料工程技术；430602 高分子材料智能制造技术；430603 复合材料智能制造技术；430604 航空复合材料成型与加工技术；430605 非金属矿物材料技术；430606 光伏材料制备技术；430607 硅材料制备技术；430608 炭材料工程技术；430609 橡胶智能制造技术
+# 能源动力与材料大类 / 建筑材料类：430701 建筑材料工程技术；430702 新型建筑材料技术；430703 建筑装饰材料技术；430704 建筑材料检测技术；430705 装配式建筑构件智能制造技术
+# 土木建筑大类 / 建筑设计类：440101 建筑设计；440102 建筑装饰工程技术；440103 古建筑工程技术；440104 园林工程技术；440105 风景园林设计；440106 建筑室内设计；440107 建筑动画技术
+# 土木建筑大类 / 城乡规划与管理类：440201 城乡规划（与本科同名，不单独建库）；440202 智慧城市管理技术；440203 村镇建设与管理
+# 土木建筑大类 / 土建施工类：440301 建筑工程技术；440302 装配式建筑工程技术；440303 建筑钢结构工程技术；440304 智能建造技术；440305 地下与隧道工程技术；440306 土木工程检测技术
+# 土木建筑大类 / 建筑设备类：440401 建筑设备工程技术；440402 建筑电气工程技术；440403 供热通风与空调工程技术；440404 建筑智能化工程技术；440405 工业设备安装工程技术；440406 建筑消防技术
+# 土木建筑大类 / 建设工程管理类：440501 工程造价（与本科同名，不单独建库）；440502 建设工程管理；440503 建筑经济信息化管理；440504 建设工程监理
+# 土木建筑大类 / 市政工程类：440601 市政工程技术；440602 给排水工程技术；440603 城市燃气工程技术；440604 市政管网智能检测与维护；440605 城市环境工程技术
+# 土木建筑大类 / 房地产类：440701 房地产经营与管理；440702 房地产智能检测与估价；440703 现代物业管理
+# 水利大类 / 水文水资源类：450101 水文与水资源技术；450102 水政水资源管理
+# 水利大类 / 水利工程与管理类：450201 水利工程；450202 智慧水利技术；450203 水利水电工程技术；450204 水利水电工程智能管理；450205 水利水电建筑工程；450206 机电排灌工程技术；450207 治河与航道工程技术；450208 智能水务管理
+# 水利大类 / 水利水电设备类：450301 水电站设备安装与管理；450302 水电站运行与智能管理；450303 水利机电设备智能管理
+# 水利大类 / 水土保持与水环境类：450401 水土保持技术；450402 水环境智能监测与治理；450403 水生态修复技术
+# 装备制造大类 / 机械设计制造类：460101 机械设计与制造；460102 数字化设计与制造技术；460103 数控技术；460104 机械制造及自动化；460105 工业设计（与本科同名，不单独建库）；460106 工业工程技术；460107 材料成型及控制技术；460108 现代铸造技术；460109 现代锻压技术；460110 智能焊接技术；460111 工业材料表面处理技术；460112 增材制造技术；460113 模具设计与制造；460114 特种加工技术；460115 智能光电制造技术；460116 电线电缆制造技术；460117 内燃机制造与应用技术；460118 机械装备制造技术；460119 工业产品质量检测技术；460120 理化测试与质检技术
+# 装备制造大类 / 机电设备类：460201 智能制造装备技术；460202 机电设备技术；460203 电机与电器技术；460204 新能源装备技术；460205 制冷与空调技术；460206 电梯工程技术
+# 装备制造大类 / 自动化类：460301 机电一体化技术；460302 智能机电技术；460303 智能控制技术；460304 智能机器人技术；460305 工业机器人技术；460306 电气自动化技术；460307 工业过程自动化技术；460308 工业自动化仪表技术；460309 液压与气动技术；460310 工业互联网应用；460311 计量测试与应用技术
+# 装备制造大类 / 轨道装备类：460401 铁道机车车辆制造与维护；460402 高速铁路动车组制造与维护；460403 城市轨道交通车辆制造与维护；460404 轨道交通通信信号设备制造与维护；460405 轨道交通工程机械制造与维护
+# 装备制造大类 / 船舶与海洋工程装备类：460501 船舶工程技术；460502 船舶动力工程技术；460503 船舶电气工程技术；460504 船舶智能焊接技术；460505 船舶舾装工程技术；460506 船舶涂装工程技术；460507 船舶通信装备技术；460508 游艇设计与制造；460509 邮轮内装技术；460510 海洋工程装备技术
+# 装备制造大类 / 航空装备类：460601 飞行器数字化制造技术；460602 飞行器数字化装配技术；460603 航空发动机制造技术；460604 航空发动机装配调试技术；460605 飞机机载设备装配调试技术；460606 航空装备表面处理技术；460607 飞行器维修技术；460608 航空发动机维修技术；460609 无人机应用技术；460610 航空材料精密成型技术；460611 导弹维修技术
+# 装备制造大类 / 汽车制造类：460701 汽车制造与试验技术；460702 新能源汽车技术；460703 汽车电子技术；460704 智能网联汽车技术；460705 汽车造型与改装技术
+# 生物与化工大类 / 生物技术类：470101 食品生物技术；470102 药品生物技术；470103 农业生物技术；470104 化工生物技术；470105 生物产品检验检疫；470106 绿色生物制造技术；470107 生物信息技术
+# 生物与化工大类 / 化工技术类：470201 应用化工技术；470202 石油炼制技术；470203 精细化工技术；470204 石油化工技术；470205 煤化工技术；470206 高分子合成技术；470207 海洋化工技术；470208 分析检验技术；470209 化工智能制造技术；470210 化工装备技术；470211 化工自动化技术；470212 涂装防护技术；470213 烟花爆竹技术与管理
+# 轻工纺织大类 / 轻化工类：480101 化妆品技术；480102 现代造纸技术；480103 家具设计与制造；480104 鞋类设计与工艺；480105 陶瓷制造技术与工艺；480106 珠宝首饰技术与管理；480107 皮革加工技术；480108 皮具制作与工艺；480109 乐器制造与维护；480110 香料香精技术与工艺；480111 表面精饰工艺
+# 轻工纺织大类 / 包装类：480201 包装工程技术；480202 包装策划与设计
+# 轻工纺织大类 / 印刷类：480301 数字印刷技术；480302 印刷媒体技术；480303 印刷数字图文技术；480304 印刷设备应用技术
+# 轻工纺织大类 / 纺织服装类：480401 现代纺织技术；480402 服装设计与工艺；480403 丝绸技术；480404 针织技术与针织服装；480405 数字化染整技术；480406 纺织品设计；480407 现代家用纺织品设计；480408 纺织材料与应用；480409 现代非织造技术；480410 纺织机电技术；480411 纺织品检验与贸易；480412 皮革服装制作与工艺
+# 食品药品与粮食大类 / 食品类：490101 食品智能加工技术；490102 食品质量与安全（与本科同名，不单独建库）；490103 食品营养与健康（与本科同名，不单独建库）；490104 食品检验检测技术；490105 酿酒技术；490106 食品贮运与营销
+# 食品药品与粮食大类 / 药品与医疗器械类：490201 药品生产技术；490202 生物制药技术；490203 药物制剂技术；490204 化学制药技术；490205 兽药制药技术；490206 药品质量与安全；490207 制药设备应用技术；490208 药品经营与管理；490209 食品药品监督管理；490210 智能医疗装备技术；490211 医用电子仪器技术；490212 医用材料与应用；490213 医疗器械维护与管理；490214 医疗器械经营与服务；490215 康复工程技术；490216 保健食品质量与管理；490217 化妆品经营与管理；490218 化妆品质量与安全
+# 食品药品与粮食大类 / 粮食类：490301 粮食工程技术与管理；490302 粮食储运与质量安全
+# 交通运输大类 / 铁道运输类：500101 铁道工程技术；500102 高速铁路施工与维护；500103 铁道桥梁隧道工程技术；500104 铁道养路机械应用技术；500105 铁道机车运用与维护；500106 铁道车辆技术；500107 铁道供电技术；500108 动车组检修技术；500109 高速铁路综合维修技术；500110 铁道信号自动控制；500111 铁道通信与信息化技术；500112 铁道交通运营管理；500113 高速铁路客运服务
+# 交通运输大类 / 道路运输类：500201 道路与桥梁工程技术；500202 道路机械化施工技术；500203 智能工程机械运用技术；500204 道路工程检测技术；500205 道路工程造价；500206 道路养护与管理；500207 智能交通技术；500208 道路运输管理；500209 交通运营管理；500210 汽车技术服务与营销；500211 汽车检测与维修技术；500212 新能源汽车检测与维修技术
+# 交通运输大类 / 水上运输类：500301 航海技术（与本科同名，不单独建库）；500302 港口与航道工程技术；500303 轮机工程技术；500304 国际邮轮乘务管理；500305 水路运输安全管理；500306 港口机械与智能控制；500307 港口与航运管理；500308 船舶电子电气技术；500309 船舶检验；500310 集装箱运输管理
+# 交通运输大类 / 航空运输类：500401 民航运输服务；500402 民航通信技术；500403 定翼机驾驶技术；500404 直升机驾驶技术；500405 空中乘务；500406 民航安全技术管理；500407 民航空中安全保卫；500408 机场运行服务与管理；500409 飞机机电设备维修；500410 飞机电子设备维修；500411 飞机部件修理；500412 通用航空器维修；500413 飞机结构修理；500414 航空地面设备维修；500415 机场场务技术与管理；500416 通用航空航务技术；500417 航空油料
+# 交通运输大类 / 管道运输类：500501 管道工程技术；500502 管道运输管理
+# 交通运输大类 / 城市轨道交通类：500601 城市轨道交通工程技术；500602 城市轨道车辆应用技术；500603 城市轨道交通机电技术；500604 城市轨道交通通信信号技术；500605 城市轨道交通供配电技术；500606 城市轨道交通运营管理
+# 交通运输大类 / 邮政类：500701 邮政快递运营管理；500702 邮政快递智能技术；500703 邮政通信管理
+# 电子与信息大类 / 电子信息类：510101 电子信息工程技术；510102 物联网应用技术；510103 应用电子技术；510104 电子产品制造技术；510105 电子产品检测技术；510106 移动互联应用技术；510107 汽车智能技术；510108 智能产品开发与应用；510109 智能光电技术应用；510110 光电显示技术
+# 电子与信息大类 / 计算机类：510201 计算机应用技术；510202 计算机网络技术；510203 软件技术；510204 数字媒体技术（与本科同名，不单独建库）；510205 大数据技术；510206 云计算技术应用；510207 信息安全技术应用；510208 虚拟现实技术应用；510209 人工智能技术应用；510210 嵌入式技术应用；510211 工业互联网技术；510212 区块链技术应用；510213 移动应用开发；510214 工业软件开发技术；510215 动漫制作技术；510216 密码技术应用
+# 电子与信息大类 / 通信类：510301 现代通信技术；510302 现代移动通信技术；510303 通信软件技术；510304 卫星通信与导航技术；510305 通信工程设计与监理；510306 通信系统运行管理；510307 智能互联网络技术；510308 网络规划与优化技术；510309 电信服务与管理
+# 电子与信息大类 / 集成电路类：510401 集成电路技术；510402 微电子技术
+# 医药卫生大类 / 临床医学类：520101K 临床医学（与本科同名，不单独建库）；520102K 口腔医学（与本科同名，不单独建库）
+# 医药卫生大类 / 护理类：520201 护理；520202 助产
+# 医药卫生大类 / 药学类：520301 药学（与本科同名，不单独建库）
+# 医药卫生大类 / 中医药类：520401K 中医学（与本科同名，不单独建库）；520402K 中医骨伤；520403K 针灸推拿；520404K 蒙医学（与本科同名，不单独建库）；520405K 藏医学（与本科同名，不单独建库）；520406K 维医学（与本科同名，不单独建库）；520407K 傣医学（与本科同名，不单独建库）；520408K 哈医学（与本科同名，不单独建库）；520409K 朝医学；520410 中药学（与本科同名，不单独建库）；520411 蒙药学（与本科同名，不单独建库）；520412 维药学；520413 藏药学（与本科同名，不单独建库）；520414 中药材生产与加工；520415 中药制药（与本科同名，不单独建库）；520416 中医康复技术；520417 中医养生保健；520418 药膳与食疗
+# 医药卫生大类 / 医学技术类：520501 医学检验技术（与本科同名，不单独建库）；520502 医学影像技术（与本科同名，不单独建库）；520503 医学生物技术；520504 口腔医学技术（与本科同名，不单独建库）；520505 放射治疗技术；520506 呼吸治疗技术；520507 医学美容技术；520508 卫生检验与检疫技术
+# 医药卫生大类 / 康复治疗类：520601 康复治疗技术；520602 康复辅助器具技术；520603 言语听觉康复技术
+# 医药卫生大类 / 公共卫生与卫生管理类：520701 公共卫生管理；520702 卫生信息管理；520703K 预防医学（与本科同名，不单独建库）；520704 健康大数据管理与服务
+# 医药卫生大类 / 健康管理与促进类：520801 健康管理；520802 婴幼儿托育服务与管理；520803 老年保健与管理；520804 心理咨询；520805 医学营养；520806 生殖健康管理
+# 医药卫生大类 / 眼视光类：520901 眼视光技术；520902 眼视光仪器技术；520903 视觉训练与康复
+# 财经商贸大类 / 财政税务类：530101 财税大数据应用；530102 资产评估与管理；530103 政府采购管理
+# 财经商贸大类 / 金融类：530201 金融服务与管理；530202 金融科技应用；530203 保险实务；530204 信用管理（与本科同名，不单独建库）；530205 财富管理；530206 证券实务；530207 国际金融；530208 农村金融
+# 财经商贸大类 / 财务会计类：530301 大数据与财务管理；530302 大数据与会计；530303 大数据与审计；530304 会计信息管理
+# 财经商贸大类 / 统计类：530401 统计与大数据分析；530402 统计与会计核算；530403 市场调查与统计分析
+# 财经商贸大类 / 经济贸易类：530501 国际经济与贸易（与本科同名，不单独建库）；530502 国际商务（与本科同名，不单独建库）；530503 关务与外贸服务；530504 服务外包；530505 国际文化贸易
+# 财经商贸大类 / 工商管理类：530601 工商企业管理；530602 连锁经营与管理；530603 商务管理；530604 中小企业创业与经营；530605 市场营销（与本科同名，不单独建库）
+# 财经商贸大类 / 电子商务类：530701 电子商务（与本科同名，不单独建库）；530702 跨境电子商务（与本科同名，不单独建库）；530703 移动商务；530704 网络营销与直播电商；530705 农村电子商务；530706 商务数据分析与应用
+# 财经商贸大类 / 物流类：530801 物流工程技术；530802 现代物流管理；530803 航空物流管理；530804 铁路物流管理；530805 冷链物流技术与管理；530806 港口物流管理；530807 工程物流管理；530808 采购与供应管理；530809 智能物流技术；530810 供应链运营
+# 旅游大类 / 旅游类：540101 旅游管理（与本科同名，不单独建库）；540102 导游；540103 旅行社经营与管理；540104 定制旅行管理与服务；540105 研学旅行管理与服务；540106 酒店管理与数字化运营；540107 民宿管理与运营；540108 葡萄酒文化与营销；540109 茶艺与茶文化；540110 智慧景区开发与管理；540111 智慧旅游技术应用；540112 会展策划与管理；540113 休闲服务与管理
+# 旅游大类 / 餐饮类：540201 餐饮智能管理；540202 烹饪工艺与营养；540203 中西面点工艺；540204 西式烹饪工艺；540205 营养配餐
+# 文化艺术大类 / 艺术设计类：550101 艺术设计；550102 视觉传达设计（与本科同名，不单独建库）；550103 数字媒体艺术设计；550104 产品艺术设计；550105 服装与服饰设计（与本科同名，不单独建库）；550106 环境艺术设计；550107 书画艺术；550108 公共艺术设计；550109 游戏艺术设计（与本科同名，不单独建库）；550110 展示艺术设计；550111 美容美体艺术；550112 工艺美术品设计；550113 广告艺术设计；550114 室内艺术设计；550115 家具艺术设计；550116 动漫设计；550117 人物形象设计；550118 摄影与摄像艺术；550119 雕刻艺术设计；550120 皮具艺术设计；550121 包装艺术设计；550122 陶瓷设计与工艺；550123 首饰设计与工艺；550124 玉器设计与工艺；550125 刺绣设计与工艺；550126 雕塑设计；550127 服装陈列与展示设计
+# 文化艺术大类 / 表演艺术类：550201 音乐表演（与本科同名，不单独建库）；550202 舞蹈表演（与本科同名，不单独建库）；550203 戏曲表演；550204 表演艺术；550205 戏剧影视表演；550206 歌舞表演；550207 曲艺表演；550208 音乐剧表演；550209 国际标准舞；550210 现代流行音乐；550211 戏曲音乐；550212 音乐制作；550213 钢琴伴奏；550214 钢琴调律；550215 舞蹈编导（与本科同名，不单独建库）；550216 音乐传播；550217 时尚表演与传播；550218 舞台艺术设计与制作；550219 作曲技术；550220 现代魔术设计与表演
+# 文化艺术大类 / 民族文化艺术类：550301 民族表演艺术；550302 民族美术；550303 民族服装与饰品；550304 民族传统技艺；550305 中国少数民族语言文化
+# 文化艺术大类 / 文化服务类：550401 文化创意与策划；550402 文化产业经营与管理；550403 公共文化服务与管理；550404 文物修复与保护；550405 文物考古技术；550406 文物展示利用技术；550407 图书档案管理；550408 石窟寺保护技术
+# 新闻传播大类 / 新闻出版类：560101 数字图文信息处理技术；560102 网络新闻与传播；560103 出版策划与编辑；560104 出版商务；560105 数字出版（与本科同名，不单独建库）；560106 数字媒体设备应用与管理
+# 新闻传播大类 / 广播影视类：560201 播音与主持；560202 广播影视节目制作；560203 数字广播电视技术；560204 影视编导；560205 新闻采编与制作；560206 影视动画；560207 影视制片管理；560208 影视多媒体技术；560209 影视照明技术与艺术；560210 音像技术；560211 录音技术与艺术；560212 摄影摄像技术；560213 融媒体技术与运营；560214 网络直播与运营；560215 传播与策划；560216 全媒体广告策划与营销
+# 教育与体育大类 / 教育类：570101K 早期教育；570102K 学前教育（与本科同名，不单独建库）；570103K 小学教育（与本科同名，不单独建库）；570104K 小学语文教育；570105K 小学数学教育；570106K 小学英语教育；570107K 小学科学教育；570108K 音乐教育（与本科同名，不单独建库）；570109K 美术教育（与本科同名，不单独建库）；570110K 体育教育（与本科同名，不单独建库）；570111K 小学道德与法治教育；570112K 舞蹈教育（与本科同名，不单独建库）；570113K 艺术教育（与本科同名，不单独建库）；570114K 特殊教育（与本科同名，不单独建库）；570115K 现代教育技术；570116K 心理健康教育
+# 教育与体育大类 / 语言类：570201 商务英语（与本科同名，不单独建库）；570202 应用英语；570203 旅游英语；570204 应用韩语；570205 商务日语；570206 应用日语；570207 旅游日语；570208 应用外语；570209 中文；570210 应用俄语；570211 应用法语；570212 应用西班牙语；570213 应用德语；570214 应用泰语；570215 应用越南语；570216 应用阿拉伯语
+# 教育与体育大类 / 体育类：570301 社会体育；570302 休闲体育（与本科同名，不单独建库）；570303 运动训练（与本科同名，不单独建库）；570304 民族传统体育；570305 运动防护；570306 体育保健与康复；570307 健身指导与管理；570308 运动健康指导；570309 运动数据分析；570310 体能训练（与本科同名，不单独建库）；570311 体育运营与管理；570312 电子竞技运动与管理（与本科同名，不单独建库）；570313 高尔夫球运动与管理；570314 冰雪运动与管理；570315 冰雪设施运维与管理；570316 体育艺术表演
+# 公安与司法大类 / 公安管理类：580101K 治安管理；580102K 道路交通管理；580103K 特警；580104K 警务指挥与战术（与本科同名，不单独建库）
+# 公安与司法大类 / 公安技术类：580201K 刑事科学技术（与本科同名，不单独建库）；580202K 网络安全与执法（与本科同名，不单独建库）；580203K 警犬技术（与本科同名，不单独建库）
+# 公安与司法大类 / 侦查类：580301K 刑事侦查；580302K 政治安全保卫（与本科同名，不单独建库）；580303K 经济犯罪侦查（与本科同名，不单独建库）；580304K 禁毒
+# 公安与司法大类 / 法律实务类：580401 法律事务；580402 法律文秘；580403 检察事务
+# 公安与司法大类 / 法律执行类：580501K 刑事执行；580502 民事执行；580503K 行政执行；580504K 司法警务；580505 社区矫正（与本科同名，不单独建库）
+# 公安与司法大类 / 司法技术类：580601K 刑事侦查技术；580602K 司法信息技术；580603 司法鉴定技术；580604K 司法信息安全；580605K 罪犯心理测量与矫正技术；580606K 戒毒矫治技术
+# 公安与司法大类 / 安全防范类：580701 安全防范技术；580702 安全保卫管理；580703 智能安防运营管理
+# 公共管理与服务大类 / 公共事业类：590101 社会工作（与本科同名，不单独建库）；590102 党务工作；590103 青少年工作与管理；590104 社区管理与服务；590105 公共关系；590106 公益慈善事业管理
+# 公共管理与服务大类 / 公共管理类：590201 民政服务与管理；590202 人力资源管理（与本科同名，不单独建库）；590203 劳动与社会保障（与本科同名，不单独建库）；590204 网络舆情监测；590205 公共事务管理；590206 行政管理（与本科同名，不单独建库）；590207 质量管理与认证；590208 知识产权管理；590209 职业指导与服务；590210 标准化技术
+# 公共管理与服务大类 / 公共服务类：590301 现代家政服务与管理；590302 智慧健康养老服务与管理；590303 社区康复；590304 婚庆服务与管理；590305 现代殡葬技术与管理；590306 殡葬设备维护技术；590307 陵园服务与管理
+# 公共管理与服务大类 / 文秘类：590401 现代文秘
+# word	pinyin	weight
+丝绸技术	si'chou'ji'shu	10
+中兽医	zhong'shou'yi	41
+中医养生保健	zhong'yi'yang'sheng'bao'jian	10
+中医学	zhong'yi'xue	1174
+中医康复技术	zhong'yi'kang'fu'ji'shu	10
+中医药类	zhong'yi'yao'lei	10
+中医骨伤	zhong'yi'gu'shang	540
+中国少数民族语言文化	zhong'guo'shao'shu'min'zu'yu'yan'wen'hua	10
+中小企业创业与经营	zhong'xiao'qi'ye'chuang'ye'yu'jing'ying	10
+中文	zhong'wen	57525
+中草药栽培与加工技术	zhong'cao'yao'zai'pei'yu'jia'gong'ji'shu	10
+中药制药	zhong'yao'zhi'yao	459
+中药学	zhong'yao'xue	1159
+中药材生产与加工	zhong'yao'cai'sheng'chan'yu'jia'gong	10
+中西面点工艺	zhong'xi'mian'dian'gong'yi	10
+临床医学	lin'chuang'yi'xue	2713
+临床医学类	lin'chuang'yi'xue'lei	10
+乐器制造与维护	yue'qi'zhi'zao'yu'wei'hu	10
+书画艺术	shu'hua'yi'shu	16
+云计算技术应用	yun'ji'suan'ji'shu'ying'yong	10
+交通运营管理	jiao'tong'yun'ying'guan'li	10
+交通运输大类	jiao'tong'yun'shu'da'lei	10
+产品艺术设计	chan'pin'yi'shu'she'ji	10
+人力资源管理	ren'li'zi'yuan'guan'li	1
+人工智能技术应用	ren'gong'zhi'neng'ji'shu'ying'yong	10
+人物形象设计	ren'wu'xing'xiang'she'ji	10
+休闲体育	xiu'xian'ti'yu	9
+休闲农业经营与管理	xiu'xian'nong'ye'jing'ying'yu'guan'li	10
+休闲服务与管理	xiu'xian'fu'wu'yu'guan'li	10
+会展策划与管理	hui'zhan'ce'hua'yu'guan'li	10
+会计信息管理	kuai'ji'xin'xi'guan'li	10
+传播与策划	chuan'bo'yu'ce'hua	10
+体育保健与康复	ti'yu'bao'jian'yu'kang'fu	10
+体育教育	ti'yu'jiao'yu	198
+体育类	ti'yu'lei	546
+体育艺术表演	ti'yu'yi'shu'biao'yan	10
+体育运营与管理	ti'yu'yun'ying'yu'guan'li	10
+体能训练	ti'neng'xun'lian	1784
+作曲技术	zuo'qu'ji'shu	10
+作物生产与经营管理	zuo'wu'sheng'chan'yu'jing'ying'guan'li	10
+供应链运营	gong'ying'lian'yun'ying	10
+供热通风与空调工程技术	gong're'tong'feng'yu'kong'tiao'gong'cheng'ji'shu	10
+供用电技术	gong'yong'dian'ji'shu	10
+侦查类	zhen'cha'lei	10
+保健食品质量与管理	bao'jian'shi'pin'zhi'liang'yu'guan'li	10
+保险实务	bao'xian'shi'wu	338
+信息安全技术应用	xin'xi'an'quan'ji'shu'ying'yong	10
+信用管理	xin'yong'guan'li	251
+健康大数据管理与服务	jian'kang'da'shu'ju'guan'li'yu'fu'wu	10
+健康管理	jian'kang'guan'li	1562
+健康管理与促进类	jian'kang'guan'li'yu'cu'jin'lei	10
+健身指导与管理	jian'shen'zhi'dao'yu'guan'li	10
+傣医学	dai'yi'xue	10
+储能材料技术	chu'neng'cai'liao'ji'shu	10
+光伏工程技术	guang'fu'gong'cheng'ji'shu	10
+光伏材料制备技术	guang'fu'cai'liao'zhi'bei'ji'shu	10
+光电显示技术	guang'dian'xian'shi'ji'shu	10
+党务工作	dang'wu'gong'zuo	9
+全媒体广告策划与营销	quan'mei'ti'guang'gao'ce'hua'yu'ying'xiao	10
+公共事业类	gong'gong'shi'ye'lei	10
+公共事务管理	gong'gong'shi'wu'guan'li	10
+公共关系	gong'gong'guan'xi	562
+公共卫生与卫生管理类	gong'gong'wei'sheng'yu'wei'sheng'guan'li'lei	10
+公共卫生管理	gong'gong'wei'sheng'guan'li	10
+公共文化服务与管理	gong'gong'wen'hua'fu'wu'yu'guan'li	10
+公共服务类	gong'gong'fu'wu'lei	10
+公共管理与服务大类	gong'gong'guan'li'yu'fu'wu'da'lei	10
+公共管理类	gong'gong'guan'li'lei	10
+公共艺术设计	gong'gong'yi'shu'she'ji	10
+公安与司法大类	gong'an'yu'si'fa'da'lei	10
+公安技术类	gong'an'ji'shu'lei	10
+公安管理类	gong'an'guan'li'lei	10
+公益慈善事业管理	gong'yi'ci'shan'shi'ye'guan'li	10
+关务与外贸服务	guan'wu'yu'wai'mao'fu'wu	10
+兽药制药技术	shou'yao'zhi'yao'ji'shu	10
+内燃机制造与应用技术	nei'ran'ji'zhi'zao'yu'ying'yong'ji'shu	10
+农业生物技术	nong'ye'sheng'wu'ji'shu	10
+农业电气化技术	nong'ye'dian'qi'hua'ji'shu	10
+农业类	nong'ye'lei	652
+农产品加工与质量检测	nong'chan'pin'jia'gong'yu'zhi'liang'jian'ce	10
+农产品流通与管理	nong'chan'pin'liu'tong'yu'guan'li	10
+农村新型经济组织管理	nong'cun'xin'xing'jing'ji'zu'zhi'guan'li	10
+农村电子商务	nong'cun'dian'zi'shang'wu	10
+农村金融	nong'cun'jin'rong	104
+农林牧渔大类	nong'lin'mu'yu'da'lei	10
+冰雪设施运维与管理	bing'xue'she'shi'yun'wei'yu'guan'li	10
+冰雪运动与管理	bing'xue'yun'dong'yu'guan'li	10
+冷链物流技术与管理	leng'lian'wu'liu'ji'shu'yu'guan'li	10
+出版商务	chu'ban'shang'wu	10
+出版策划与编辑	chu'ban'ce'hua'yu'bian'ji	10
+分布式发电与智能微电网技术	fen'bu'shi'fa'dian'yu'zhi'neng'wei'dian'wang'ji'shu	10
+分析检验技术	fen'xi'jian'yan'ji'shu	10
+刑事侦查	xing'shi'zhen'cha	198
+刑事侦查技术	xing'shi'zhen'cha'ji'shu	10
+刑事执行	xing'shi'zhi'xing	13
+刑事科学技术	xing'shi'ke'xue'ji'shu	10
+制冷与空调技术	zhi'leng'yu'kong'tiao'ji'shu	10
+制药设备应用技术	zhi'yao'she'bei'ying'yong'ji'shu	10
+刺绣设计与工艺	ci'xiu'she'ji'yu'gong'yi	10
+动漫制作技术	dong'man'zhi'zuo'ji'shu	10
+动漫设计	dong'man'she'ji	657
+动物医学	dong'wu'yi'xue	770
+动物药学	dong'wu'yao'xue	342
+动物营养与饲料	dong'wu'ying'yang'yu'si'liao	10
+动物防疫与检疫	dong'wu'fang'yi'yu'jian'yi	10
+动车组检修技术	dong'che'zu'jian'xiu'ji'shu	10
+助产	zhu'chan	192
+劳动与社会保障	lao'dong'yu'she'hui'bao'zhang	1
+包装工程技术	bao'zhuang'gong'cheng'ji'shu	10
+包装策划与设计	bao'zhuang'ce'hua'yu'she'ji	10
+包装类	bao'zhuang'lei	91
+包装艺术设计	bao'zhuang'yi'shu'she'ji	10
+化妆品技术	hua'zhuang'pin'ji'shu	10
+化妆品经营与管理	hua'zhuang'pin'jing'ying'yu'guan'li	10
+化妆品质量与安全	hua'zhuang'pin'zhi'liang'yu'an'quan	10
+化学制药技术	hua'xue'zhi'yao'ji'shu	10
+化工安全技术	hua'gong'an'quan'ji'shu	10
+化工技术类	hua'gong'ji'shu'lei	10
+化工智能制造技术	hua'gong'zhi'neng'zhi'zao'ji'shu	10
+化工生物技术	hua'gong'sheng'wu'ji'shu	10
+化工自动化技术	hua'gong'zi'dong'hua'ji'shu	10
+化工装备技术	hua'gong'zhuang'bei'ji'shu	10
+区块链技术应用	qu'kuai'lian'ji'shu'ying'yong	10
+医学影像技术	yi'xue'ying'xiang'ji'shu	10
+医学技术类	yi'xue'ji'shu'lei	10
+医学检验技术	yi'xue'jian'yan'ji'shu	10
+医学生物技术	yi'xue'sheng'wu'ji'shu	10
+医学美容技术	yi'xue'mei'rong'ji'shu	1
+医学营养	yi'xue'ying'yang	10
+医用材料与应用	yi'yong'cai'liao'yu'ying'yong	10
+医用电子仪器技术	yi'yong'dian'zi'yi'qi'ji'shu	10
+医疗器械经营与服务	yi'liao'qi'xie'jing'ying'yu'fu'wu	10
+医疗器械维护与管理	yi'liao'qi'xie'wei'hu'yu'guan'li	10
+医药卫生大类	yi'yao'wei'sheng'da'lei	10
+卫星通信与导航技术	wei'xing'tong'xin'yu'dao'hang'ji'shu	10
+卫生信息管理	wei'sheng'xin'xi'guan'li	1
+卫生检验与检疫技术	wei'sheng'jian'yan'yu'jian'yi'ji'shu	10
+印刷媒体技术	yin'shua'mei'ti'ji'shu	10
+印刷数字图文技术	yin'shua'shu'zi'tu'wen'ji'shu	10
+印刷类	yin'shua'lei	392
+印刷设备应用技术	yin'shua'she'bei'ying'yong'ji'shu	10
+发电厂及电力系统	fa'dian'chang'ji'dian'li'xi'tong	1
+发电运行技术	fa'dian'yun'xing'ji'shu	10
+口腔医学	kou'qiang'yi'xue	706
+口腔医学技术	kou'qiang'yi'xue'ji'shu	10
+古建筑工程技术	gu'jian'zhu'gong'cheng'ji'shu	10
+司法信息安全	si'fa'xin'xi'an'quan	10
+司法信息技术	si'fa'xin'xi'ji'shu	1
+司法技术类	si'fa'ji'shu'lei	10
+司法警务	si'fa'jing'wu	10
+司法鉴定技术	si'fa'jian'ding'ji'shu	10
+呼吸治疗技术	hu'xi'zhi'liao'ji'shu	10
+哈医学	ha'yi'xue	10
+商务数据分析与应用	shang'wu'shu'ju'fen'xi'yu'ying'yong	10
+商务日语	shang'wu'ri'yu	508
+商务管理	shang'wu'guan'li	706
+商务英语	shang'wu'ying'yu	1300
+园林工程技术	yuan'lin'gong'cheng'ji'shu	10
+园林技术	yuan'lin'ji'shu	10
+园艺技术	yuan'yi'ji'shu	410
+国土空间规划与测绘	guo'tu'kong'jian'gui'hua'yu'ce'hui	10
+国土资源调查与管理	guo'tu'zi'yuan'diao'cha'yu'guan'li	10
+国际商务	guo'ji'shang'wu	1199
+国际文化贸易	guo'ji'wen'hua'mao'yi	10
+国际标准舞	guo'ji'biao'zhun'wu	1
+国际经济与贸易	guo'ji'jing'ji'yu'mao'yi	10
+国际邮轮乘务管理	guo'ji'you'lun'cheng'wu'guan'li	10
+国际金融	guo'ji'jin'rong	2336
+图书档案管理	tu'shu'dang'an'guan'li	10
+土建施工类	tu'jian'shi'gong'lei	10
+土木工程检测技术	tu'mu'gong'cheng'jian'ce'ji'shu	10
+土木建筑大类	tu'mu'jian'zhu'da'lei	10
+地下与隧道工程技术	di'xia'yu'sui'dao'gong'cheng'ji'shu	10
+地热开发技术	di're'kai'fa'ji'shu	10
+地球物理勘探技术	di'qiu'wu'li'kan'tan'ji'shu	10
+地籍测绘与土地管理	di'ji'ce'hui'yu'tu'di'guan'li	10
+地质灾害调查与防治	di'zhi'zai'hai'diao'cha'yu'fang'zhi	10
+地质类	di'zhi'lei	10
+地质调查与矿产普查	di'zhi'diao'cha'yu'kuang'chan'pu'cha	10
+城乡规划	cheng'xiang'gui'hua	289
+城乡规划与管理类	cheng'xiang'gui'hua'yu'guan'li'lei	10
+城市地质勘查	cheng'shi'di'zhi'kan'cha	10
+城市热能应用技术	cheng'shi're'neng'ying'yong'ji'shu	10
+城市燃气工程技术	cheng'shi'ran'qi'gong'cheng'ji'shu	10
+城市环境工程技术	cheng'shi'huan'jing'gong'cheng'ji'shu	10
+城市轨道交通供配电技术	cheng'shi'gui'dao'jiao'tong'gong'pei'dian'ji'shu	10
+城市轨道交通工程技术	cheng'shi'gui'dao'jiao'tong'gong'cheng'ji'shu	10
+城市轨道交通机电技术	cheng'shi'gui'dao'jiao'tong'ji'dian'ji'shu	10
+城市轨道交通类	cheng'shi'gui'dao'jiao'tong'lei	10
+城市轨道交通车辆制造与维护	cheng'shi'gui'dao'jiao'tong'che'liang'zhi'zao'yu'wei'hu	10
+城市轨道交通运营管理	cheng'shi'gui'dao'jiao'tong'yun'ying'guan'li	10
+城市轨道交通通信信号技术	cheng'shi'gui'dao'jiao'tong'tong'xin'xin'hao'ji'shu	10
+城市轨道车辆应用技术	cheng'shi'gui'dao'che'liang'ying'yong'ji'shu	10
+增材制造技术	zeng'cai'zhi'zao'ji'shu	10
+复合材料智能制造技术	fu'he'cai'liao'zhi'neng'zhi'zao'ji'shu	10
+大数据与会计	da'shu'ju'yu'hui'ji	10
+大数据与审计	da'shu'ju'yu'shen'ji	10
+大数据与财务管理	da'shu'ju'yu'cai'wu'guan'li	10
+大数据技术	da'shu'ju'ji'shu	1
+大气探测技术	da'qi'tan'ce'ji'shu	10
+大气科学技术	da'qi'ke'xue'ji'shu	10
+太阳能光热技术与应用	tai'yang'neng'guang're'ji'shu'yu'ying'yong	10
+婚庆服务与管理	hun'qing'fu'wu'yu'guan'li	10
+婴幼儿托育服务与管理	ying'you'er'tuo'yu'fu'wu'yu'guan'li	10
+学前教育	xue'qian'jiao'yu	1344
+安全保卫管理	an'quan'bao'wei'guan'li	10
+安全技术与管理	an'quan'ji'shu'yu'guan'li	10
+安全智能监测技术	an'quan'zhi'neng'jian'ce'ji'shu	10
+安全类	an'quan'lei	132
+安全防范技术	an'quan'fang'fan'ji'shu	10
+安全防范类	an'quan'fang'fan'lei	10
+定制旅行管理与服务	ding'zhi'lv'xing'guan'li'yu'fu'wu	10
+定翼机驾驶技术	ding'yi'ji'jia'shi'ji'shu	10
+宝玉石鉴定与加工	bao'yu'shi'jian'ding'yu'jia'gong	10
+宠物养护与驯导	chong'wu'yang'hu'yu'xun'dao	10
+宠物医疗技术	chong'wu'yi'liao'ji'shu	10
+室内艺术设计	shi'nei'yi'shu'she'ji	10
+家具艺术设计	jia'ju'yi'shu'she'ji	10
+家具设计与制造	jia'ju'she'ji'yu'zhi'zao	10
+密码技术应用	mi'ma'ji'shu'ying'yong	10
+导弹维修技术	dao'dan'wei'xiu'ji'shu	10
+导游	dao'you	4242
+导航与位置服务	dao'hang'yu'wei'zhi'fu'wu	10
+小学教育	xiao'xue'jiao'yu	732
+小学数学教育	xiao'xue'shu'xue'jiao'yu	10
+小学科学教育	xiao'xue'ke'xue'jiao'yu	10
+小学英语教育	xiao'xue'ying'yu'jiao'yu	10
+小学语文教育	xiao'xue'yu'wen'jiao'yu	10
+小学道德与法治教育	xiao'xue'dao'de'yu'fa'zhi'jiao'yu	10
+展示艺术设计	zhan'shi'yi'shu'she'ji	10
+岩土工程技术	yan'tu'gong'cheng'ji'shu	10
+岩矿分析与鉴定	yan'kuang'fen'xi'yu'jian'ding	10
+嵌入式技术应用	qian'ru'shi'ji'shu'ying'yong	10
+工业互联网应用	gong'ye'hu'lian'wang'ying'yong	10
+工业互联网技术	gong'ye'hu'lian'wang'ji'shu	10
+工业产品质量检测技术	gong'ye'chan'pin'zhi'liang'jian'ce'ji'shu	10
+工业工程技术	gong'ye'gong'cheng'ji'shu	10
+工业机器人技术	gong'ye'ji'qi'ren'ji'shu	10
+工业材料表面处理技术	gong'ye'cai'liao'biao'mian'chu'li'ji'shu	10
+工业自动化仪表技术	gong'ye'zi'dong'hua'yi'biao'ji'shu	10
+工业节能技术	gong'ye'jie'neng'ji'shu	10
+工业设备安装工程技术	gong'ye'she'bei'an'zhuang'gong'cheng'ji'shu	10
+工业设计	gong'ye'she'ji	4946
+工业软件开发技术	gong'ye'ruan'jian'kai'fa'ji'shu	10
+工业过程自动化技术	gong'ye'guo'cheng'zi'dong'hua'ji'shu	10
+工商企业管理	gong'shang'qi'ye'guan'li	10
+工商管理类	gong'shang'guan'li'lei	10
+工程地质勘查	gong'cheng'di'zhi'kan'cha	10
+工程安全评价与监理	gong'cheng'an'quan'ping'jia'yu'jian'li	10
+工程测量技术	gong'cheng'ce'liang'ji'shu	10
+工程物流管理	gong'cheng'wu'liu'guan'li	10
+工程造价	gong'cheng'zao'jia	2342
+工艺美术品设计	gong'yi'mei'shu'pin'she'ji	10
+市场营销	shi'chang'ying'xiao	9103
+市场调查与统计分析	shi'chang'diao'cha'yu'tong'ji'fen'xi	10
+市政工程技术	shi'zheng'gong'cheng'ji'shu	10
+市政工程类	shi'zheng'gong'cheng'lei	10
+市政管网智能检测与维护	shi'zheng'guan'wang'zhi'neng'jian'ce'yu'wei'hu	10
+广告艺术设计	guang'gao'yi'shu'she'ji	10
+广播影视类	guang'bo'ying'shi'lei	10
+广播影视节目制作	guang'bo'ying'shi'jie'mu'zhi'zuo	10
+应急救援技术	ying'ji'jiu'yuan'ji'shu	10
+应用俄语	ying'yong'e'yu	10
+应用化工技术	ying'yong'hua'gong'ji'shu	10
+应用外语	ying'yong'wai'yu	10
+应用德语	ying'yong'de'yu	10
+应用日语	ying'yong'ri'yu	10
+应用气象技术	ying'yong'qi'xiang'ji'shu	10
+应用法语	ying'yong'fa'yu	10
+应用泰语	ying'yong'tai'yu	10
+应用电子技术	ying'yong'dian'zi'ji'shu	10
+应用英语	ying'yong'ying'yu	10
+应用西班牙语	ying'yong'xi'ban'ya'yu	10
+应用越南语	ying'yong'yue'nan'yu	10
+应用阿拉伯语	ying'yong'a'la'bo'yu	10
+应用韩语	ying'yong'han'yu	10
+康复工程技术	kang'fu'gong'cheng'ji'shu	10
+康复治疗技术	kang'fu'zhi'liao'ji'shu	1
+康复治疗类	kang'fu'zhi'liao'lei	10
+康复辅助器具技术	kang'fu'fu'zhu'qi'ju'ji'shu	10
+建筑动画技术	jian'zhu'dong'hua'ji'shu	10
+建筑室内设计	jian'zhu'shi'nei'she'ji	10
+建筑工程技术	jian'zhu'gong'cheng'ji'shu	10
+建筑智能化工程技术	jian'zhu'zhi'neng'hua'gong'cheng'ji'shu	10
+建筑材料工程技术	jian'zhu'cai'liao'gong'cheng'ji'shu	10
+建筑材料检测技术	jian'zhu'cai'liao'jian'ce'ji'shu	10
+建筑材料类	jian'zhu'cai'liao'lei	10
+建筑消防技术	jian'zhu'xiao'fang'ji'shu	10
+建筑电气工程技术	jian'zhu'dian'qi'gong'cheng'ji'shu	10
+建筑经济信息化管理	jian'zhu'jing'ji'xin'xi'hua'guan'li	10
+建筑装饰工程技术	jian'zhu'zhuang'shi'gong'cheng'ji'shu	10
+建筑装饰材料技术	jian'zhu'zhuang'shi'cai'liao'ji'shu	10
+建筑设备工程技术	jian'zhu'she'bei'gong'cheng'ji'shu	10
+建筑设备类	jian'zhu'she'bei'lei	10
+建筑设计	jian'zhu'she'ji	4091
+建筑设计类	jian'zhu'she'ji'lei	10
+建筑钢结构工程技术	jian'zhu'gang'jie'gou'gong'cheng'ji'shu	10
+建设工程监理	jian'she'gong'cheng'jian'li	1
+建设工程管理	jian'she'gong'cheng'guan'li	10
+建设工程管理类	jian'she'gong'cheng'guan'li'lei	10
+录音技术与艺术	lu'yin'ji'shu'yu'yi'shu	10
+影视制片管理	ying'shi'zhi'pian'guan'li	10
+影视动画	ying'shi'dong'hua	339
+影视多媒体技术	ying'shi'duo'mei'ti'ji'shu	10
+影视照明技术与艺术	ying'shi'zhao'ming'ji'shu'yu'yi'shu	10
+影视编导	ying'shi'bian'dao	10
+微电子技术	wei'dian'zi'ji'shu	1
+心理健康教育	xin'li'jian'kang'jiao'yu	10
+心理咨询	xin'li'zi'xun	6757
+戏剧影视表演	xi'ju'ying'shi'biao'yan	10
+戏曲表演	xi'qu'biao'yan	657
+戏曲音乐	xi'qu'yin'yue	63
+戒毒矫治技术	jie'du'jiao'zhi'ji'shu	10
+房地产智能检测与估价	fang'di'chan'zhi'neng'jian'ce'yu'gu'jia	10
+房地产类	fang'di'chan'lei	113
+房地产经营与管理	fang'di'chan'jing'ying'yu'guan'li	10
+护理	hu'li	7772
+护理类	hu'li'lei	580
+摄影与摄像艺术	she'ying'yu'she'xiang'yi'shu	10
+摄影摄像技术	she'ying'she'xiang'ji'shu	10
+摄影测量与遥感技术	she'ying'ce'liang'yu'yao'gan'ji'shu	10
+播音与主持	bo'yin'yu'zhu'chi	10
+放射治疗技术	fang'she'zhi'liao'ji'shu	10
+政府采购管理	zheng'fu'cai'gou'guan'li	10
+政治安全保卫	zheng'zhi'an'quan'bao'wei	10
+教育与体育大类	jiao'yu'yu'ti'yu'da'lei	10
+教育类	jiao'yu'lei	1035
+数字出版	shu'zi'chu'ban	976
+数字化染整技术	shu'zi'hua'ran'zheng'ji'shu	10
+数字化设计与制造技术	shu'zi'hua'she'ji'yu'zhi'zao'ji'shu	10
+数字印刷技术	shu'zi'yin'shua'ji'shu	10
+数字图文信息处理技术	shu'zi'tu'wen'xin'xi'chu'li'ji'shu	10
+数字媒体技术	shu'zi'mei'ti'ji'shu	1
+数字媒体艺术设计	shu'zi'mei'ti'yi'shu'she'ji	10
+数字媒体设备应用与管理	shu'zi'mei'ti'she'bei'ying'yong'yu'guan'li	10
+数字广播电视技术	shu'zi'guang'bo'dian'shi'ji'shu	10
+数控技术	shu'kong'ji'shu	63
+文化产业经营与管理	wen'hua'chan'ye'jing'ying'yu'guan'li	10
+文化创意与策划	wen'hua'chuang'yi'yu'ce'hua	10
+文化服务类	wen'hua'fu'wu'lei	10
+文化艺术大类	wen'hua'yi'shu'da'lei	10
+文物修复与保护	wen'wu'xiu'fu'yu'bao'hu	10
+文物展示利用技术	wen'wu'zhan'shi'li'yong'ji'shu	10
+文物考古技术	wen'wu'kao'gu'ji'shu	10
+文秘类	wen'mi'lei	486
+新型建筑材料技术	xin'xing'jian'zhu'cai'liao'ji'shu	10
+新能源发电工程类	xin'neng'yuan'fa'dian'gong'cheng'lei	10
+新能源材料应用技术	xin'neng'yuan'cai'liao'ying'yong'ji'shu	10
+新能源汽车技术	xin'neng'yuan'qi'che'ji'shu	10
+新能源汽车检测与维修技术	xin'neng'yuan'qi'che'jian'ce'yu'wei'xiu'ji'shu	10
+新能源装备技术	xin'neng'yuan'zhuang'bei'ji'shu	10
+新闻传播大类	xin'wen'chuan'bo'da'lei	10
+新闻出版类	xin'wen'chu'ban'lei	10
+新闻采编与制作	xin'wen'cai'bian'yu'zhi'zuo	10
+旅游大类	lv'you'da'lei	10
+旅游日语	lv'you'ri'yu	10
+旅游管理	lv'you'guan'li	1044
+旅游类	lv'you'lei	810
+旅游英语	lv'you'ying'yu	10
+旅行社经营与管理	lv'xing'she'jing'ying'yu'guan'li	10
+无人机应用技术	wu'ren'ji'ying'yong'ji'shu	10
+无人机测绘技术	wu'ren'ji'ce'hui'ji'shu	10
+早期教育	zao'qi'jiao'yu	144
+时尚表演与传播	shi'shang'biao'yan'yu'chuan'bo	10
+智慧健康养老服务与管理	zhi'hui'jian'kang'yang'lao'fu'wu'yu'guan'li	10
+智慧城市管理技术	zhi'hui'cheng'shi'guan'li'ji'shu	10
+智慧旅游技术应用	zhi'hui'lv'you'ji'shu'ying'yong	10
+智慧景区开发与管理	zhi'hui'jing'qu'kai'fa'yu'guan'li	10
+智慧水利技术	zhi'hui'shui'li'ji'shu	10
+智能互联网络技术	zhi'neng'hu'lian'wang'luo'ji'shu	10
+智能交通技术	zhi'neng'jiao'tong'ji'shu	10
+智能产品开发与应用	zhi'neng'chan'pin'kai'fa'yu'ying'yong	10
+智能光电制造技术	zhi'neng'guang'dian'zhi'zao'ji'shu	10
+智能光电技术应用	zhi'neng'guang'dian'ji'shu'ying'yong	10
+智能制造装备技术	zhi'neng'zhi'zao'zhuang'bei'ji'shu	10
+智能医疗装备技术	zhi'neng'yi'liao'zhuang'bei'ji'shu	10
+智能安防运营管理	zhi'neng'an'fang'yun'ying'guan'li	10
+智能工程机械运用技术	zhi'neng'gong'cheng'ji'xie'yun'yong'ji'shu	10
+智能建造技术	zhi'neng'jian'zao'ji'shu	10
+智能控制技术	zhi'neng'kong'zhi'ji'shu	10
+智能机器人技术	zhi'neng'ji'qi'ren'ji'shu	10
+智能机电技术	zhi'neng'ji'dian'ji'shu	10
+智能水务管理	zhi'neng'shui'wu'guan'li	10
+智能焊接技术	zhi'neng'han'jie'ji'shu	10
+智能物流技术	zhi'neng'wu'liu'ji'shu	10
+智能环保装备技术	zhi'neng'huan'bao'zhuang'bei'ji'shu	10
+智能网联汽车技术	zhi'neng'wang'lian'qi'che'ji'shu	10
+智能轧钢技术	zhi'neng'zha'gang'ji'shu	10
+曲艺表演	qu'yi'biao'yan	10
+有色金属智能冶金技术	you'se'jin'shu'zhi'neng'ye'jin'ji'shu	10
+有色金属材料类	you'se'jin'shu'cai'liao'lei	10
+服务外包	fu'wu'wai'bao	314
+服装与服饰设计	fu'zhuang'yu'fu'shi'she'ji	10
+服装设计与工艺	fu'zhuang'she'ji'yu'gong'yi	10
+服装陈列与展示设计	fu'zhuang'chen'lie'yu'zhan'shi'she'ji	10
+朝医学	chao'yi'xue	10
+木业产品设计与制造	mu'ye'chan'pin'she'ji'yu'zhi'zao	10
+木业智能装备应用技术	mu'ye'zhi'neng'zhuang'bei'ying'yong'ji'shu	10
+机场场务技术与管理	ji'chang'chang'wu'ji'shu'yu'guan'li	10
+机场电工技术	ji'chang'dian'gong'ji'shu	10
+机场运行服务与管理	ji'chang'yun'xing'fu'wu'yu'guan'li	10
+机械制造及自动化	ji'xie'zhi'zao'ji'zi'dong'hua	10
+机械装备制造技术	ji'xie'zhuang'bei'zhi'zao'ji'shu	10
+机械设计与制造	ji'xie'she'ji'yu'zhi'zao	10
+机械设计制造类	ji'xie'she'ji'zhi'zao'lei	10
+机电一体化技术	ji'dian'yi'ti'hua'ji'shu	10
+机电排灌工程技术	ji'dian'pai'guan'gong'cheng'ji'shu	10
+机电设备技术	ji'dian'she'bei'ji'shu	10
+机电设备类	ji'dian'she'bei'lei	10
+材料工程技术	cai'liao'gong'cheng'ji'shu	10
+材料成型及控制技术	cai'liao'cheng'xing'ji'kong'zhi'ji'shu	10
+村镇建设与管理	cun'zhen'jian'she'yu'guan'li	10
+林业信息技术应用	lin'ye'xin'xi'ji'shu'ying'yong	10
+林业技术	lin'ye'ji'shu	10
+林业类	lin'ye'lei	310
+林草生态保护与修复	lin'cao'sheng'tai'bao'hu'yu'xiu'fu	10
+标准化技术	biao'zhun'hua'ji'shu	10
+核与辐射检测防护技术	he'yu'fu'she'jian'ce'fang'hu'ji'shu	10
+核电站动力设备运行与维护	he'dian'zhan'dong'li'she'bei'yun'xing'yu'wei'hu	10
+检察事务	jian'cha'shi'wu	450
+棉花加工与经营管理	mian'hua'jia'gong'yu'jing'ying'guan'li	10
+森林和草原资源保护	sen'lin'he'cao'yuan'zi'yuan'bao'hu	10
+森林生态旅游与康养	sen'lin'sheng'tai'lv'you'yu'kang'yang	10
+森林草原防火技术	sen'lin'cao'yuan'fang'huo'ji'shu	10
+植物保护与检疫技术	zhi'wu'bao'hu'yu'jian'yi'ji'shu	10
+模具设计与制造	mu'ju'she'ji'yu'zhi'zao	1
+橡胶智能制造技术	xiang'jiao'zhi'neng'zhi'zao'ji'shu	10
+歌舞表演	ge'wu'biao'yan	226
+殡葬设备维护技术	bin'zang'she'bei'wei'hu'ji'shu	10
+民事执行	min'shi'zhi'xing	100
+民宿管理与运营	min'su'guan'li'yu'yun'ying	10
+民政服务与管理	min'zheng'fu'wu'yu'guan'li	10
+民族传统体育	min'zu'chuan'tong'ti'yu	1
+民族传统技艺	min'zu'chuan'tong'ji'yi	10
+民族文化艺术类	min'zu'wen'hua'yi'shu'lei	10
+民族服装与饰品	min'zu'fu'zhuang'yu'shi'pin	10
+民族美术	min'zu'mei'shu	10
+民族表演艺术	min'zu'biao'yan'yi'shu	10
+民航安全技术管理	min'hang'an'quan'ji'shu'guan'li	10
+民航空中安全保卫	min'hang'kong'zhong'an'quan'bao'wei	10
+民航运输服务	min'hang'yun'shu'fu'wu	10
+民航通信技术	min'hang'tong'xin'ji'shu	10
+气象类	qi'xiang'lei	10
+氢能技术应用	qing'neng'ji'shu'ying'yong	10
+水上运输类	shui'shang'yun'shu'lei	10
+水产养殖技术	shui'chan'yang'zhi'ji'shu	10
+水净化与安全技术	shui'jing'hua'yu'an'quan'ji'shu	10
+水利大类	shui'li'da'lei	10
+水利工程	shui'li'gong'cheng	832
+水利工程与管理类	shui'li'gong'cheng'yu'guan'li'lei	10
+水利机电设备智能管理	shui'li'ji'dian'she'bei'zhi'neng'guan'li	10
+水利水电工程技术	shui'li'shui'dian'gong'cheng'ji'shu	10
+水利水电工程智能管理	shui'li'shui'dian'gong'cheng'zhi'neng'guan'li	10
+水利水电建筑工程	shui'li'shui'dian'jian'zhu'gong'cheng	10
+水利水电设备类	shui'li'shui'dian'she'bei'lei	10
+水土保持与水环境类	shui'tu'bao'chi'yu'shui'huan'jing'lei	10
+水土保持技术	shui'tu'bao'chi'ji'shu	10
+水政水资源管理	shui'zheng'shui'zi'yuan'guan'li	10
+水文与工程地质	shui'wen'yu'gong'cheng'di'zhi	10
+水文与水资源技术	shui'wen'yu'shui'zi'yuan'ji'shu	10
+水文水资源类	shui'wen'shui'zi'yuan'lei	10
+水族科学与技术	shui'zu'ke'xue'yu'ji'shu	10
+水环境智能监测与治理	shui'huan'jing'zhi'neng'jian'ce'yu'zhi'li	10
+水生动物医学	shui'sheng'dong'wu'yi'xue	10
+水生态修复技术	shui'sheng'tai'xiu'fu'ji'shu	10
+水电站与电力网技术	shui'dian'zhan'yu'dian'li'wang'ji'shu	10
+水电站机电设备与自动化	shui'dian'zhan'ji'dian'she'bei'yu'zi'dong'hua	10
+水电站设备安装与管理	shui'dian'zhan'she'bei'an'zhuang'yu'guan'li	10
+水电站运行与智能管理	shui'dian'zhan'yun'xing'yu'zhi'neng'guan'li	10
+水路运输安全管理	shui'lu'yun'shu'an'quan'guan'li	10
+汽车制造与试验技术	qi'che'zhi'zao'yu'shi'yan'ji'shu	10
+汽车制造类	qi'che'zhi'zao'lei	10
+汽车技术服务与营销	qi'che'ji'shu'fu'wu'yu'ying'xiao	1
+汽车智能技术	qi'che'zhi'neng'ji'shu	10
+汽车检测与维修技术	qi'che'jian'ce'yu'wei'xiu'ji'shu	10
+汽车电子技术	qi'che'dian'zi'ji'shu	10
+汽车造型与改装技术	qi'che'zao'xing'yu'gai'zhuang'ji'shu	10
+油气储运技术	you'qi'chu'yun'ji'shu	10
+油气地质勘探技术	you'qi'di'zhi'kan'tan'ji'shu	10
+油气智能开采技术	you'qi'zhi'neng'kai'cai'ji'shu	10
+油田化学应用技术	you'tian'hua'xue'ying'yong'ji'shu	10
+治安管理	zhi'an'guan'li	176
+治河与航道工程技术	zhi'he'yu'hang'dao'gong'cheng'ji'shu	10
+法律事务	fa'lv'shi'wu	958
+法律实务类	fa'lv'shi'wu'lei	10
+法律执行类	fa'lv'zhi'xing'lei	10
+法律文秘	fa'lv'wen'mi	10
+测绘地理信息技术	ce'hui'di'li'xin'xi'ji'shu	10
+测绘地理信息类	ce'hui'di'li'xin'xi'lei	10
+测绘工程技术	ce'hui'gong'cheng'ji'shu	10
+海洋化工技术	hai'yang'hua'gong'ji'shu	10
+海洋工程装备技术	hai'yang'gong'cheng'zhuang'bei'ji'shu	10
+海洋渔业技术	hai'yang'yu'ye'ji'shu	10
+涂装防护技术	tu'zhuang'fang'hu'ji'shu	10
+消防救援技术	xiao'fang'jiu'yuan'ji'shu	10
+液压与气动技术	ye'ya'yu'qi'dong'ji'shu	10
+渔业类	yu'ye'lei	10
+港口与航运管理	gang'kou'yu'hang'yun'guan'li	10
+港口与航道工程技术	gang'kou'yu'hang'dao'gong'cheng'ji'shu	10
+港口机械与智能控制	gang'kou'ji'xie'yu'zhi'neng'kong'zhi	10
+港口物流管理	gang'kou'wu'liu'guan'li	10
+游戏艺术设计	you'xi'yi'shu'she'ji	10
+游艇设计与制造	you'ting'she'ji'yu'zhi'zao	10
+炭材料工程技术	tan'cai'liao'gong'cheng'ji'shu	10
+烟花爆竹技术与管理	yan'hua'bao'zhu'ji'shu'yu'guan'li	10
+烟草栽培与加工技术	yan'cao'zai'pei'yu'jia'gong'ji'shu	10
+热工自动化技术	re'gong'zi'dong'hua'ji'shu	10
+热能与发电工程类	re'neng'yu'fa'dian'gong'cheng'lei	10
+热能动力工程技术	re'neng'dong'li'gong'cheng'ji'shu	10
+烹饪工艺与营养	peng'ren'gong'yi'yu'ying'yang	10
+煤化工技术	mei'hua'gong'ji'shu	10
+煤层气采输技术	mei'ceng'qi'cai'shu'ji'shu	10
+煤炭清洁利用技术	mei'tan'qing'jie'li'yong'ji'shu	10
+煤炭类	mei'tan'lei	414
+煤田地质勘查	mei'tian'di'zhi'kan'cha	10
+煤矿智能开采技术	mei'kuang'zhi'neng'kai'cai'ji'shu	10
+物流工程技术	wu'liu'gong'cheng'ji'shu	10
+物流类	wu'liu'lei	468
+物联网应用技术	wu'lian'wang'ying'yong'ji'shu	10
+特殊教育	te'shu'jiao'yu	575
+特种加工技术	te'zhong'jia'gong'ji'shu	10
+特种动物养殖技术	te'zhong'dong'wu'yang'zhi'ji'shu	10
+特警	te'jing	961
+玉器设计与工艺	yu'qi'she'ji'yu'gong'yi	10
+环境保护类	huan'jing'bao'hu'lei	10
+环境地质工程	huan'jing'di'zhi'gong'cheng	10
+环境工程技术	huan'jing'gong'cheng'ji'shu	10
+环境监测技术	huan'jing'jian'ce'ji'shu	10
+环境管理与评价	huan'jing'guan'li'yu'ping'jia	10
+环境艺术设计	huan'jing'yi'shu'she'ji	10
+现代农业技术	xian'dai'nong'ye'ji'shu	10
+现代农业经济管理	xian'dai'nong'ye'jing'ji'guan'li	10
+现代农业装备应用技术	xian'dai'nong'ye'zhuang'bei'ying'yong'ji'shu	10
+现代家政服务与管理	xian'dai'jia'zheng'fu'wu'yu'guan'li	10
+现代家用纺织品设计	xian'dai'jia'yong'fang'zhi'pin'she'ji	10
+现代教育技术	xian'dai'jiao'yu'ji'shu	10
+现代文秘	xian'dai'wen'mi	10
+现代殡葬技术与管理	xian'dai'bin'zang'ji'shu'yu'guan'li	10
+现代流行音乐	xian'dai'liu'xing'yin'yue	1
+现代物业管理	xian'dai'wu'ye'guan'li	10
+现代物流管理	xian'dai'wu'liu'guan'li	10
+现代移动通信技术	xian'dai'yi'dong'tong'xin'ji'shu	10
+现代纺织技术	xian'dai'fang'zhi'ji'shu	10
+现代通信技术	xian'dai'tong'xin'ji'shu	10
+现代造纸技术	xian'dai'zao'zhi'ji'shu	10
+现代铸造技术	xian'dai'zhu'zao'ji'shu	10
+现代锻压技术	xian'dai'duan'ya'ji'shu	10
+现代非织造技术	xian'dai'fei'zhi'zao'ji'shu	10
+现代魔术设计与表演	xian'dai'mo'shu'she'ji'yu'biao'yan	10
+珠宝首饰技术与管理	zhu'bao'shou'shi'ji'shu'yu'guan'li	10
+理化测试与质检技术	li'hua'ce'shi'yu'zhi'jian'ji'shu	10
+生态保护技术	sheng'tai'bao'hu'ji'shu	10
+生态农业技术	sheng'tai'nong'ye'ji'shu	10
+生态地质调查	sheng'tai'di'zhi'diao'cha	10
+生态环境修复技术	sheng'tai'huan'jing'xiu'fu'ji'shu	10
+生态环境大数据技术	sheng'tai'huan'jing'da'shu'ju'ji'shu	10
+生殖健康管理	sheng'zhi'jian'kang'guan'li	10
+生物与化工大类	sheng'wu'yu'hua'gong'da'lei	10
+生物产品检验检疫	sheng'wu'chan'pin'jian'yan'jian'yi	10
+生物信息技术	sheng'wu'xin'xi'ji'shu	10
+生物制药技术	sheng'wu'zhi'yao'ji'shu	10
+生物技术类	sheng'wu'ji'shu'lei	10
+生物质能应用技术	sheng'wu'zhi'neng'ying'yong'ji'shu	10
+电信服务与管理	dian'xin'fu'wu'yu'guan'li	10
+电力客户服务与管理	dian'li'ke'hu'fu'wu'yu'guan'li	10
+电力技术类	dian'li'ji'shu'lei	10
+电力系统继电保护技术	dian'li'xi'tong'ji'dian'bao'hu'ji'shu	10
+电力系统自动化技术	dian'li'xi'tong'zi'dong'hua'ji'shu	10
+电厂化学与环保技术	dian'chang'hua'xue'yu'huan'bao'ji'shu	10
+电子与信息大类	dian'zi'yu'xin'xi'da'lei	10
+电子产品制造技术	dian'zi'chan'pin'zhi'zao'ji'shu	10
+电子产品检测技术	dian'zi'chan'pin'jian'ce'ji'shu	10
+电子信息工程技术	dian'zi'xin'xi'gong'cheng'ji'shu	10
+电子信息类	dian'zi'xin'xi'lei	1
+电子商务	dian'zi'shang'wu	10010
+电子商务类	dian'zi'shang'wu'lei	10
+电子竞技运动与管理	dian'zi'jing'ji'yun'dong'yu'guan'li	10
+电机与电器技术	dian'ji'yu'dian'qi'ji'shu	10
+电梯工程技术	dian'ti'gong'cheng'ji'shu	10
+电气自动化技术	dian'qi'zi'dong'hua'ji'shu	10
+电线电缆制造技术	dian'xian'dian'lan'zhi'zao'ji'shu	10
+畜牧业类	xu'mu'ye'lei	10
+畜牧兽医	xu'mu'shou'yi	166
+畜禽智能化养殖	chu'qin'zhi'neng'hua'yang'zhi	10
+皮具制作与工艺	pi'ju'zhi'zuo'yu'gong'yi	10
+皮具艺术设计	pi'ju'yi'shu'she'ji	10
+皮革加工技术	pi'ge'jia'gong'ji'shu	10
+皮革服装制作与工艺	pi'ge'fu'zhuang'zhi'zuo'yu'gong'yi	10
+直升机驾驶技术	zhi'sheng'ji'jia'shi'ji'shu	10
+眼视光仪器技术	yan'shi'guang'yi'qi'ji'shu	10
+眼视光技术	yan'shi'guang'ji'shu	10
+眼视光类	yan'shi'guang'lei	10
+知识产权管理	zhi'shi'chan'quan'guan'li	10
+石油与天然气类	shi'you'yu'tian'ran'qi'lei	10
+石油化工技术	shi'you'hua'gong'ji'shu	10
+石油工程技术	shi'you'gong'cheng'ji'shu	10
+石油炼制技术	shi'you'lian'zhi'ji'shu	10
+石窟寺保护技术	shi'ku'si'bao'hu'ji'shu	10
+矿井建设工程技术	kuang'jing'jian'she'gong'cheng'ji'shu	10
+矿产地质勘查	kuang'chan'di'zhi'kan'cha	10
+矿山地质	kuang'shan'di'zhi	477
+矿山智能开采技术	kuang'shan'zhi'neng'kai'cai'ji'shu	10
+矿山机电与智能装备	kuang'shan'ji'dian'yu'zhi'neng'zhuang'bei	10
+矿山测量	kuang'shan'ce'liang	320
+矿物加工技术	kuang'wu'jia'gong'ji'shu	10
+研学旅行管理与服务	yan'xue'lv'xing'guan'li'yu'fu'wu	10
+硅材料制备技术	gui'cai'liao'zhi'bei'ji'shu	10
+社会体育	she'hui'ti'yu	842
+社会工作	she'hui'gong'zuo	1027
+社区康复	she'qu'kang'fu	25
+社区矫正	she'qu'jiao'zheng	122
+社区管理与服务	she'qu'guan'li'yu'fu'wu	10
+禁毒	jin'du	543
+种子生产与经营	zhong'zi'sheng'chan'yu'jing'ying	10
+移动互联应用技术	yi'dong'hu'lian'ying'yong'ji'shu	10
+移动商务	yi'dong'shang'wu	47
+移动应用开发	yi'dong'ying'yong'kai'fa	1
+稀土材料技术	xi'tu'cai'liao'ji'shu	10
+空中乘务	kong'zhong'cheng'wu	10
+空间数字建模与应用技术	kong'jian'shu'zi'jian'mo'yu'ying'yong'ji'shu	10
+管道工程技术	guan'dao'gong'cheng'ji'shu	10
+管道运输管理	guan'dao'yun'shu'guan'li	10
+管道运输类	guan'dao'yun'shu'lei	10
+粮食储运与质量安全	liang'shi'chu'yun'yu'zhi'liang'an'quan	10
+粮食工程技术与管理	liang'shi'gong'cheng'ji'shu'yu'guan'li	10
+粮食类	liang'shi'lei	522
+精细化工技术	jing'xi'hua'gong'ji'shu	10
+纺织品检验与贸易	fang'zhi'pin'jian'yan'yu'mao'yi	10
+纺织品设计	fang'zhi'pin'she'ji	10
+纺织服装类	fang'zhi'fu'zhuang'lei	10
+纺织机电技术	fang'zhi'ji'dian'ji'shu	10
+纺织材料与应用	fang'zhi'cai'liao'yu'ying'yong	10
+经济林培育与利用	jing'ji'lin'pei'yu'yu'li'yong	10
+经济犯罪侦查	jing'ji'fan'zui'zhen'cha	10
+经济贸易类	jing'ji'mao'yi'lei	10
+给排水工程技术	ji'pai'shui'gong'cheng'ji'shu	10
+统计与会计核算	tong'ji'yu'hui'ji'he'suan	10
+统计与大数据分析	tong'ji'yu'da'shu'ju'fen'xi	10
+统计类	tong'ji'lei	576
+维医学	wei'yi'xue	428
+维药学	wei'yao'xue	10
+绿色低碳技术	lv'se'di'tan'ji'shu	10
+绿色生物制造技术	lv'se'sheng'wu'zhi'zao'ji'shu	10
+绿色食品生产技术	lv'se'shi'pin'sheng'chan'ji'shu	10
+网络安全与执法	wang'luo'an'quan'yu'zhi'fa	10
+网络新闻与传播	wang'luo'xin'wen'yu'chuan'bo	10
+网络直播与运营	wang'luo'zhi'bo'yu'yun'ying	10
+网络舆情监测	wang'luo'yu'qing'jian'ce	10
+网络营销与直播电商	wang'luo'ying'xiao'yu'zhi'bo'dian'shang	10
+网络规划与优化技术	wang'luo'gui'hua'yu'you'hua'ji'shu	10
+罪犯心理测量与矫正技术	zui'fan'xin'li'ce'liang'yu'jiao'zheng'ji'shu	10
+美容美体艺术	mei'rong'mei'ti'yi'shu	10
+美术教育	mei'shu'jiao'yu	248
+老年保健与管理	lao'nian'bao'jian'yu'guan'li	10
+职业健康安全技术	zhi'ye'jian'kang'an'quan'ji'shu	10
+职业指导与服务	zhi'ye'zhi'dao'yu'fu'wu	10
+能源动力与材料大类	neng'yuan'dong'li'yu'cai'liao'da'lei	10
+自动化类	zi'dong'hua'lei	459
+自然保护地建设与管理	zi'ran'bao'hu'di'jian'she'yu'guan'li	10
+舞台艺术设计与制作	wu'tai'yi'shu'she'ji'yu'zhi'zuo	10
+舞蹈教育	wu'dao'jiao'yu	10
+舞蹈编导	wu'dao'bian'dao	576
+舞蹈表演	wu'dao'biao'yan	192
+航海技术	hang'hai'ji'shu	546
+航空发动机制造技术	hang'kong'fa'dong'ji'zhi'zao'ji'shu	10
+航空发动机维修技术	hang'kong'fa'dong'ji'wei'xiu'ji'shu	10
+航空发动机装配调试技术	hang'kong'fa'dong'ji'zhuang'pei'tiao'shi'ji'shu	10
+航空地面设备维修	hang'kong'di'mian'she'bei'wei'xiu	10
+航空复合材料成型与加工技术	hang'kong'fu'he'cai'liao'cheng'xing'yu'jia'gong'ji'shu	10
+航空材料精密成型技术	hang'kong'cai'liao'jing'mi'cheng'xing'ji'shu	10
+航空油料	hang'kong'you'liao	423
+航空物流管理	hang'kong'wu'liu'guan'li	10
+航空装备类	hang'kong'zhuang'bei'lei	10
+航空装备表面处理技术	hang'kong'zhuang'bei'biao'mian'chu'li'ji'shu	10
+航空运输类	hang'kong'yun'shu'lei	10
+船舶与海洋工程装备类	chuan'bo'yu'hai'yang'gong'cheng'zhuang'bei'lei	10
+船舶动力工程技术	chuan'bo'dong'li'gong'cheng'ji'shu	10
+船舶工程技术	chuan'bo'gong'cheng'ji'shu	10
+船舶智能焊接技术	chuan'bo'zhi'neng'han'jie'ji'shu	10
+船舶检验	chuan'bo'jian'yan	468
+船舶涂装工程技术	chuan'bo'tu'zhuang'gong'cheng'ji'shu	10
+船舶电子电气技术	chuan'bo'dian'zi'dian'qi'ji'shu	10
+船舶电气工程技术	chuan'bo'dian'qi'gong'cheng'ji'shu	10
+船舶舾装工程技术	chuan'bo'xi'zhuang'gong'cheng'ji'shu	10
+船舶通信装备技术	chuan'bo'tong'xin'zhuang'bei'ji'shu	10
+艺术教育	yi'shu'jiao'yu	587
+艺术设计	yi'shu'she'ji	1740
+艺术设计类	yi'shu'she'ji'lei	10
+节电技术与管理	jie'dian'ji'shu'yu'guan'li	10
+花卉生产与花艺	hua'hui'sheng'chan'yu'hua'yi	10
+茶叶生产与加工技术	cha'ye'sheng'chan'yu'jia'gong'ji'shu	10
+茶艺与茶文化	cha'yi'yu'cha'wen'hua	10
+草业技术	cao'ye'ji'shu	10
+药品与医疗器械类	yao'pin'yu'yi'liao'qi'xie'lei	10
+药品生产技术	yao'pin'sheng'chan'ji'shu	10
+药品生物技术	yao'pin'sheng'wu'ji'shu	10
+药品经营与管理	yao'pin'jing'ying'yu'guan'li	10
+药品质量与安全	yao'pin'zhi'liang'yu'an'quan	10
+药学	yao'xue	3482
+药学类	yao'xue'lei	666
+药物制剂技术	yao'wu'zhi'ji'ji'shu	10
+药膳与食疗	yao'shan'yu'shi'liao	10
+营养配餐	ying'yang'pei'can	113
+葡萄酒文化与营销	pu'tao'jiu'wen'hua'yu'ying'xiao	10
+蒙医学	meng'yi'xue	364
+蒙药学	meng'yao'xue	202
+藏医学	zang'yi'xue	3
+藏药学	zang'yao'xue	207
+虚拟现实技术应用	xu'ni'xian'shi'ji'shu'ying'yong	10
+蚕桑技术	can'sang'ji'shu	10
+融媒体技术与运营	rong'mei'ti'ji'shu'yu'yun'ying	10
+行政执行	xing'zheng'zhi'xing	1
+行政管理	xing'zheng'guan'li	2484
+表演艺术	biao'yan'yi'shu	524
+表演艺术类	biao'yan'yi'shu'lei	10
+表面精饰工艺	biao'mian'jing'shi'gong'yi	10
+装备制造大类	zhuang'bei'zhi'zao'da'lei	10
+装配式建筑工程技术	zhuang'pei'shi'jian'zhu'gong'cheng'ji'shu	10
+装配式建筑构件智能制造技术	zhuang'pei'shi'jian'zhu'gou'jian'zhi'neng'zhi'zao'ji'shu	10
+西式烹饪工艺	xi'shi'peng'ren'gong'yi	10
+视觉传达设计	shi'jue'chuan'da'she'ji	1
+视觉训练与康复	shi'jue'xun'lian'yu'kang'fu	10
+言语听觉康复技术	yan'yu'ting'jue'kang'fu'ji'shu	10
+警务指挥与战术	jing'wu'zhi'hui'yu'zhan'shu	10
+警犬技术	jing'quan'ji'shu	382
+计算机应用技术	ji'suan'ji'ying'yong'ji'shu	1
+计算机类	ji'suan'ji'lei	1294
+计算机网络技术	ji'suan'ji'wang'luo'ji'shu	10
+计量测试与应用技术	ji'liang'ce'shi'yu'ying'yong'ji'shu	10
+设施农业与装备	she'shi'nong'ye'yu'zhuang'bei	10
+证券实务	zheng'quan'shi'wu	10
+语言类	yu'yan'lei	1221
+财务会计类	cai'wu'kuai'ji'lei	1
+财富管理	cai'fu'guan'li	1314
+财政税务类	cai'zheng'shui'wu'lei	10
+财税大数据应用	cai'shui'da'shu'ju'ying'yong	10
+财经商贸大类	cai'jing'shang'mao'da'lei	10
+质量管理与认证	zhi'liang'guan'li'yu'ren'zheng	10
+资产评估与管理	zi'chan'ping'gu'yu'guan'li	10
+资源勘查类	zi'yuan'kan'cha'lei	10
+资源环境与安全大类	zi'yuan'huan'jing'yu'an'quan'da'lei	10
+资源综合利用技术	zi'yuan'zong'he'li'yong'ji'shu	10
+跨境电子商务	kua'jing'dian'zi'shang'wu	10
+轨道交通工程机械制造与维护	gui'dao'jiao'tong'gong'cheng'ji'xie'zhi'zao'yu'wei'hu	10
+轨道交通通信信号设备制造与维护	gui'dao'jiao'tong'tong'xin'xin'hao'she'bei'zhi'zao'yu'wei'hu	10
+轨道装备类	gui'dao'zhuang'bei'lei	10
+轮机工程技术	lun'ji'gong'cheng'ji'shu	10
+软件技术	ruan'jian'ji'shu	336
+轻化工类	qing'hua'gong'lei	10
+轻工纺织大类	qing'gong'fang'zhi'da'lei	10
+输配电工程技术	shu'pei'dian'gong'cheng'ji'shu	10
+运动健康指导	yun'dong'jian'kang'zhi'dao	10
+运动数据分析	yun'dong'shu'ju'fen'xi	10
+运动训练	yun'dong'xun'lian	493
+运动防护	yun'dong'fang'hu	10
+连锁经营与管理	lian'suo'jing'ying'yu'guan'li	10
+通信工程设计与监理	tong'xin'gong'cheng'she'ji'yu'jian'li	10
+通信类	tong'xin'lei	192
+通信系统运行管理	tong'xin'xi'tong'yun'xing'guan'li	10
+通信软件技术	tong'xin'ruan'jian'ji'shu	10
+通用航空器维修	tong'yong'hang'kong'qi'wei'xiu	10
+通用航空航务技术	tong'yong'hang'kong'hang'wu'ji'shu	10
+通风技术与安全管理	tong'feng'ji'shu'yu'an'quan'guan'li	10
+道路与桥梁工程技术	dao'lu'yu'qiao'liang'gong'cheng'ji'shu	10
+道路交通管理	dao'lu'jiao'tong'guan'li	1
+道路养护与管理	dao'lu'yang'hu'yu'guan'li	10
+道路工程检测技术	dao'lu'gong'cheng'jian'ce'ji'shu	10
+道路工程造价	dao'lu'gong'cheng'zao'jia	10
+道路机械化施工技术	dao'lu'ji'xie'hua'shi'gong'ji'shu	10
+道路运输管理	dao'lu'yun'shu'guan'li	10
+道路运输类	dao'lu'yun'shu'lei	10
+邮政快递智能技术	you'zheng'kuai'di'zhi'neng'ji'shu	10
+邮政快递运营管理	you'zheng'kuai'di'yun'ying'guan'li	10
+邮政类	you'zheng'lei	10
+邮政通信管理	you'zheng'tong'xin'guan'li	10
+邮轮内装技术	you'lun'nei'zhuang'ji'shu	10
+酒店管理与数字化运营	jiu'dian'guan'li'yu'shu'zi'hua'yun'ying	10
+酿酒技术	niang'jiu'ji'shu	630
+采购与供应管理	cai'gou'yu'gong'ying'guan'li	10
+野生动植物资源保护与利用	ye'sheng'dong'zhi'wu'zi'yuan'bao'hu'yu'li'yong	10
+金属与非金属矿类	jin'shu'yu'fei'jin'shu'kuang'lei	10
+金属智能加工技术	jin'shu'zhi'neng'jia'gong'ji'shu	10
+金属材料检测技术	jin'shu'cai'liao'jian'ce'ji'shu	10
+金属精密成型技术	jin'shu'jing'mi'cheng'xing'ji'shu	10
+金融服务与管理	jin'rong'fu'wu'yu'guan'li	10
+金融科技应用	jin'rong'ke'ji'ying'yong	10
+金融类	jin'rong'lei	1821
+针灸推拿	zhen'jiu'tui'na	819
+针织技术与针织服装	zhen'zhi'ji'shu'yu'zhen'zhi'fu'zhuang	10
+钢琴伴奏	gang'qin'ban'zou	462
+钢琴调律	gang'qin'diao'lv	464
+钢铁冶金设备维护	gang'tie'ye'jin'she'bei'wei'hu	10
+钢铁智能冶金技术	gang'tie'zhi'neng'ye'jin'ji'shu	10
+钻井技术	zuan'jing'ji'shu	10
+钻探工程技术	zuan'tan'gong'cheng'ji'shu	10
+铁路物流管理	tie'lu'wu'liu'guan'li	10
+铁道交通运营管理	tie'dao'jiao'tong'yun'ying'guan'li	10
+铁道供电技术	tie'dao'gong'dian'ji'shu	10
+铁道信号自动控制	tie'dao'xin'hao'zi'dong'kong'zhi	10
+铁道养路机械应用技术	tie'dao'yang'lu'ji'xie'ying'yong'ji'shu	10
+铁道工程技术	tie'dao'gong'cheng'ji'shu	10
+铁道机车车辆制造与维护	tie'dao'ji'che'che'liang'zhi'zao'yu'wei'hu	10
+铁道机车运用与维护	tie'dao'ji'che'yun'yong'yu'wei'hu	10
+铁道桥梁隧道工程技术	tie'dao'qiao'liang'sui'dao'gong'cheng'ji'shu	10
+铁道车辆技术	tie'dao'che'liang'ji'shu	10
+铁道运输类	tie'dao'yun'shu'lei	10
+铁道通信与信息化技术	tie'dao'tong'xin'yu'xin'xi'hua'ji'shu	10
+陵园服务与管理	ling'yuan'fu'wu'yu'guan'li	10
+陶瓷制造技术与工艺	tao'ci'zhi'zao'ji'shu'yu'gong'yi	10
+陶瓷设计与工艺	tao'ci'she'ji'yu'gong'yi	10
+集成电路技术	ji'cheng'dian'lu'ji'shu	10
+集成电路类	ji'cheng'dian'lu'lei	10
+集装箱运输管理	ji'zhuang'xiang'yun'shu'guan'li	10
+雕刻艺术设计	diao'ke'yi'shu'she'ji	10
+雕塑设计	diao'su'she'ji	10
+雷电防护技术	lei'dian'fang'hu'ji'shu	10
+青少年工作与管理	qing'shao'nian'gong'zuo'yu'guan'li	10
+非金属材料类	fei'jin'shu'cai'liao'lei	10
+非金属矿物材料技术	fei'jin'shu'kuang'wu'cai'liao'ji'shu	10
+鞋类设计与工艺	xie'lei'she'ji'yu'gong'yi	10
+音乐传播	yin'yue'chuan'bo	1
+音乐制作	yin'yue'zhi'zuo	1953
+音乐剧表演	yin'yue'ju'biao'yan	1
+音乐教育	yin'yue'jiao'yu	1190
+音乐表演	yin'yue'biao'yan	408
+音像技术	yin'xiang'ji'shu	10
+预防医学	yu'fang'yi'xue	820
+风力发电工程技术	feng'li'fa'dian'gong'cheng'ji'shu	10
+风景园林设计	feng'jing'yuan'lin'she'ji	10
+飞机机电设备维修	fei'ji'ji'dian'she'bei'wei'xiu	10
+飞机机载设备装配调试技术	fei'ji'ji'zai'she'bei'zhuang'pei'tiao'shi'ji'shu	10
+飞机电子设备维修	fei'ji'dian'zi'she'bei'wei'xiu	10
+飞机结构修理	fei'ji'jie'gou'xiu'li	10
+飞机部件修理	fei'ji'bu'jian'xiu'li	10
+飞行器数字化制造技术	fei'xing'qi'shu'zi'hua'zhi'zao'ji'shu	10
+飞行器数字化装配技术	fei'xing'qi'shu'zi'hua'zhuang'pei'ji'shu	10
+飞行器维修技术	fei'xing'qi'wei'xiu'ji'shu	10
+食品智能加工技术	shi'pin'zhi'neng'jia'gong'ji'shu	10
+食品检验检测技术	shi'pin'jian'yan'jian'ce'ji'shu	10
+食品生物技术	shi'pin'sheng'wu'ji'shu	10
+食品类	shi'pin'lei	305
+食品药品与粮食大类	shi'pin'yao'pin'yu'liang'shi'da'lei	10
+食品药品监督管理	shi'pin'yao'pin'jian'du'guan'li	10
+食品营养与健康	shi'pin'ying'yang'yu'jian'kang	10
+食品质量与安全	shi'pin'zhi'liang'yu'an'quan	10
+食品贮运与营销	shi'pin'zhu'yun'yu'ying'xiao	10
+食用菌生产与加工技术	shi'yong'jun'sheng'chan'yu'jia'gong'ji'shu	10
+餐饮智能管理	can'yin'zhi'neng'guan'li	10
+餐饮类	can'yin'lei	702
+饲草生产技术	si'cao'sheng'chan'ji'shu	10
+首饰设计与工艺	shou'shi'she'ji'yu'gong'yi	10
+香料香精技术与工艺	xiang'liao'xiang'jing'ji'shu'yu'gong'yi	10
+高分子合成技术	gao'fen'zi'he'cheng'ji'shu	10
+高分子材料智能制造技术	gao'fen'zi'cai'liao'zhi'neng'zhi'zao'ji'shu	10
+高尔夫球运动与管理	gao'er'fu'qiu'yun'dong'yu'guan'li	10
+高速铁路动车组制造与维护	gao'su'tie'lu'dong'che'zu'zhi'zao'yu'wei'hu	10
+高速铁路客运服务	gao'su'tie'lu'ke'yun'fu'wu	10
+高速铁路施工与维护	gao'su'tie'lu'shi'gong'yu'wei'hu	10
+高速铁路综合维修技术	gao'su'tie'lu'zong'he'wei'xiu'ji'shu	10
+黑色金属材料类	hei'se'jin'shu'cai'liao'lei	10

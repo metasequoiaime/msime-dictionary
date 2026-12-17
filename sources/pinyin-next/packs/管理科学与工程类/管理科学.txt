@@ -1,0 +1,38 @@
+# msime pinyin-next pack: 管理科学
+# source: 教育部《普通高等学校本科专业目录（2026年）》1201 管理科学与工程类 的专业「管理科学」（专业代码 120101）；词条取自中文维基百科分类 Category:管理科学 及其子分类的条目标题，以及 管理学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+一页计划表	yi'ye'ji'hua'biao	10
+专利地图	zhuan'li'di'tu	10
+企业社会责任	qi'ye'she'hui'ze'ren	1
+公益法人	gong'yi'fa'ren	387
+分析方法	fen'xi'fang'fa	4424
+商业分析学	shang'ye'fen'xi'xue	10
+商业模式图	shang'ye'mo'shi'tu	10
+商业经济学	shang'ye'jing'ji'xue	10
+多智能体系统	duo'zhi'neng'ti'xi'tong	10
+工业流程	gong'ye'liu'cheng	10
+市场占有率	shi'chang'zhan'you'lv	1
+市场原教旨主义	shi'chang'yuan'jiao'zhi'zhu'yi	10
+帕累托效率	pa'lei'tuo'xiao'lv	10
+应用数学	ying'yong'shu'xue	1272
+强弱危机分析	qiang'ruo'wei'ji'fen'xi	10
+性价比	xing'jia'bi	49307
+总成本管理	zong'cheng'ben'guan'li	10
+成本会计	cheng'ben'kuai'ji	257
+数值分析	shu'zhi'fen'xi	509
+新公共管理	xin'gong'gong'guan'li	10
+法理型权威	fa'li'xing'quan'wei	10
+海鸥管理	hai'ou'guan'li	10
+理性主体	li'xing'zhu'ti	310
+目标	mu'biao	139447
+目标与关键结果	mu'biao'yu'guan'jian'jie'guo	10
+私有化	si'you'hua	3055
+简单网络管理协议	jian'dan'wang'luo'guan'li'xie'yi	1
+管理哲学	guan'li'zhe'xue	675
+管理矩阵	guan'li'ju'zhen	10
+管理科学	guan'li'ke'xue	323
+网络科学	wang'luo'ke'xue	10
+资产证券化	zi'chan'zheng'quan'hua	1
+资本资产定价模型	zi'ben'zi'chan'ding'jia'mo'xing	1

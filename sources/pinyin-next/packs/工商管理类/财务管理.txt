@@ -1,0 +1,51 @@
+# msime pinyin-next pack: 财务管理
+# source: 教育部《普通高等学校本科专业目录（2026年）》1202 工商管理类 的专业「财务管理」（专业代码 120204）；词条取自中文维基百科分类 Category:财务管理 及其子分类的条目标题，以及 管理学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+个人理财	ge'ren'li'cai	1410
+会计年度	kuai'ji'nian'du	524
+供应链金融	gong'ying'lian'jin'rong	10
+保理	bao'li	979
+全球宏观	quan'qiu'hong'guan	670
+公司价值	gong'si'jia'zhi	932
+存货周转	cun'huo'zhou'zhuan	28
+宏观财务	hong'guan'cai'wu	10
+定金	ding'jin	3350
+实验金融学	shi'yan'jin'rong'xue	10
+家族办公室	jia'zu'ban'gong'shi	10
+寄售	ji'shou	492
+应收帐款周转天数	ying'shou'zhang'kuan'zhou'zhuan'tian'shu	10
+应收帐款周转率	ying'shou'zhang'kuan'zhou'zhuan'lv	10
+投资外包	tou'zi'wai'bao	10
+投资策略	tou'zi'ce'lve	1714
+投资管理	tou'zi'guan'li	1039
+押汇	ya'hui	97
+拨备	bo'bei	972
+控制股权	kong'zhi'gu'quan	10
+数理金融学	shu'li'jin'rong'xue	10
+机器人理财	ji'qi'ren'li'cai	10
+毛利率	mao'li'lv	1404
+流动比率	liu'dong'bi'lv	900
+流动资产	liu'dong'zi'chan	719
+现金是王	xian'jin'shi'wang	10
+现金管理	xian'jin'guan'li	305
+精益生产	jing'yi'sheng'chan	828
+经济物理学	jing'ji'wu'li'xue	10
+行为金融学	xing'wei'jin'rong'xue	1
+财务学	cai'wu'xue	31
+财务管理	cai'wu'guan'li	2996
+财富管理	cai'fu'guan'li	1314
+财政分配	cai'zheng'fen'pei	10
+财政预算案	cai'zheng'yu'suan'an	10
+货币银行学	huo'bi'yin'hang'xue	1
+资产负债表外项目	zi'chan'fu'zhai'biao'wai'xiang'mu	10
+资本结构	zi'ben'jie'gou	703
+量子金融学	liang'zi'jin'rong'xue	10
+金融学	jin'rong'xue	10051
+金融工程	jin'rong'gong'cheng	5247
+金融工程学	jin'rong'gong'cheng'xue	10
+金融科技	jin'rong'ke'ji	1516
+金融计量经济学	jin'rong'ji'liang'jing'ji'xue	10
+销售收入	xiao'shou'shou'ru	2273
+长期负债	chang'qi'fu'zhai	100

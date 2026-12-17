@@ -1,0 +1,37 @@
+# msime pinyin-next pack: 俄语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「俄语」（专业代码 050202）；词条取自中文维基百科分类 Category:俄语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中国俄罗斯族	zhong'guo'e'luo'si'zu	10
+中苏决裂	zhong'su'jue'lie	10
+俄罗斯占领领土	e'luo'si'zhan'ling'ling'tu	10
+俄罗斯国立图书馆	e'luo'si'guo'li'tu'shu'guan	10
+俄语	e'yu	2625
+俄语动词	e'yu'dong'ci	10
+俄语历史	e'yu'li'shi	10
+俄语名词	e'yu'ming'ci	10
+俄语地理分布	e'yu'di'li'fen'bu	10
+俄语字母	e'yu'zi'mu	10
+俄语正写法	e'yu'zheng'xie'fa	10
+俄语正写法改革	e'yu'zheng'xie'fa'gai'ge	10
+俄语的元音弱化	e'yu'de'yuan'yin'ruo'hua	10
+俄语词类	e'yu'ci'lei	10
+俄语语法	e'yu'yu'fa	10
+俄语音系	e'yu'yin'xi	10
+借译词	jie'yi'ci	10
+前置格	qian'zhi'ge	10
+北美洲	bei'mei'zhou	1156
+南奥塞梯	nan'ao'sai'ti	1
+卢甘斯克人民共和国	lu'gan'si'ke'ren'min'gong'he'guo	10
+吉尔吉斯	ji'er'ji'si	1
+哈萨克	ha'sa'ke	581
+塔吉克	ta'ji'ke	407
+对外俄语等级考试	dui'wai'e'yu'deng'ji'kao'shi	10
+新俄罗斯	xin'e'luo'si	549
+李延龄	li'yan'ling	10
+纳尔瓦人民共和国	na'er'wa'ren'min'gong'he'guo	10
+美杜莎报	mei'du'sha'bao	10
+车臣共和国	che'chen'gong'he'guo	1
+阿布哈兹	a'bu'ha'zi	53
+顿涅茨克人民共和国	dun'nie'ci'ke'ren'min'gong'he'guo	10

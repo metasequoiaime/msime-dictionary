@@ -1,0 +1,55 @@
+# msime pinyin-next pack: 泰语
+# source: 教育部《普通高等学校本科专业目录（2026年）》0502 外国语言文学类 的专业「泰语」（专业代码 050220）；词条取自中文维基百科分类 Category:泰语 及其子分类的条目标题，以及 文学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中国娃娃	zhong'guo'wa'wa	31
+二十四小时制	er'shi'si'xiao'shi'zhi	10
+代词脱落语	dai'ci'tuo'luo'yu	10
+伊森语	yi'sen'yu	10
+侗台语族	dong'tai'yu'zu	10
+依善话	yi'shan'hua	10
+信武里府	xin'wu'li'fu	10
+兰纳语	lan'na'yu	10
+内容和语言整合学习	nei'rong'he'yu'yan'zheng'he'xue'xi	10
+分析型语言	fen'xi'xing'yu'yan	10
+北方官话	bei'fang'guan'hua	10
+北碧府	bei'bi'fu	468
+北高棉话	bei'gao'mian'hua	10
+南泰语	nan'tai'yu	10
+古曼童	gu'man'tong	28
+叻武里府	le'wu'li'fu	10
+呵叻口音	he'le'kou'yin	10
+呵叻府	ke'le'fu	414
+基本词汇	ji'ben'ci'hui	179
+寮语	liao'yu	10
+巴蜀府	ba'shu'fu	10
+强调代词	qiang'diao'dai'ci	10
+当地地名与外来地名	dang'di'di'ming'yu'wai'lai'de'ming	10
+戈公省	ge'gong'sheng	266
+新南向政策	xin'nan'xiang'zheng'ce	10
+暹罗泰族	xian'luo'tai'zu	10
+曼谷	man'gu	2678
+法朗人	fa'lang'ren	10
+泰制六小时计时制	tai'zhi'liu'xiao'shi'ji'shi'zhi	10
+泰国东部地区	tai'guo'dong'bu'di'qu	10
+泰国中部地区	tai'guo'zhong'bu'di'qu	10
+泰国国家字体	tai'guo'guo'jia'zi'ti	10
+泰国西部地区	tai'guo'xi'bu'di'qu	10
+泰国高棉文	tai'guo'gao'mian'wen	10
+泰文	tai'wen	820
+泰语	tai'yu	3793
+泰语人名	tai'yu'ren'ming	10
+泰语字母	tai'yu'zi'mu	10
+泰语盲文	tai'yu'mang'wen	10
+泰语音系	tai'yu'yin'xi	10
+派汶拼音	pai'wen'pin'yin	10
+玛尼和她的朋友们	ma'ni'he'ta'de'peng'you'men	10
+白话文	bai'hua'wen	1818
+皇家泰语转写通用系统	huang'jia'tai'yu'zhuan'xie'tong'yong'xi'tong	10
+碧武里府	bi'wu'li'fu	10
+素攀武里府	su'pan'wu'li'fu	10
+罗勇府	luo'yong'fu	28
+通代隆	tong'dai'long	10
+那空沙旺府	na'kong'sha'wang'fu	10
+阿姜	a'jiang	10

@@ -1,0 +1,32 @@
+# msime pinyin-next pack: 生死疲劳
+# source: 中文维基百科条目「生死疲劳」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+中国故事	zhong'guo'gu'shi	842
+劳燕	lao'yan	10
+北京零公里	bei'jing'ling'gong'li	10
+吴秋香	wu'qiu'xiang	10
+告别的年代	gao'bie'de'nian'dai	10
+唇典	chun'dian	10
+大河尽头	da'he'jin'tou	10
+常天红	chang'tian'hong	10
+庞凤凰	pang'feng'huang	10
+庞抗美	pang'kang'mei	10
+庞春苗	pang'chun'miao	10
+庞虎	pang'hu	10
+洪泰岳	hong'tai'yue	10
+王乐云	wang'le'yun	10
+生死疲劳	sheng'si'pi'lao	10
+白氏	bai'shi	185
+蓝开放	lan'kai'fang	10
+蓝脸	lan'lian	57
+蓝解放	lan'jie'fang	10
+西门宝凤	xi'men'bao'feng	10
+西门欢	xi'men'huan	10
+西门金龙	xi'men'jin'long	10
+西门闹	xi'men'nao	10
+迎春	ying'chun	512
+马良才	ma'liang'cai	10
+黄互助	huang'hu'zhu	10
+黄合作	huang'he'zuo	10
+黄瞳	huang'tong	166

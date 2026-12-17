@@ -1,0 +1,25 @@
+# msime pinyin-next pack: 安娜卡列尼娜
+# source: 中文维基百科条目「安娜卡列尼娜」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+信仰	xin'yang	25940
+安娜卡列尼娜	an'na'ka'lie'ni'na	10
+巴尔干半岛	ba'er'gan'ban'dao	10
+忏悔	chan'hui	3080
+忏悔录	chan'hui'lu	396
+托尔斯泰家族	tuo'er'si'tai'jia'zu	10
+教育的果实	jiao'yu'de'guo'shi	10
+春残梦断	chun'can'meng'duan	10
+智慧历书	zhi'hui'li'shu	10
+暴风雪	bao'feng'xue	1749
+波利库什卡	bo'li'ku'shi'ka	10
+活尸	huo'shi	139
+爱比恋更冷	ai'bi'lian'geng'leng	10
+破罐子阿廖沙	po'guan'zi'a'liao'sha	10
+第一蒸馏师	di'yi'zheng'liu'shi	10
+绯闻	fei'wen	2255
+背叛	bei'pan	11580
+自杀	zi'sha	25952
+舞会之后	wu'hui'zhi'hou	10
+袭击	xi'ji	7994
+谷物	gu'wu	3432

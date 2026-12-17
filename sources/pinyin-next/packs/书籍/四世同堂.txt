@@ -1,0 +1,37 @@
+# msime pinyin-next pack: 四世同堂
+# source: 中文维基百科条目「四世同堂」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+亚洲周刊	ya'zhou'zhou'kan	1
+八二三事件	ba'er'san'shi'jian	10
+北京老舍故居	bei'jing'lao'she'gu'ju	10
+北平	bei'ping	1479
+卢沟桥事变	lu'gou'qiao'shi'bian	10
+四世同堂	si'shi'tong'tang	223
+大杨家胡同	da'yang'jia'hu'tong	10
+太平湖	tai'ping'hu	132
+安莹	an'ying	10
+小杨家胡同	xiao'yang'jia'hu'tong	1
+我这一辈子	wo'zhe'yi'bei'zi	1
+扫荡报	sao'dang'bao	10
+抗日战争	kang'ri'zhan'zheng	1218
+文革	wen'ge	530
+林汝为	lin'ru'wei	10
+正红旗下	zheng'hong'qi'xia	10
+汪俊	wang'jun	140
+猫城记	mao'cheng'ji	10
+田沁鑫	tian'qin'xin	82
+离婚	li'hun	14968
+美国国务院	mei'guo'guo'wu'yuan	1
+翻译	fan'yi	105297
+老舍	lao'she	1341
+老舍公园	lao'she'gong'yuan	10
+老舍故居	lao'she'gu'ju	10
+老舍文学奖	lao'she'wen'xue'jiang	10
+胡絜青	hu'jie'qing	1
+舒乙	shu'yi	104
+舒雨	shu'yu	10
+茶馆	cha'guan	2612
+重庆市	chong'qing'shi	1341
+青岛老舍故居	qing'dao'lao'she'gu'ju	10
+龙须沟	long'xu'gou	19

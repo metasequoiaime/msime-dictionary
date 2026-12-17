@@ -1,0 +1,12 @@
+# msime pinyin-next pack: 许三观卖血记
+# source: 中文维基百科条目「许三观卖血记」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+往事与刑罚	wang'shi'yu'xing'fa	10
+死亡叙述	si'wang'xu'shu	10
+洪治钢	hong'zhi'gang	10
+炎热的夏天	yan're'de'xia'tian	10
+王纪人	wang'ji'ren	10
+许三观卖血记	xu'san'guan'mai'xie'ji	10
+难逃劫数	nan'tao'jie'shu	238
+鲜血梅花	xian'xue'mei'hua	234

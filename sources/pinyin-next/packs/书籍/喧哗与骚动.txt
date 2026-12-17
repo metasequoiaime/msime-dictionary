@@ -1,0 +1,37 @@
+# msime pinyin-next pack: 喧哗与骚动
+# source: 中文维基百科条目「喧哗与骚动」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+上帝的屋顶板	shang'di'de'wu'ding'ban	10
+修女安魂曲	xiu'nv'an'hun'qu	10
+八月之光	ba'yue'zhi'guang	1
+南方哥德小说	nan'fang'ge'de'xiao'shuo	10
+喧哗与骚动	xuan'hua'yu'sao'dong	10
+圣殿	sheng'dian	266
+坟墓的闯入者	fen'mu'de'chuang'ru'zhe	10
+坟墓里的旗帜	fen'mu'li'de'qi'zhi	10
+士兵的报酬	shi'bing'de'bao'chou	10
+夕阳	xi'yang	4810
+大宅	da'zhai	518
+对位法	dui'wei'fa	581
+小镇	xiao'zhen	12623
+山上的胜利	shan'shang'de'sheng'li	10
+山楸橡树	shan'qiu'xiang'shu	10
+干旱的九月	gan'han'de'jiu'yue	10
+幸运着陆	xing'yun'zhuo'lu	10
+我弥留之际	wo'mi'liu'zhi'ji	10
+掠夺者	lve'duo'zhe	832
+村子	cun'zi	6088
+标塔	biao'ta	10
+沙多里斯	sha'duo'li'si	10
+没有被征服的	mei'you'bei'zheng'fu'de	10
+烧马棚	shao'ma'peng	10
+现代主义	xian'dai'zhu'yi	2540
+福克纳奖	fu'ke'na'jiang	10
+红叶	hong'ye	1206
+美国深南部	mei'guo'shen'nan'bu	10
+花斑马	hua'ban'ma	10
+蚊群	wen'qun	10
+野棕榈	ye'zong'lv	10
+高大的人们	gao'da'de'ren'men	10
+麦克白	mai'ke'bai	728

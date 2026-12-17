@@ -1,0 +1,26 @@
+# msime pinyin-next pack: 秒速五厘米
+# source: 中文维基百科条目「秒速5公分」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+三浦直之	san'pu'zhi'zhi	10
+上田悠斗	shang'tian'you'dou	10
+下崎纮史	xia'qi'hong'shi	10
+中川玲	zhong'chuan'ling	10
+中村梨香	zhong'cun'li'xiang	10
+中村祐子	zhong'cun'you'zi	10
+今井夏木	jin'jing'xia'mu	266
+佐藤绯美	zuo'teng'fei'mei	10
+冰川龙介	bing'chuan'long'jie	10
+前田有一	qian'tian'you'yi	10
+加古临王	jia'gu'lin'wang	10
+加藤昭二	jia'teng'zhao'er	10
+太空人	tai'kong'ren	396
+岩舟	yan'zhou	10
+影音	ying'yin	1620
+樱花抄	ying'hua'chao	10
+演出阵容	yan'chu'zhen'rong	132
+澄田花苗	cheng'tian'hua'miao	10
+焦躁	jiao'zao	1899
+空与海之师	kong'yu'hai'zhi'shi	10
+筿原明里	xiao'yuan'ming'li	10
+远野贵树	yuan'ye'gui'shu	266

@@ -1,0 +1,19 @@
+# msime pinyin-next pack: 呼啸山庄
+# source: 中文维基百科条目「呼啸山庄」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+利物浦	li'wu'pu	16096
+勃朗特三姐妹	bo'lang'te'san'jie'mei	10
+十八世纪	shi'ba'shi'ji	816
+吉普赛	ji'pu'sai	361
+呼啸山庄	hu'xiao'shan'zhuang	339
+咆哮山庄	pao'xiao'shan'zhuang	1
+希斯克利夫	xi'si'ke'li'fu	10
+杨苡	yang'yi	10
+毛姆	mao'mu	936
+电懋	dian'mao	10
+白鲸记	bai'jing'ji	500
+约克郡	yue'ke'jun	132
+英语文学	ying'yu'wen'xue	828
+贡代尔	gong'dai'er	10
+马克思主义	ma'ke'si'zhu'yi	10

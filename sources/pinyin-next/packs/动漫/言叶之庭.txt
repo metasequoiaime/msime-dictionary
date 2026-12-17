@@ -1,0 +1,26 @@
+# msime pinyin-next pack: 言叶之庭
+# source: 中文维基百科条目「言葉之庭」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+一个人	yi'ge'ren	136756
+下太阳雨	xia'tai'yang'yu	10
+中央新闻	zhong'yang'xin'wen	10
+中岛桃香	zhong'dao'tao'xiang	10
+乔资淯	qiao'zi'yu	10
+冰川龙介	bing'chuan'long'jie	10
+加藤久仁生	jia'teng'jiu'ren'sheng	10
+勘景	kan'jing	53
+北久保弘之	bei'jiu'bao'hong'zhi	10
+四宫义俊	si'gong'yi'jun	10
+夕照之路	xi'zhao'zhi'lu	10
+彩耶	cai'ye	10
+影音	ying'yin	1620
+敕使河原	chi'shi'he'yuan	10
+梅雨季	mei'yu'ji	207
+清水	qing'shui	3982
+牧野真司	mu'ye'zhen'si	10
+菜都美	cai'dou'mei	10
+藤泽孝志	teng'ze'xiao'zhi	10
+蜃景之人	shen'jing'zhi'ren	10
+言叶之庭	yan'ye'zhi'ting	1
+雷鸣	lei'ming	876

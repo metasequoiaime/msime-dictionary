@@ -1,0 +1,14 @@
+# msime pinyin-next pack: 漫长的季节
+# source: 中文维基百科条目「漫长的季节」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+于小千	yu'xiao'qian	10
+余生有涯	yu'sheng'you'ya	10
+保卫孙子	bao'wei'sun'zi	10
+小凉河大桥	xiao'liang'he'da'qiao	10
+昆明市	kun'ming'shi	229
+桦林电影院	hua'lin'dian'ying'yuan	10
+桦钢办公楼	hua'gang'ban'gong'lou	10
+桦钢厂区	hua'gang'chang'qu	10
+桦钢宿舍区	hua'gang'su'she'qu	10
+漫长的季节	man'chang'de'ji'jie	10

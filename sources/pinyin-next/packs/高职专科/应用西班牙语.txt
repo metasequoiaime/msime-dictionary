@@ -1,0 +1,20 @@
+# msime pinyin-next pack: 应用西班牙语
+# source: 教育部《职业教育专业目录（2021年）》高职专科 教育与体育大类 / 语言类 的专业「应用西班牙语」（专业代码 570212）；词条取自中文维基百科分类 Category:应用西班牙语 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+应用西班牙语	ying'yong'xi'ban'ya'yu	10
+智利西班牙语	zhi'li'xi'ban'ya'yu	10
+标准西班牙语	biao'zhun'xi'ban'ya'yu	10
+美国的西班牙语	mei'guo'de'xi'ban'ya'yu	10
+菲律宾西班牙语史	fei'lv'bin'xi'ban'ya'yu'shi	10
+西班牙语动词变位	xi'ban'ya'yu'dong'ci'bian'wei	10
+西班牙语历史	xi'ban'ya'yu'li'shi	10
+西班牙语名词	xi'ban'ya'yu'ming'ci	10
+西班牙语咝音变化	xi'ban'ya'yu'si'yin'bian'hua	10
+西班牙语圈	xi'ban'ya'yu'quan	10
+西班牙语文法	xi'ban'ya'yu'wen'fa	10
+西班牙语正写法	xi'ban'ya'yu'zheng'xie'fa	10
+西班牙语正字法	xi'ban'ya'yu'zheng'zi'fa	10
+西班牙语美洲	xi'ban'ya'yu'mei'zhou	10
+西班牙语言	xi'ban'ya'yu'yan	10

@@ -1,0 +1,10 @@
+# msime pinyin-next pack: 肖申克的救赎
+# source: 中文维基百科条目「肖申克的救赎」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+万事皆晓	wan'shi'jie'xiao	10
+上桑德斯基	shang'sang'de'si'ji	10
+不能呼吸	bu'neng'hu'xi	345
+儿魂阵阵	er'hun'zhen'zhen	10
+制服女孩	zhi'fu'nv'hai	10
+肖申克的救赎	xiao'shen'ke'de'jiu'shu	10

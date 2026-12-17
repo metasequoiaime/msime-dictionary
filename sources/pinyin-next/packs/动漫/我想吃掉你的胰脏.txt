@@ -1,0 +1,19 @@
+# msime pinyin-next pack: 我想吃掉你的胰脏
+# source: 中文维基百科条目「我想吃掉你的胰臟」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+三上纱弥	san'shang'sha'mi	10
+吉田智子	ji'tian'zhi'zi	10
+山内樱良	shan'nei'ying'liang	10
+山内章弘	shan'nei'zhang'hong	10
+悦知文化	yue'zhi'wen'hua	10
+我想吃掉你的胰脏	wo'xiang'chi'diao'ni'de'yi'zang	1
+月川翔	yue'chuan'xiang	10
+林慕青	lin'mu'qing	10
+柳田裕男	liu'tian'yu'nan	10
+桐原泉美	tong'yuan'quan'mei	10
+森下大地	sen'xia'da'di	10
+泷本恭子	long'ben'gong'zi	10
+细野义朗	xi'ye'yi'lang	10
+赖纬	lai'wei	10
+长野里美	chang'ye'li'mei	10

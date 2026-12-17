@@ -1,0 +1,15 @@
+# msime pinyin-next pack: 达芬奇密码
+# source: 中文维基百科条目「达芬奇密码」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+刺杀	ci'sha	6120
+宗教符号学	zong'jiao'fu'hao'xue	10
+教廷	jiao'ting	445
+教皇	jiao'huang	558
+白化病	bai'hua'bing	675
+白化症	bai'hua'zheng	28
+罗斯林礼拜堂	luo'si'lin'li'bai'tang	10
+苏黎世存托银行	su'li'shi'cun'tuo'yin'hang	10
+达文西密码	da'wen'xi'mi'ma	1
+达芬奇密码	da'fen'qi'mi'ma	1
+钥匙	yao'shi	10405

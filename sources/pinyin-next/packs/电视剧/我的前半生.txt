@@ -1,0 +1,53 @@
+# msime pinyin-next pack: 我的前半生
+# source: 中文维基百科条目「我的前半生」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一片石之战	yi'pian'shi'zhi'zhan	10
+中国历史	zhong'guo'li'shi	3730
+中国新闻周刊	zhong'guo'xin'wen'zhou'kan	1
+侵略者	qin'lve'zhe	1134
+光绪皇帝	guang'xu'huang'di	251
+内部书	nei'bu'shu	10
+后金	hou'jin	609
+咸丰皇帝	xian'feng'huang'di	612
+商务印书馆	shang'wu'yin'shu'guan	10
+回忆录	hui'yi'lu	3489
+垂帘听政	chui'lian'ting'zheng	440
+复辟	fu'bi	1874
+外国赠予	wai'guo'zeng'yu	10
+大清国	da'qing'guo	499
+大满洲帝国	da'man'zhou'di'guo	10
+天津	tian'jin	14180
+奕䜣	yi'xin	22
+宣统	xuan'tong	179
+庄士敦	zhuang'shi'dun	78
+张勋	zhang'xun	855
+张勋复辟	zhang'xun'fu'bi	88
+慈禧	ci'xi	1215
+我的前半生	wo'de'qian'ban'sheng	10
+打油诗	da'you'shi	550
+故宫	gu'gong	4876
+新华书店	xin'hua'shu'dian	3561
+日本投降	ri'ben'tou'xiang	46
+权威控制	quan'wei'kong'zhi	10
+洋名	yang'ming	124
+清朝	qing'chao	621
+清朝历史	qing'chao'li'shi	1
+溥仪复辟	pu'yi'fu'bi	10
+溥伟	pu'wei	10
+溥杰	pu'jie	188
+满文转写方案	man'wen'zhuan'xie'fang'an	10
+满洲国	man'zhou'guo	534
+满语	man'yu	420
+特赦	te'she	335
+甲子政变	jia'zi'zheng'bian	10
+皇位	huang'wei	1201
+皇帝	huang'di	48959
+紫禁城	zi'jin'cheng	1294
+自传	zi'zhuan	4748
+苏军	su'jun	3080
+苏联	su'lian	34929
+英国使馆旧址	ying'guo'shi'guan'jiu'zhi	10
+著作权	zhu'zuo'quan	7793
+载沣	zai'feng	1
+隆裕太后	long'yu'tai'hou	35

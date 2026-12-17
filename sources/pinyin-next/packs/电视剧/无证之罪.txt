@@ -1,0 +1,11 @@
+# msime pinyin-next pack: 无证之罪
+# source: 中文维基百科条目「无证之罪」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+刘唯伟	liu'wei'wei	10
+刘戈滨	liu'ge'bin	10
+无证之罪	wu'zheng'zhi'zui	10
+蓝骁	lan'xiao	10
+袁满	yuan'man	37
+要武	yao'wu	10
+马伪八	ma'wei'ba	10

@@ -1,0 +1,23 @@
+# msime pinyin-next pack: 宠物医疗技术
+# source: 教育部《职业教育专业目录（2021年）》高职专科 农林牧渔大类 / 畜牧业类 的专业「宠物医疗技术」（专业代码 410305）；词条取自中文维基百科分类 Category:宠物医疗技术 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中山公用	zhong'shan'gong'yong	10
+乐普医疗	le'pu'yi'liao	644
+人体冷冻技术	ren'ti'leng'dong'ji'shu	10
+华熙生物	hua'xi'sheng'wu	414
+大华股份	da'hua'gu'fen	53
+好搭档	hao'da'dang	392
+宠物医疗技术	chong'wu'yi'liao'ji'shu	10
+康弘药业	kang'hong'yao'ye	508
+楚天科技	chu'tian'ke'ji	10
+汇川技术	hui'chuan'ji'shu	603
+深圳机场股份	shen'zhen'ji'chang'gu'fen	10
+神犬小七	shen'quan'xiao'qi	10
+科大讯飞	ke'da'xun'fei	1004
+稳健医疗	wen'jian'yi'liao	378
+耶和华见证人和血	ye'he'hua'jian'zheng'ren'he'xue	10
+蓝牙	lan'ya	5040
+迈瑞医疗	mai'rui'yi'liao	85
+鱼跃医疗	yu'yue'yi'liao	594

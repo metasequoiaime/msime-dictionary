@@ -1,0 +1,41 @@
+# msime pinyin-next pack: 数据资源与数据智能
+# source: 教育部《普通高等学校本科专业目录（2026年）》1205 图书情报与档案管理类 的专业「数据资源与数据智能」（专业代码 120504T）；词条取自中文维基百科分类 Category:数据资源与数据智能 及其子分类的条目标题，以及 管理学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+人力资源	ren'li'zi'yuan	5482
+人力资源开发	ren'li'zi'yuan'kai'fa	1
+人工智能	ren'gong'zhi'neng	31607
+人工智能代理	ren'gong'zhi'neng'dai'li	10
+人工智能伦理学	ren'gong'zhi'neng'lun'li'xue	10
+人工智能内容检测	ren'gong'zhi'neng'nei'rong'jian'ce	10
+人工智能加速器	ren'gong'zhi'neng'jia'su'qi	10
+人工智能史	ren'gong'zhi'neng'shi	10
+人工智能安全	ren'gong'zhi'neng'an'quan	10
+人工智能对齐	ren'gong'zhi'neng'dui'qi	10
+人工智能数据中心	ren'gong'zhi'neng'shu'ju'zhong'xin	10
+人工智能物联网	ren'gong'zhi'neng'wu'lian'wang	10
+人工智能的过度迎合	ren'gong'zhi'neng'de'guo'du'ying'he	10
+人工智能的进展	ren'gong'zhi'neng'de'jin'zhan	10
+企业资源	qi'ye'zi'yuan	217
+具身智能	ju'shen'zhi'neng	4
+医事人力资源	yi'shi'ren'li'zi'yuan	10
+医疗领域的人工智能	yi'liao'ling'yu'de'ren'gong'zhi'neng	10
+合成智能	he'cheng'zhi'neng	10
+工业人工智能	gong'ye'ren'gong'zhi'neng	10
+数据处理单元	shu'ju'chu'li'dan'yuan	10
+数据库营销	shu'ju'ku'ying'xiao	1
+数据科学	shu'ju'ke'xue	5709
+数据约束模型	shu'ju'yue'shu'mo'xing	10
+数据资源与数据智能	shu'ju'zi'yuan'yu'shu'ju'zhi'neng	10
+智慧数据	zhi'hui'shu'ju	423
+智能代理	zhi'neng'dai'li	19
+智能控制	zhi'neng'kong'zhi	499
+智能程序	zhi'neng'cheng'xu	774
+智能规划	zhi'neng'gui'hua	536
+智能运维	zhi'neng'yun'wei	129
+混合智能系统	hun'he'zhi'neng'xi'tong	10
+物理人工智能	wu'li'ren'gong'zhi'neng	10
+电子数据交换	dian'zi'shu'ju'jiao'huan	1
+符号人工智能	fu'hao'ren'gong'zhi'neng	10
+语言资源	yu'yan'zi'yuan	10

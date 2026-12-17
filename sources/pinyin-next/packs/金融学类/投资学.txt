@@ -1,0 +1,35 @@
+# msime pinyin-next pack: 投资学
+# source: 教育部《普通高等学校本科专业目录（2026年）》0203 金融学类 的专业「投资学」（专业代码 020304）；词条取自中文维基百科分类 Category:投资学 及其子分类的条目标题，以及 经济学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+业主	ye'zhu	12726
+共同基金	gong'tong'ji'jin	942
+另类投资	ling'lei'tou'zi	806
+固定资产投资	gu'ding'zi'chan'tou'zi	1
+国际投资	guo'ji'tou'zi	154
+富达投资	fu'da'tou'zi	10
+建立多头部位	jian'li'duo'tou'bu'wei	10
+德国	de'guo	71611
+成长投资	cheng'zhang'tou'zi	42
+投入资本回报率	tou'ru'zi'ben'hui'bao'lv	10
+投资回收期	tou'zi'hui'shou'qi	10
+投资学	tou'zi'xue	1928
+投资心理学	tou'zi'xin'li'xue	10
+投资报酬率	tou'zi'bao'chou'lv	1
+机构投资者	ji'gou'tou'zi'zhe	10
+瑞士	rui'shi	14915
+私人股权投资	si'ren'gu'quan'tou'zi	10
+策略杠杆	ce'lve'gang'gan	10
+纽约梅隆银行	niu'yue'mei'long'yin'hang	1
+绿色投资	lv'se'tou'zi	10
+美元	mei'yuan	78089
+艺术品	yi'shu'pin	7545
+英语	ying'yu	143219
+贝莱德	bei'lai'de	824
+资产	zi'chan	66741
+避险基金	bi'xian'ji'jin	10
+量化价值投资	liang'hua'jia'zhi'tou'zi	10
+金融分析	jin'rong'fen'xi	537
+钻石投资	zuan'shi'tou'zi	10
+领航投资	ling'hang'tou'zi	10

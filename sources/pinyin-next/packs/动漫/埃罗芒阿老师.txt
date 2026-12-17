@@ -1,0 +1,35 @@
+# msime pinyin-next pack: 埃罗芒阿老师
+# source: 中文维基百科条目「情色漫畫老師」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+千寿村征	qian'shou'cun'zheng	212
+台湾角川	tai'wan'jiao'chuan	10
+司波达也	si'bo'da'ye	351
+和泉京香	he'quan'jing'xiang	10
+和泉正宗	he'quan'zheng'zong	338
+和泉纱雾	he'quan'sha'wu	356
+和泉虎彻	he'quan'hu'che	10
+夏目绫	xia'mu'ling	10
+大将田中	da'jiang'tian'zhong	10
+宇佐美铃音	yu'zuo'mei'ling'yin	10
+山田乌冬面	shan'tian'wu'dong'mian	10
+山田克里斯	shan'tian'ke'li'si	10
+山田妖精	shan'tian'yao'jing	10
+幻想传奇	huan'xiang'chuan'qi	10
+情色漫画老师	qing'se'man'hua'lao'shi	10
+携带版	xie'dai'ban	666
+月见里合间	yue'jian'li'he'jian	10
+本篇	ben'pian	5896
+桐人	tong'ren	204
+梅园麟太郎	mei'yuan'lin'tai'lang	10
+狮童国光	shi'tong'guo'guang	10
+白鸟扬羽	bai'niao'yang'yu	10
+神乐坂菖蒲	shen'yue'ban'chang'pu	10
+神野惠	shen'ye'hui	10
+草薙龙辉	cao'zhi'long'hui	10
+葵真希奈	kui'zhen'xi'nai	10
+赤坂透子	chi'ban'tou'zi	10
+近藤志保	jin'teng'zhi'bao	10
+雨宫静枝	yu'gong'jing'zhi	10
+高坂桐乃	gao'ban'tong'nai	28
+高砂智惠	gao'sha'zhi'hui	10

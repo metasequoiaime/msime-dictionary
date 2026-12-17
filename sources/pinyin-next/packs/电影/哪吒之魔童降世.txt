@@ -1,0 +1,19 @@
+# msime pinyin-next pack: 哪吒之魔童降世
+# source: 中文维基百科条目「哪吒之魔童降世」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+中影华腾	zhong'ying'hua'teng	10
+五维记忆	wu'wei'ji'yi	76
+何禹祥	he'yu'xiang	10
+吕艳婷	lv'yan'ting	296
+哪吒	ne'zha	4487
+哪吒之魔童降世	ne'zha'zhi'mo'tong'jiang'shi	1
+回想	hui'xiang	11109
+土行孙	tu'xing'sun	116
+太乙救苦天尊	tai'yi'jiu'ku'tian'zun	10
+太乙真人	tai'yi'zhen'ren	648
+守龙者	shou'long'zhe	10
+封神榜伏魔三太子	feng'shen'bang'fu'mo'san'tai'zi	10
+封神第三部	feng'shen'di'san'bu	10
+张珈铭	zhang'jia'ming	33
+敖丙	ao'bing	440

@@ -1,0 +1,13 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》农学 / 0905 林学类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+互联网档案馆	hu'lian'wang'dang'an'guan	1
+农学	nong'xue	4807
+原始森林	yuan'shi'sen'lin	848
+基因改造林木	ji'yin'gai'zao'lin'mu	10
+林学类	lin'xue'lei	10
+树艺	shu'yi	10
+森林保护	sen'lin'bao'hu	38
+森林园艺	sen'lin'yuan'yi	10
+都市绿化	du'shi'lv'hua	10

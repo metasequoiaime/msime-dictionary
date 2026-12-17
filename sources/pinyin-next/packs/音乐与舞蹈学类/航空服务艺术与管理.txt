@@ -1,0 +1,24 @@
+# msime pinyin-next pack: 航空服务艺术与管理
+# source: 教育部《普通高等学校本科专业目录（2026年）》1302 音乐与舞蹈学类 的专业「航空服务艺术与管理」（专业代码 130208TK）；词条取自中文维基百科分类 Category:航空服务艺术与管理 及其子分类的条目标题，以及 艺术学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+三维艺术	san'wei'yi'shu	10
+人工智慧艺术	ren'gong'zhi'hui'yi'shu	10
+公共艺术	gong'gong'yi'shu	868
+剧场艺术	ju'chang'yi'shu	572
+动物创作艺术	dong'wu'chuang'zuo'yi'shu	10
+匿名邮件转发服务	ni'ming'you'jian'zhuan'fa'fu'wu	10
+声音艺术	sheng'yin'yi'shu	10
+媒体艺术史	mei'ti'yi'shu'shi	10
+应用艺术	ying'yong'yi'shu	10
+故障艺术	gu'zhang'yi'shu	10
+新媒体艺术	xin'mei'ti'yi'shu	10
+服务设计	fu'wu'she'ji	950
+航空服务艺术与管理	hang'kong'fu'wu'yi'shu'yu'guan'li	10
+艺术与工艺运动	yi'shu'yu'gong'yi'yun'dong	10
+艺术心理学	yi'shu'xin'li'xue	1
+艺术意志	yi'shu'yi'zhi	10
+艺术联觉	yi'shu'lian'jue	10
+艺术自由	yi'shu'zi'you	10
+行为艺术	xing'wei'yi'shu	1724

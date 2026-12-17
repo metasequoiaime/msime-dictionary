@@ -1,0 +1,52 @@
+# msime pinyin-next pack: 格列佛游记
+# source: 中文维基百科条目「格列佛游记」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+互联网	hu'lian'wang	110336
+亚里士多德	ya'li'shi'duo'de	10
+人类	ren'lei	229019
+动画电影	dong'hua'dian'ying	4258
+勒皮他	lei'pi'ta	10
+匈牙利王国	xiong'ya'li'wang'guo	10
+北美洲	bei'mei'zhou	1156
+单德兴	dan'de'xing	10
+卡通	ka'tong	2443
+卫星	wei'xing	18997
+压迫	ya'po	13088
+回忆录	hui'yi'lu	3489
+外科医生	wai'ke'yi'sheng	2817
+大不列颠王国	da'bu'lie'dian'wang'guo	10
+天主教	tian'zhu'jiao	3018
+天空之城	tian'kong'zhi'cheng	2170
+季风	ji'feng	345
+宫崎骏	gong'qi'jun	6996
+小人国大历险	xiao'ren'guo'da'li'xian	10
+幕府将军	mu'fu'jiang'jun	1
+托利党	tuo'li'dang	47
+报社	bao'she	2273
+搜寻引擎	sou'xun'yin'qing	25
+斯托庄园	si'tuo'zhuang'yuan	10
+日本天皇	ri'ben'tian'huang	1
+杨致远	yang'zhi'yuan	384
+格兰达莉琦	ge'lan'da'li'qi	10
+格列佛游记	ge'lie'fo'you'ji	1
+毛细血管	mao'xi'xue'guan	2107
+汉诺威王室	han'nuo'wei'wang'shi	10
+江户	jiang'hu	1491
+游记	you'ji	2907
+澳大利亚	ao'da'li'ya	16199
+火卫一	huo'wei'yi	160
+火星	huo'xing	17267
+爪哇	zhao'wa	216
+爱尔兰	ai'er'lan	6698
+猩红皮佩内尔	xing'hong'pi'pei'nei'er	10
+申报	shen'bao	11998
+电子书	dian'zi'shu	14544
+百慕大三角	bai'mu'da'san'jiao	1
+科学家	ke'xue'jia	31764
+端序	duan'xu	10
+笔名	bi'ming	1846
+绣像小说	xiu'xiang'xiao'shuo	324
+航海家	hang'hai'jia	685
+艾伦摩尔	ai'lun'mo'er	10
+辛医生	xin'yi'sheng	10

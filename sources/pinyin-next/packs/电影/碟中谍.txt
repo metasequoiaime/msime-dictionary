@@ -1,0 +1,30 @@
+# msime pinyin-next pack: 碟中谍
+# source: 中文维基百科条目「碟中谍」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+不可能	bu'ke'neng	89421
+不可能的任务	bu'ke'neng'de'ren'wu	10
+不记名债券	bu'ji'ming'zhai'quan	10
+中央情报局	zhong'yang'qing'bao'ju	1
+了解你的兔子	liao'jie'ni'de'tu'zi	10
+伊丽莎白小镇	yi'li'sha'bai'xiao'zhen	10
+侠探杰克	xia'tan'jie'ke	1
+凶灵	xiong'ling	621
+凶线	xiong'xian	10
+剃刀边缘	ti'dao'bian'yuan	464
+地球人渣	di'qiu'ren'zha	10
+多米诺骨牌	duo'mi'nuo'gu'pai	10
+奇胎怪案	qi'tai'guai'an	10
+家庭电影	jia'ting'dian'ying	10
+布拉格	bu'la'ge	1432
+心尘情缘	xin'chen'qing'yuan	10
+情枭的黎明	qing'xiao'de'li'ming	10
+愤怒	fen'nu	27544
+我消失无踪	wo'xiao'shi'wu'zong	10
+执著	zhi'zhu	10
+挑情杀局	tiao'qing'sha'ju	10
+新虎胆妙算	xin'hu'dan'miao'suan	10
+替身	ti'shen	2232
+波湾阴谋	bo'wan'yin'mou	10
+碟中谍	die'zhong'die	3184
+职业特工队	zhi'ye'te'gong'dui	10

@@ -1,0 +1,16 @@
+# msime pinyin-next pack: 民族传统技艺
+# source: 教育部《职业教育专业目录（2021年）》高职专科 文化艺术大类 / 民族文化艺术类 的专业「民族传统技艺」（专业代码 550304）；词条取自中文维基百科分类 Category:民族传统技艺 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+传统棉纺织技艺	chuan'tong'mian'fang'zhi'ji'yi	10
+俄罗斯族民居营造技艺	e'luo'si'zu'min'ju'ying'zao'ji'yi	10
+傣族手工造纸技艺	dai'zu'shou'gong'zao'zhi'ji'yi	10
+印花布织染技艺	yin'hua'bu'zhi'ran'ji'yi	10
+哈萨克族毡房营造技艺	ha'sa'ke'zu'zhan'fang'ying'zao'ji'yi	10
+土碱烧制技艺	tu'jian'shao'zhi'ji'yi	10
+地毯织造技艺	di'tan'zhi'zao'ji'yi	10
+毛纺织及擀制技艺	mao'fang'zhi'ji'gan'zhi'ji'yi	10
+民族传统技艺	min'zu'chuan'tong'ji'yi	10
+维吾尔族地毯织造技艺	wei'wu'er'zu'di'tan'zhi'zao'ji'yi	10
+黎族传统纺染织绣技艺	li'zu'chuan'tong'fang'ran'zhi'xiu'ji'yi	10

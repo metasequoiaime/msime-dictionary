@@ -1,0 +1,37 @@
+# msime pinyin-next pack: 玉子市场
+# source: 中文维基百科条目「玉子市場」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+八木老师	ba'mu'lao'shi	10
+八百比邦夫	ba'bai'bi'bang'fu	10
+北白川玉子	bei'bai'chuan'yu'zi	10
+北白川福	bei'bai'chuan'fu	10
+北白川豆大	bei'bai'chuan'dou'da	10
+北白川雏子	bei'bai'chuan'chu'zi	10
+北白川馅子	bei'bai'chuan'xian'zi	10
+原嶋明	yuan'dao'ming	10
+大路吾平	da'lu'wu'ping	10
+大路道子	da'lu'dao'zi	10
+大路饼藏	da'lu'bing'cang	10
+宫川弹	gong'chuan'dan	10
+小玉	xiao'yu	1409
+山口优	shan'kou'you	10
+常盘信彦	chang'pan'xin'yan	10
+常盘绿	chang'pan'lv	10
+摩登男女	mo'deng'nan'nv	10
+朝雾史织	zhao'wu'shi'zhi	10
+木更木夕子	mu'geng'mu'xi'zi	10
+柚季	you'ji	10
+汤本小百合	tang'ben'xiao'bai'he	10
+汤本长治	tang'ben'chang'zhi	10
+清水富雄	qing'shui'fu'xiong	10
+满村文子	man'cun'wen'zi	10
+牧野神奈	mu'ye'shen'nai	10
+玉子市场	yu'zi'shi'chang	10
+珠子	zhu'zi	1748
+白木忠直	bai'mu'zhong'zhi	10
+红叶	hong'ye	1206
+花濑薰	hua'lai'xun	10
+鱼谷真理	yu'gu'zhen'li	10
+鱼谷隆	yu'gu'long	10
+龙也	long'ye	10

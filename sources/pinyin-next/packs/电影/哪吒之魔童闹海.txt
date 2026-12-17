@@ -1,0 +1,28 @@
+# msime pinyin-next pack: 哪吒之魔童闹海
+# source: 中文维基百科条目「哪吒之魔童闹海」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一九四二	yi'jiu'si'er	2
+三个和尚	san'ge'he'shang	88
+三摩地	san'mo'di	88
+三木真一郎	san'mu'zhen'yi'lang	10
+上观新闻	shang'guan'xin'wen	428
+中东	zhong'dong	6845
+中华网	zhong'hua'wang	100
+中国新闻网	zhong'guo'xin'wen'wang	1
+中国青年网	zhong'guo'qing'nian'wang	10
+乘风破浪	cheng'feng'po'lang	1181
+二胡	er'hu	7385
+云南省	yun'nan'sheng	1146
+五角大楼	wu'jiao'da'lou	1
+井上和彦	jing'shang'he'yan	6
+交换人生	jiao'huan'ren'sheng	1
+人民日报	ren'min'ri'bao	4142
+人民网	ren'min'wang	1090
+人潮汹涌	ren'chao'xiong'yong	752
+今日头条	jin'ri'tou'tiao	5533
+伊藤健太郎	yi'teng'jian'tai'lang	1
+优酷	you'ku	9646
+侍神令	shi'shen'ling	132
+十二金仙	shi'er'jin'xian	351
+哪吒之魔童闹海	ne'zha'zhi'mo'tong'nao'hai	1

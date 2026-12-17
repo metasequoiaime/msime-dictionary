@@ -1,0 +1,28 @@
+# msime pinyin-next pack: 兄弟
+# source: 中文维基百科条目「兄弟」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+万氏兄弟	wan'shi'xiong'di	436
+东北二王	dong'bei'er'wang	10
+二程	er'cheng	644
+伯仲叔季	bo'zhong'shu'ji	78
+兄弟	xiong'di	41925
+兄弟谋杀	xiong'di'mou'sha	10
+博伊斯大道	bo'yi'si'da'dao	10
+卢米埃兄弟	lu'mi'ai'xiong'di	10
+哈迪兄弟	ha'di'xiong'di	10
+塔中的王子	ta'zhong'de'wang'zi	10
+契兄弟	qi'xiong'di	52
+安巴里夫	an'ba'li'fu	10
+尼兰兄弟	ni'lan'xiong'di	10
+格林兄弟	ge'lin'xiong'di	166
+江氏兄弟	jiang'shi'xiong'di	10
+法拉利兄弟	fa'la'li'xiong'di	10
+科利尔兄弟	ke'li'er'xiong'di	10
+科恩兄弟	ke'en'xiong'di	742
+第七子的第七子	di'qi'zi'de'di'qi'zi	10
+罗兹兄弟	luo'zi'xiong'di	10
+苏利文兄弟	su'li'wen'xiong'di	10
+荷拉斯兄弟之誓	he'la'si'xiong'di'zhi'shi	10
+莱特兄弟	lai'te'xiong'di	720
+葛林兄弟	ge'lin'xiong'di	10

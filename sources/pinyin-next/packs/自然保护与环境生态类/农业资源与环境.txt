@@ -1,0 +1,35 @@
+# msime pinyin-next pack: 农业资源与环境
+# source: 教育部《普通高等学校本科专业目录（2026年）》0902 自然保护与环境生态类 的专业「农业资源与环境」（专业代码 090201）；词条取自中文维基百科分类 Category:农业资源与环境 及其子分类的条目标题，以及 农学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+休闲农业	xiu'xian'nong'ye	986
+全球重要农业文化遗产	quan'qiu'zhong'yao'nong'ye'wen'hua'yi'chan	10
+农业化学	nong'ye'hua'xue	1
+农业区位因素	nong'ye'qu'wei'yin'su	10
+农业危机	nong'ye'wei'ji	10
+农业史	nong'ye'shi	472
+农业地理学	nong'ye'di'li'xue	10
+农业恐怖主义	nong'ye'kong'bu'zhu'yi	10
+农业推广	nong'ye'tui'guang	19
+农业水资源	nong'ye'shui'zi'yuan	10
+农业污水处理	nong'ye'wu'shui'chu'li	10
+农业物理学	nong'ye'wu'li'xue	10
+农业用水	nong'ye'yong'shui	652
+农业社会	nong'ye'she'hui	1184
+农业经济学	nong'ye'jing'ji'xue	1
+农业资源与环境	nong'ye'zi'yuan'yu'huan'jing	10
+台湾农业劳动力老化	tai'wan'nong'ye'lao'dong'li'lao'hua	10
+基塘农业	ji'tang'nong'ye	10
+多功能农业	duo'gong'neng'nong'ye	10
+家庭农业	jia'ting'nong'ye	10
+库克早期农业遗址	ku'ke'zao'qi'nong'ye'yi'zhi	10
+粗放农业	cu'fang'nong'ye	59
+绿色农业	lv'se'nong'ye	10
+良好农业规范	liang'hao'nong'ye'gui'fan	10
+苏格兰农业革命	su'ge'lan'nong'ye'ge'ming	10
+英国农业革命	ying'guo'nong'ye'ge'ming	10
+语言资源	yu'yan'zi'yuan	10
+阿拉伯农业革命	a'la'bo'nong'ye'ge'ming	10
+雨养农业	yu'yang'nong'ye	252
+预防农业	yu'fang'nong'ye	10

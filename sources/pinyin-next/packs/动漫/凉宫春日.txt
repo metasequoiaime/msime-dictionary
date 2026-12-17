@@ -1,0 +1,53 @@
+# msime pinyin-next pack: 凉宫春日
+# source: 中文维基百科条目「涼宮春日系列」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+三味线	san'wei'xian	144
+三味线二号	san'wei'xian'er'hao	10
+中河	zhong'he	582
+光阳园学园	guang'yang'yuan'xue'yuan	10
+光阳园站	guang'yang'yuan'zhan	10
+其他短篇	qi'ta'duan'pian	10
+凉宫春日的乱斗	liang'gong'chun'ri'de'luan'dou	10
+凉宫春日的忧郁	liang'gong'chun'ri'de'you'yu	10
+凉宫春日的消失	liang'gong'chun'ri'de'xiao'shi	10
+凉宫春日的追忆	liang'gong'chun'ri'de'zhui'yi	10
+凉宫春日系列	liang'gong'chun'ri'xi'lie	10
+县立北高校	xian'li'bei'gao'xiao	10
+吉村美代子	ji'cun'mei'dai'zi	10
+同化训练	tong'hua'xun'lian	10
+周防九曜	zhou'fang'jiu'yao	10
+喜绿江美里	xi'lv'jiang'mei'li	10
+国木田	guo'mu'tian	504
+多丸圭一	duo'wan'gui'yi	10
+多丸裕	duo'wan'yu	10
+学生会会长	xue'sheng'hui'hui'zhang	1
+小长门有希的消失	xiao'zhang'men'you'xi'de'xiao'shi	10
+异世界人	yi'shi'jie'ren	10
+异时间同位体	yi'shi'jian'tong'wei'ti	10
+拐带团	guai'dai'tuan	10
+新川	xin'chuan	1235
+既定事项	ji'ding'shi'xiang	10
+时间平面理论	shi'jian'ping'mian'li'lun	10
+时间派驻员	shi'jian'pai'zhu'yuan	10
+时间震动	shi'jian'zhen'dong	10
+朝仓凉子	chao'cang'liang'zi	10
+未来人	wei'lai'ren	1476
+机关	ji'guan	10462
+森园生	sen'yuan'sheng	10
+橘京子	ju'jing'zi	10
+渡桥泰水	du'qiao'tai'shui	10
+眼镜弟弟	yan'jing'di'di	10
+神人	shen'ren	574
+神论	shen'lun	10
+禁止项目	jin'zhi'xiang'mu	10
+藤原	teng'yuan	1181
+虚妹	xu'mei	10
+谷口	gu'kou	424
+资讯操纵	zi'xun'cao'zong	10
+超排列	chao'pai'lie	10
+超能力者	chao'neng'li'zhe	1705
+闭锁空间	bi'suo'kong'jian	266
+阪中佳实	ban'zhong'jia'shi	10
+鹤屋学姐	he'wu'xue'jie	10
+鹤屋家	he'wu'jia	10

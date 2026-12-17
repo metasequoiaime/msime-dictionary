@@ -1,0 +1,13 @@
+# msime pinyin-next pack: 楚门的世界
+# source: 中文维基百科条目「楚门的世界」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+三个要走	san'ge'yao'zou	10
+伴父生涯	ban'fu'sheng'ya	10
+凤宫劫美录	feng'gong'jie'mei'lu	10
+奇兵勇士	qi'bing'yong'shi	10
+小猪宝贝	xiao'zhu'bao'bei	10
+巡弋狙击手	xun'yi'ju'ji'shou	10
+巴黎食人车	ba'li'shi'ren'che	10
+楚门的世界	chu'men'de'shi'jie	10
+爱情万年青	ai'qing'wan'nian'qing	10

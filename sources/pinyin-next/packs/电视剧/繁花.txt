@@ -1,0 +1,14 @@
+# msime pinyin-next pack: 繁花
+# source: 中文维基百科条目「繁花」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+丁罗男	ding'luo'nan	10
+上海文学	shang'hai'wen'xue	10
+今叶	jin'ye	10
+付秀莹	fu'xiu'ying	9
+北归记	bei'gui'ji	10
+天漏邑	tian'lou'yi	10
+巫神纪	wu'shen'ji	10
+我与父辈	wo'yu'fu'bei	10
+普玄	pu'xuan	10
+繁花	fan'hua	1259

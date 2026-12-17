@@ -1,0 +1,48 @@
+# msime pinyin-next pack: 冰雪运动
+# source: 教育部《普通高等学校本科专业目录（2026年）》0402 体育学类 的专业「冰雪运动」（专业代码 040209T）；词条取自中文维基百科分类 Category:冰雪运动 及其子分类的条目标题，以及 教育学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+亚洲冬季运动会	ya'zhou'dong'ji'yun'dong'hui	10
+冬季两项	dong'ji'liang'xiang	47
+冬季奥林匹克运动会	dong'ji'ao'lin'pi'ke'yun'dong'hui	1
+冬季奥运	dong'ji'ao'yun	1012
+冬泳	dong'yong	273
+冰上帆船	bing'shang'fan'chuan	10
+冰壶	bing'hu	3504
+冰球	bing'qiu	2355
+冰钓	bing'diao	223
+冰雪运动	bing'xue'yun'dong	402
+北欧混合式滑雪	bei'ou'hun'he'shi'hua'xue	10
+单板滑雪	dan'ban'hua'xue	471
+单板滑雪障碍	dan'ban'hua'xue'zhang'ai	10
+团体花式滑冰	tuan'ti'hua'shi'hua'bing	10
+团队运动	tuan'dui'yun'dong	698
+帕拉林匹克运动会	pa'la'lin'pi'ke'yun'dong'hui	10
+弓步滑雪	gong'bu'hua'xue	10
+打雪仗	da'xue'zhang	289
+滑冰	hua'bing	2685
+狗拉雪橇	gou'la'xue'qiao	72
+班迪球	ban'di'qiu	410
+短道竞速滑冰	duan'dao'jing'su'hua'bing	10
+空架雪车	kong'jia'xue'che	10
+竞速滑冰	jing'su'hua'bing	10
+竞速滑雪	jing'su'hua'xue	10
+自由式单板滑雪	zi'you'shi'dan'ban'hua'xue	10
+自由式滑雪	zi'you'shi'hua'xue	10
+花式滑冰	hua'shi'hua'bing	810
+蒙古式滑雪	meng'gu'shi'hua'xue	10
+越野滑雪	yue'ye'hua'xue	163
+跳台滑雪	tiao'tai'hua'xue	22
+跳跃滑雪	tiao'yue'hua'xue	10
+钢架雪车	gang'jia'xue'che	1
+雪上机车	xue'shang'ji'che	10
+雪地橄榄球	xue'di'gan'lan'qiu	10
+雪橇	xue'qiao	430
+雪橇曲棍球	xue'qiao'qu'gun'qiu	10
+雪橇运动	xue'qiao'yun'dong	10
+雪车	xue'che	1921
+雪鞋	xue'xie	1030
+风筝滑雪	feng'zheng'hua'xue	10
+高山单板滑雪	gao'shan'dan'ban'hua'xue	10
+高山滑雪	gao'shan'hua'xue	122

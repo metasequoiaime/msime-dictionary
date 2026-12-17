@@ -1,0 +1,55 @@
+# msime pinyin-next pack: 表面精饰工艺
+# source: 教育部《职业教育专业目录（2021年）》高职专科 轻工纺织大类 / 轻化工类 的专业「表面精饰工艺」（专业代码 480111）；词条取自中文维基百科分类 Category:表面精饰工艺 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+地球表面重力加速度	di'qiu'biao'mian'zhong'li'jia'su'du	10
+声表面波	sheng'biao'mian'bo	207
+月球表面	yue'qiu'biao'mian	1184
+月球表面电磁学实验	yue'qiu'biao'mian'dian'ci'xue'shi'yan	10
+极性表面积	ji'xing'biao'mian'ji	10
+次表面散射	ci'biao'mian'san'she	10
+海洋表面温度	hai'yang'biao'mian'wen'du	10
+电磁超构表面	dian'ci'chao'gou'biao'mian	10
+电磁超表面	dian'ci'chao'biao'mian	10
+磁超表面	ci'chao'biao'mian	10
+自由表面	zi'you'biao'mian	306
+自由表面效应	zi'you'biao'mian'xiao'ying	10
+表面	biao'mian	48752
+表面亮度起伏	biao'mian'liang'du'qi'fu	10
+表面力	biao'mian'li	10
+表面增强拉曼光谱	biao'mian'zeng'qiang'la'man'guang'pu	10
+表面增强拉曼效应	biao'mian'zeng'qiang'la'man'xiao'ying	10
+表面增强拉曼散射	biao'mian'zeng'qiang'la'man'san'she	10
+表面声波	biao'mian'sheng'bo	400
+表面层	biao'mian'ceng	57
+表面平板	biao'mian'ping'ban	10
+表面张力	biao'mian'zhang'li	1385
+表面张力波	biao'mian'zhang'li'bo	10
+表面张力系数	biao'mian'zhang'li'xi'shu	10
+表面扩散	biao'mian'kuo'san	243
+表面改性技术	biao'mian'gai'xing'ji'shu	10
+表面波	biao'mian'bo	82
+表面洋温	biao'mian'yang'wen	10
+表面活性剂	biao'mian'huo'xing'ji	10
+表面涂覆技术	biao'mian'tu'fu'ji'shu	10
+表面物理学	biao'mian'wu'li'xue	10
+表面状态	biao'mian'zhuang'tai	10
+表面电浆子	biao'mian'dian'jiang'zi	10
+表面电荷	biao'mian'dian'he	423
+表面电阻	biao'mian'dian'zu	333
+表面积	biao'mian'ji	1840
+表面等离子体	biao'mian'deng'li'zi'ti	10
+表面等离子体共振	biao'mian'deng'li'zi'ti'gong'zhen	10
+表面等离子体子	biao'mian'deng'li'zi'ti'zi	10
+表面等离子共振	biao'mian'deng'li'zi'gong'zhen	10
+表面等离极化激元	biao'mian'deng'li'ji'hua'ji'yuan	10
+表面精饰工艺	biao'mian'jing'shi'gong'yi	10
+表面纹理	biao'mian'wen'li	96
+表面胞质共振	biao'mian'bao'zhi'gong'zhen	10
+表面能	biao'mian'neng	688
+表面能量通量	biao'mian'neng'liang'tong'liang	10
+表面重力	biao'mian'zhong'li	10
+表面重构	biao'mian'chong'gou	10
+表面麻醉	biao'mian'ma'zui	44
+超表面	chao'biao'mian	472

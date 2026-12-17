@@ -1,0 +1,19 @@
+# msime pinyin-next pack: 怪奇物语
+# source: 中文维基百科条目「怪奇物语」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+上层男孩	shang'ceng'nan'hai	10
+上帝之鸟	shang'di'zhi'niao	10
+串流媒体	chuan'liu'mei'ti	1
+乔治亚州	qiao'zhi'ya'zhou	1
+亚特兰大	ya'te'lan'da	1372
+亚特兰大宪报	ya'te'lan'da'xian'bao	10
+人生切割术	ren'sheng'qie'ge'shu	1
+仁心仁术	ren'xin'ren'shu	47
+伴我同行	ban'wo'tong'xing	119
+倒错人生	dao'cuo'ren'sheng	10
+先见之明	xian'jian'zhi'ming	286
+公告牌	gong'gao'pai	468
+备注	bei'zhu	9219
+怪奇物语	guai'qi'wu'yu	1
+怪奇物语音乐	guai'qi'wu'yu'yin'yue	10

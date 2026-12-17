@@ -1,0 +1,27 @@
+# msime pinyin-next pack: 英雄
+# source: 中文维基百科条目「英雄」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+伊索克勒克	yi'suo'ke'lei'ke	10
+公冶长	gong'ye'chang	522
+六义士	liu'yi'shi	10
+勒明盖宁	lei'ming'gai'ning	10
+反英雄	fan'ying'xiong	681
+廖添丁	liao'tian'ding	554
+拜伦式英雄	bai'lun'shi'ying'xiong	10
+文化英雄	wen'hua'ying'xiong	10
+旅行者	lv'xing'zhe	1382
+李丁载	li'ding'zai	10
+李师科案	li'shi'ke'an	10
+杨儒门	yang'ru'men	10
+林少猫	lin'shao'mao	1
+比利小子	bi'li'xiao'zi	423
+珊迦	shan'jia	10
+白厄	bai'e	10
+石川五右卫门	shi'chuan'wu'you'wei'men	10
+美国英雄国家花园	mei'guo'ying'xiong'guo'jia'hua'yuan	10
+英雄	ying'xiong	68735
+英雄史观	ying'xiong'shi'guan	245
+英雄日	ying'xiong'ri	10
+高雄监狱挟持事件	gao'xiong'jian'yu'xie'chi'shi'jian	10
+鼠小僧	shu'xiao'seng	10

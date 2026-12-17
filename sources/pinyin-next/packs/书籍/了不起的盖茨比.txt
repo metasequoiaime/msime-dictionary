@@ -1,0 +1,19 @@
+# msime pinyin-next pack: 了不起的盖茨比
+# source: 中文维基百科条目「了不起的盖茨比」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+世界大赛	shi'jie'da'sai	1093
+乔丹汽车	qiao'dan'qi'che	10
+乔志高	qiao'zhi'gao	10
+乔治高	qiao'zhi'gao	10
+了不起的盖茨比	liao'bu'qi'de'gai'ci'bi	1
+二战	er'zhan	17317
+兵库县	bing'ku'xian	105
+北达科他州	bei'da'ke'ta'zhou	10
+吉崎宪治	ji'qi'xian'zhi	10
+夜未央	ye'wei'yang	116
+大亨小传	da'heng'xiao'zhuan	10
+大都会歌剧院	da'du'hui'ge'ju'yuan	1
+奥赫卡城堡	ao'he'ka'cheng'bao	10
+比肯塔	bi'ken'ta	10
+马球	ma'qiu	191

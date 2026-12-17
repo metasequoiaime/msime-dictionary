@@ -1,0 +1,54 @@
+# msime pinyin-next pack: 亮剑
+# source: 中文维基百科条目「亮剑」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一万步	yi'wan'bu	141
+一个人的圣经	yi'ge'ren'de'sheng'jing	10
+一代人	yi'dai'ren	4173
+一双绣花鞋	yi'shuang'xiu'hua'xie	10
+一叶知秋	yi'ye'zhi'qiu	179
+一秒钟	yi'miao'zhong	3912
+上海一九四九	shang'hai'yi'jiu'si'jiu	10
+严凤英	yan'feng'ying	1
+中原野战军	zhong'yuan'ye'zhan'jun	10
+中国人在巴黎	zhong'guo'ren'zai'ba'li	10
+中国共产党	zhong'guo'gong'chan'dang	10
+中国季刊	zhong'guo'ji'kan	10
+中国的阴影	zhong'guo'de'yin'ying	10
+中国近现代史	zhong'guo'jin'xian'dai'shi	1
+为毛主席而战	wei'mao'zhu'xi'er'zhan	10
+二十一世纪	er'shi'yi'shi'ji	10
+亮剑	liang'jian	684
+人世间	ren'shi'jian	3043
+他们并不陌生	ta'men'bing'bu'mo'sheng	10
+伤痕文学	shang'hen'wen'xue	330
+假如我是真的	jia'ru'wo'shi'zhen'de	10
+兄弟	xiong'di	41925
+八路军	ba'lu'jun	1627
+再见中国	zai'jian'zhong'guo	10
+出生红	chu'sheng'hong	10
+初恋的滋味	chu'lian'de'zi'wei	10
+勿忘我	wu'wang'wo	144
+十年一梦	shi'nian'yi'meng	10
+华东野战军	hua'dong'ye'zhan'jun	10
+华夏文摘	hua'xia'wen'zhai	10
+反修楼	fan'xiu'lou	10
+反击	fan'ji	17342
+反思文学	fan'si'wen'xue	10
+古炉	gu'lu	10
+启蒙时代	qi'meng'shi'dai	204
+周恩来	zhou'en'lai	1950
+四清运动实录	si'qing'yun'dong'shi'lu	10
+回答	hui'da	455573
+大动乱的年代	da'dong'luan'de'nian'dai	10
+大地之子	da'di'zhi'zi	65
+天云山传奇	tian'yun'shan'chuan'qi	1
+天地翻覆	tian'di'fan'fu	333
+天浴	tian'yu	52
+天雠	tian'chou	10
+孩子王	hai'zi'wang	506
+孽债	nie'zhai	72
+寒流	han'liu	307
+小街	xiao'jie	310
+小麦进城	xiao'mai'jin'cheng	446
+我的毛	wo'de'mao	10

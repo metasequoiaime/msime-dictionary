@@ -1,0 +1,26 @@
+# msime pinyin-next pack: 废都
+# source: 中文维基百科条目「废都」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+书店	shu'dian	20109
+周敏	zhou'min	10
+唐宛儿	tang'wan'er	10
+夏捷	xia'jie	10
+奶牛	nai'niu	1903
+孟云房	meng'yun'fang	10
+尼姑	ni'gu	524
+废都	fei'du	150
+景雪荫	jing'xue'yin	10
+极花	ji'hua	10
+柳月	liu'yue	10
+毒瘾	du'yin	675
+潼关县	tong'guan'xian	162
+牛月清	niu'yue'qing	10
+画家	hua'jia	10503
+画廊	hua'lang	1934
+老太太	lao'tai'tai	11998
+老头儿	lao'tou'er	1444
+肝癌	gan'ai	6999
+赌博	du'bo	13310
+阿灿	a'can	10
+黄厂长	huang'chang'zhang	10

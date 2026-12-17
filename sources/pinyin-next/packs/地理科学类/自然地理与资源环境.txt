@@ -1,0 +1,46 @@
+# msime pinyin-next pack: 自然地理与资源环境
+# source: 教育部《普通高等学校本科专业目录（2026年）》0705 地理科学类 的专业「自然地理与资源环境」（专业代码 070502）；词条取自中文维基百科分类 Category:自然地理与资源环境 及其子分类的条目标题，以及 理学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+内环境	nei'huan'jing	553
+台湾自然保护区	tai'wan'zi'ran'bao'hu'qu	10
+基于自然的解决方案	ji'yu'zi'ran'de'jie'jue'fang'an	10
+海洋资源	hai'yang'zi'yuan	91
+环境人口容量	huan'jing'ren'kou'rong'liang	10
+环境保护	huan'jing'bao'hu	1994
+环境健康	huan'jing'jian'kang	756
+环境化学	huan'jing'hua'xue	82
+环境医学	huan'jing'yi'xue	13
+环境地质学	huan'jing'di'zhi'xue	10
+环境工程	huan'jing'gong'cheng	1922
+环境影响报告	huan'jing'ying'xiang'bao'gao	10
+环境数学	huan'jing'shu'xue	10
+环境污染控制	huan'jing'wu'ran'kong'zhi	10
+环境法学	huan'jing'fa'xue	1
+环境物理学	huan'jing'wu'li'xue	1
+环境生物学	huan'jing'sheng'wu'xue	1
+环境监测	huan'jing'jian'ce	691
+环境科学	huan'jing'ke'xue	1008
+环境系统	huan'jing'xi'tong	22
+环境考古学	huan'jing'kao'gu'xue	10
+环境背景值	huan'jing'bei'jing'zhi	10
+环境自净能力	huan'jing'zi'jing'neng'li	10
+环境质量监测	huan'jing'zhi'liang'jian'ce	10
+环境质量评价	huan'jing'zhi'liang'ping'jia	1
+环境资源管理	huan'jing'zi'yuan'guan'li	10
+生物资源	sheng'wu'zi'yuan	85
+自然	zi'ran	186183
+自然区	zi'ran'qu	13
+自然卷	zi'ran'juan	257
+自然地理与资源环境	zi'ran'di'li'yu'zi'yuan'huan'jing	10
+自然景观	zi'ran'jing'guan	1024
+自然环境	zi'ran'huan'jing	3065
+自然纪念物	zi'ran'ji'nian'wu	10
+自然语言处理	zi'ran'yu'yan'chu'li	1
+自然语言理解	zi'ran'yu'yan'li'jie	1
+自然资源	zi'ran'zi'yuan	1463
+自然连结感	zi'ran'lian'jie'gan	10
+自然遗产	zi'ran'yi'chan	66
+语言资源	yu'yan'zi'yuan	10
+资源	zi'yuan	159861

@@ -1,0 +1,12 @@
+# msime pinyin-next pack: 寻梦环游记
+# source: 中文维基百科条目「寻梦环游记」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+伍凤春	wu'feng'chun	10
+刘世超	liu'shi'chao	10
+刘奕中	liu'yi'zhong	10
+刘芊含	liu'qian'han	516
+南方之歌	nan'fang'zhi'ge	10
+反派	fan'pai	21044
+寻梦环游记	xun'meng'huan'you'ji	10
+胜与败	sheng'yu'bai	13

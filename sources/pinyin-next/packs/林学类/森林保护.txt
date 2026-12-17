@@ -1,0 +1,44 @@
+# msime pinyin-next pack: 森林保护
+# source: 教育部《普通高等学校本科专业目录（2026年）》0905 林学类 的专业「森林保护」（专业代码 090503）；词条取自中文维基百科分类 Category:森林保护 及其子分类的条目标题，以及 农学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中国西南山地	zhong'guo'xi'nan'shan'di	10
+九寨沟	jiu'zhai'gou	675
+云南三江并流保护区	yun'nan'san'jiang'bing'liu'bao'hu'qu	10
+亚马逊雨林	ya'ma'xun'yu'lin	1
+北方森林保护框架	bei'fang'sen'lin'bao'hu'kuang'jia	10
+反照率	fan'zhao'lv	837
+喀尔巴阡生物圈保护区	ka'er'ba'qian'sheng'wu'quan'bao'hu'qu	10
+地表对气候的影响	di'biao'dui'qi'hou'de'ying'xiang	10
+基涅提峰	ji'nie'ti'feng	10
+大烟山国家公园	da'yan'shan'guo'jia'gong'yuan	10
+巨杉国家公园	ju'shan'guo'jia'gong'yuan	10
+布温迪森林	bu'wen'di'sen'lin	10
+干手机	gan'shou'ji	526
+新几内亚高地	xin'ji'nei'ya'gao'di	10
+春日山原始林	chun'ri'shan'yuan'shi'lin	10
+林冠	lin'guan	31
+森林保护	sen'lin'bao'hu	38
+森林地貌完整指数	sen'lin'di'mao'wan'zheng'zhi'shu	10
+楠塔哈拉国家森林	nan'ta'ha'la'guo'jia'sen'lin	10
+比亚沃维耶扎原始森林	bi'ya'wo'wei'ye'zha'yuan'shi'sen'lin	10
+温带雨林	wen'dai'yu'lin	486
+热带森林	re'dai'sen'lin	10
+热带雨林	re'dai'yu'lin	1488
+热带雨林气候	re'dai'yu'lin'qi'hou	1
+皮斯加国家森林	pi'si'jia'guo'jia'sen'lin	10
+石炭纪雨林崩溃事件	shi'tan'ji'yu'lin'beng'kui'shi'jian	10
+科米原始森林	ke'mi'yuan'shi'sen'lin	10
+红杉国家公园	hong'shan'guo'jia'gong'yuan	10
+纸张回收	zhi'zhang'hui'shou	10
+英国低地山毛榉森林	ying'guo'di'di'shan'mao'ju'sen'lin	10
+草原溪红杉州立公园	cao'yuan'xi'hong'shan'zhou'li'gong'yuan	10
+赤道多雨气候	chi'dao'duo'yu'qi'hou	10
+阿登	a'deng	1058
+雨影	yu'ying	125
+雨林	yu'lin	1633
+雷尼尔山国家公园	lei'ni'er'shan'guo'jia'gong'yuan	10
+雷泰扎特国家公园	lei'tai'zha'te'guo'jia'gong'yuan	10
+麦克米兰省立公园	mai'ke'mi'lan'sheng'li'gong'yuan	10
+黑竹沟	hei'zhu'gou	536

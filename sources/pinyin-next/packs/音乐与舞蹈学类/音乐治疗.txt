@@ -1,0 +1,24 @@
+# msime pinyin-next pack: 音乐治疗
+# source: 教育部《普通高等学校本科专业目录（2026年）》1302 音乐与舞蹈学类 的专业「音乐治疗」（专业代码 130210T）；词条取自中文维基百科分类 Category:音乐治疗 及其子分类的条目标题，以及 艺术学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+临床奥尔夫音乐治疗	lin'chuang'ao'er'fu'yin'yue'zhi'liao	10
+互联网档案馆	hu'lian'wang'dang'an'guan	1
+亚斯伯格症	ya'si'bo'ge'zheng	10
+即兴创作	ji'xing'chuang'zuo	386
+唐氏综合症	tang'shi'zong'he'zheng	10
+引导意象与音乐治疗法	yin'dao'yi'xiang'yu'yin'yue'zhi'liao'fa	10
+弹奏	tan'zou	5030
+律动	lv'dong	1390
+心理动力取向音乐疗法	xin'li'dong'li'qu'xiang'yin'yue'liao'fa	10
+心理疾病	xin'li'ji'bing	2694
+敲击	qiao'ji	2908
+柯达依概念的临床应用	ke'da'yi'gai'nian'de'lin'chuang'ying'yong	10
+生理	sheng'li	7265
+聆听	ling'ting	4751
+脑神经音乐治疗	nao'shen'jing'yin'yue'zhi'liao	10
+自闭症	zi'bi'zheng	8111
+节奏	jie'zou	76101
+音乐治疗	yin'yue'zhi'liao	151
+音乐治疗和沟通分析	yin'yue'zhi'liao'he'gou'tong'fen'xi	10

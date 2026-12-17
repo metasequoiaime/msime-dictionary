@@ -1,0 +1,41 @@
+# msime pinyin-next pack: 档案学
+# source: 教育部《普通高等学校本科专业目录（2026年）》1205 图书情报与档案管理类 的专业「档案学」（专业代码 120502）；词条取自中文维基百科分类 Category:档案学 及其子分类的条目标题，以及 管理学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+互联网档案馆	hu'lian'wang'dang'an'guan	1
+光学媒体保存	guang'xue'mei'ti'bao'cun	10
+全宗	quan'zong	25
+历史学	li'shi'xue	5106
+古文献学	gu'wen'xian'xue	10
+国际敦煌项目	guo'ji'dun'huang'xiang'mu	10
+微缩印刷	wei'suo'yin'shua	10
+微缩胶片	wei'suo'jiao'pian	392
+搜藏政策	sou'cang'zheng'ce	10
+数位化	shu'wei'hua	44
+数字继承	shu'zi'ji'cheng	10
+明朝	ming'chao	16460
+档案	dang'an	9115
+档案事业管理学	dang'an'shi'ye'guan'li'xue	10
+档案史料学	dang'an'shi'liao'xue	10
+档案学	dang'an'xue	151
+档案学原理	dang'an'xue'yuan'li	10
+档案学史	dang'an'xue'shi	10
+档案文献编纂学	dang'an'wen'xian'bian'zuan'xue	10
+档案术语学	dang'an'shu'yu'xue	10
+档案法规学	dang'an'fa'gui'xue	10
+档案目录学	dang'an'mu'lu'xue	10
+档案管理学	dang'an'guan'li'xue	10
+档案统计学	dang'an'tong'ji'xue	10
+比较档案学	bi'jiao'dang'an'xue	10
+气候	qi'hou	15015
+法明顿计划	fa'ming'dun'ji'hua	10
+清朝	qing'chao	621
+灰色文献	hui'se'wen'xian	10
+电子游戏保存	dian'zi'you'xi'bao'cun	10
+社会科学	she'hui'ke'xue	3523
+网上印刷	wang'shang'yin'shua	10
+考古学	kao'gu'xue	2638
+英美编目条例	ying'mei'bian'mu'tiao'li	10
+资料库	zi'liao'ku	1683
+馆藏清点	guan'cang'qing'dian	10

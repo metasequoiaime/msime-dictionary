@@ -1,0 +1,30 @@
+# msime pinyin-next pack: 新世纪福音战士
+# source: 中文维基百科条目「新世纪福音战士」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+伊吹摩耶	yi'chui'mo'ye	10
+使徒	shi'tu	1538
+冬月耕造	dong'yue'geng'zao	310
+加持良治	jia'chi'liang'zhi	10
+北上绿	bei'shang'lv	10
+多摩秀树	duo'mo'xiu'shu	10
+屋岛作战	wu'dao'zuo'zhan	10
+新世纪福音战士	xin'shi'ji'fu'yin'zhan'shi	10
+日向诚	ri'xiang'cheng	10
+洞木光	dong'mu'guang	10
+渚薰	zhu'xun	10
+相田剑介	xiang'tian'jian'jie	10
+碇唯	ding'wei	10
+碇源堂	ding'yuan'tang	1206
+碇真嗣	ding'zhen'si	1460
+福音小战士	fu'yin'xiao'zhan'shi	10
+福音战士新剧场版	fu'yin'zhan'shi'xin'ju'chang'ban	10
+绫波零	ling'bo'ling	43
+葛城美里	ge'cheng'mei'li	242
+赤木律子	chi'mu'lv'zi	418
+赤木直子	chi'mu'zhi'zi	320
+铃原冬二	ling'yuan'dong'er	10
+铃原樱	ling'yuan'ying	10
+长良澄	zhang'liang'cheng	10
+青叶茂	qing'ye'mao	10
+高雄浩司	gao'xiong'hao'si	10

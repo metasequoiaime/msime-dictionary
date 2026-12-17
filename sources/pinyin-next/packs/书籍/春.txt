@@ -1,0 +1,11 @@
+# msime pinyin-next pack: 春
+# source: 中文维基百科条目「春」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+凯尔特传统	kai'er'te'chuan'tong	10
+初春狸御殿	chu'chun'li'yu'dian	10
+参照	can'zhao	12711
+季节蠕变	ji'jie'ru'bian	10
+春	chun	6562
+春季	chun'ji	3790
+波兰	bo'lan	12365

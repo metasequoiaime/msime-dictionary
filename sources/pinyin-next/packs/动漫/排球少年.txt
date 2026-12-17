@@ -1,0 +1,21 @@
+# msime pinyin-next pack: 排球少年
+# source: 中文维基百科条目「排球少年！！」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-8 个汉字，剔除真人、声优、公司、奖项、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+东峰旭	dong'feng'xu	10
+乌养一系	wu'yang'yi'xi	10
+乌养系心	wu'yang'xi'xin	10
+山口忠	shan'kou'zhong	10
+影山飞雄	ying'shan'fei'xiong	28
+日向翔阳	ri'xiang'xiang'yang	44
+月岛萤	yue'dao'ying	1
+武田一铁	wu'tian'yi'tie	3
+注释	zhu'shi	10940
+泽村大地	ze'cun'da'di	10
+清水洁子	qing'shui'jie'zi	10
+田中龙之介	tian'zhong'long'zhi'jie	10
+缘下力	yuan'xia'li	10
+菅原孝支	jian'yuan'xiao'zhi	10
+西谷夕	xi'gu'xi	10
+谷地仁花	gu'di'ren'hua	10
+资料来源	zi'liao'lai'yuan	1758

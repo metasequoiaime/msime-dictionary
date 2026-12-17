@@ -1,0 +1,25 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》工学 / 0814 地质类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+人工智能数据中心	ren'gong'zhi'neng'shu'ju'zhong'xin	10
+农业地质学	nong'ye'di'zhi'xue	10
+分子科学与工程	fen'zi'ke'xue'yu'gong'cheng	10
+地质图	di'zhi'tu	119
+地质学	di'zhi'xue	1670
+地质学史	di'zhi'xue'shi	189
+地质工程	di'zhi'gong'cheng	317
+地质类	di'zhi'lei	10
+地质记录	di'zhi'ji'lu	10
+地质遗迹	di'zhi'yi'ji	28
+工学	gong'xue	1840
+智能规划	zhi'neng'gui'hua	536
+测井地质学	ce'jing'di'zhi'xue	10
+海洋地质学	hai'yang'di'zhi'xue	10
+环境地质学	huan'jing'di'zhi'xue	10
+环境规划	huan'jing'gui'hua	63
+环境资源管理	huan'jing'zi'yuan'guan'li	10
+肯尼山地质	ken'ni'shan'di'zhi	10
+语言资源	yu'yan'zi'yuan	10
+非再生资源	fei'zai'sheng'zi'yuan	10
+食品科学与工程	shi'pin'ke'xue'yu'gong'cheng	10

@@ -1,0 +1,53 @@
+# msime pinyin-next pack: 红楼梦
+# source: 中文维基百科条目「红楼梦」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+上海大观园	shang'hai'da'guan'yuan	10
+刘心武续红楼梦	liu'xin'wu'xu'hong'lou'meng	10
+北京大观园	bei'jing'da'guan'yuan	1
+后红楼梦	hou'hong'lou'meng	10
+宁国府	ning'guo'fu	69
+尤三姐	you'san'jie	47
+尤二姐	you'er'jie	88
+平儿	ping'er	323
+德文	de'wen	1033
+新石头记	xin'shi'tou'ji	194
+晴雯	qing'wen	1007
+曹雪芹	cao'xue'qin	1645
+枉凝眉	wang'ning'mei	35
+枫露茶事件	feng'lu'cha'shi'jian	10
+梦红楼梦	meng'hong'lou'meng	10
+海棠诗社	hai'tang'shi'she	315
+燃藜图	ran'li'tu	10
+畸笏叟	ji'hu'sou	9
+碧粳米	bi'jing'mi	10
+程伟元	cheng'wei'yuan	40
+程甲本	cheng'jia'ben	10
+紫鹃	zi'juan	119
+红学	hong'xue	276
+红楼二尤	hong'lou'er'you	302
+红楼复梦	hong'lou'fu'meng	10
+红楼梦	hong'lou'meng	8177
+红楼梦中人	hong'lou'meng'zhong'ren	1
+红楼梦奖	hong'lou'meng'jiang	10
+红楼梦年谱	hong'lou'meng'nian'pu	10
+红楼梦的作者问题	hong'lou'meng'de'zuo'zhe'wen'ti	10
+红楼梦评论	hong'lou'meng'ping'lun	10
+红楼梦魇	hong'lou'meng'yan	10
+胭脂米	yan'zhi'mi	10
+脂批	zhi'pi	83
+脂砚斋	zhi'yan'zhai	85
+芙蓉女儿诔	fu'rong'nv'er'lei	10
+花塘村	hua'tang'cun	10
+茄鲞	qie'xiang	367
+葬花词	zang'hua'ci	369
+薛宝琴	xue'bao'qin	22
+袭人	xi'ren	794
+贾宝玉	jia'bao'yu	1199
+金陵四大家族	jin'ling'si'da'jia'zu	10
+陈晓旭	chen'xiao'xu	100
+靖藏本	jing'cang'ben	10
+风月宝鉴	feng'yue'bao'jian	75
+香菱	xiang'ling	398
+高鹗	gao'e	738
+鸳鸯	yuan'yang	1331

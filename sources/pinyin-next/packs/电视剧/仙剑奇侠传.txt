@@ -1,0 +1,13 @@
+# msime pinyin-next pack: 仙剑奇侠传
+# source: 中文维基百科条目「仙剑奇侠传」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+仙剑云之凡	xian'jian'yun'zhi'fan	10
+仙剑四	xian'jian'si	763
+仙剑奇侠传	xian'jian'qi'xia'zhuan	1
+仙剑客栈	xian'jian'ke'zhan	1
+又见逍遥	you'jian'xiao'yao	10
+姚壮宪	yao'zhuang'xian	220
+清歌逐酒少年行	qing'ge'zhu'jiu'shao'nian'xing	10
+祈今朝	qi'jin'zhao	10
+蜀山七圣七圣	shu'shan'qi'sheng'qi'sheng	10

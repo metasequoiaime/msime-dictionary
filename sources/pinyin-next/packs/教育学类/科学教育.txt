@@ -1,0 +1,53 @@
+# msime pinyin-next pack: 科学教育
+# source: 教育部《普通高等学校本科专业目录（2026年）》0401 教育学类 的专业「科学教育」（专业代码 040102）；词条取自中文维基百科分类 Category:科学教育 及其子分类的条目标题，以及 教育学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+上海市基础性科普基地	shang'hai'shi'ji'chu'xing'ke'pu'ji'di	10
+上海市科普基地	shang'hai'shi'ke'pu'ji'di	10
+中华民国科技部	zhong'hua'min'guo'ke'ji'bu	10
+从一到无穷大	cong'yi'dao'wu'qiong'da	10
+公民科学	gong'min'ke'xue	10
+分子科学与工程	fen'zi'ke'xue'yu'gong'cheng	10
+化学	hua'xue	36245
+化学实验箱	hua'xue'shi'yan'xiang	10
+华罗庚	hua'luo'geng	317
+历史	li'shi	161255
+可怕的科学	ke'pa'de'ke'xue	10
+台北市立丽山高级中学	tai'bei'shi'li'li'shan'gao'ji'zhong'xue	10
+台湾光复	tai'wan'guang'fu	1
+吴大猷	wu'da'you	72
+国际地理奥林匹克	guo'ji'di'li'ao'lin'pi'ke	10
+地球科学	di'qiu'ke'xue	958
+地球科学教育	di'qiu'ke'xue'jiao'yu	10
+大众科学	da'zhong'ke'xue	1
+实验	shi'yan	74088
+希腊文	xi'la'wen	515
+微型化学	wei'xing'hua'xue	10
+拉丁文	la'ding'wen	1774
+拉格比公学	la'ge'bi'gong'xue	10
+摩尔日	mo'er'ri	10
+数学	shu'xue	105300
+智能积木	zhi'neng'ji'mu	10
+机器人格斗	ji'qi'ren'ge'dou	10
+果壳网	guo'ke'wang	986
+柯先生与纪小姐	ke'xian'sheng'yu'ji'xiao'jie	10
+欧美	ou'mei	29412
+澳洲国家化学测试	ao'zhou'guo'jia'hua'xue'ce'shi	10
+物理	wu'li	72173
+物理学	wu'li'xue	16061
+生物学	sheng'wu'xue	7815
+社会	she'hui	115420
+科创李林	ke'chuang'li'lin	10
+科学	ke'xue	76569
+科学咖啡馆	ke'xue'ka'fei'guan	10
+科学技术振兴机构	ke'xue'ji'shu'zhen'xing'ji'gou	10
+科学教育	ke'xue'jiao'yu	223
+科学普及	ke'xue'pu'ji	72
+科学神话	ke'xue'shen'hua	10
+科学素养	ke'xue'su'yang	917
+科技传播学	ke'ji'chuan'bo'xue	10
+空间科学	kong'jian'ke'xue	248
+美国	mei'guo	325718
+英语	ying'yu	143219
+进步主义教育	jin'bu'zhu'yi'jiao'yu	10

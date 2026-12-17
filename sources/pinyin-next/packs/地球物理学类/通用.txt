@@ -1,0 +1,57 @@
+# msime pinyin-next pack: 通用
+# source: 教育部《普通高等学校本科专业目录（2026年）》理学 / 0708 地球物理学类 的专业类名与门类名；以及本专业类各专业词库的共有词汇（同时出现在两个及以上专业文件中）和本专业类关键词命中的中文维基百科条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+共中点道集	gong'zhong'dian'dao'ji	10
+冰川学	bing'chuan'xue	433
+准卫星	zhun'wei'xing	10
+勘探地球物理学	kan'tan'di'qiu'wu'li'xue	10
+古地磁学	gu'di'ci'xue	324
+土壤科学	tu'rang'ke'xue	10
+地球	di'qiu	77410
+地球公转	di'qiu'gong'zhuan	587
+地球动力学	di'qiu'dong'li'xue	1
+地球物理学	di'qiu'wu'li'xue	1
+地球物理学类	di'qiu'wu'li'xue'lei	10
+地球的其他卫星	di'qiu'de'qi'ta'wei'xing	10
+地球科学	di'qiu'ke'xue	958
+地理壳	di'li'ke	10
+地理学	di'li'xue	2415
+地质学	di'zhi'xue	1670
+地震学	di'zhen'xue	75
+地震检波器	di'zhen'jian'bo'qi	10
+地震波	di'zhen'bo	308
+大地水准面	da'di'shui'zhun'mian	10
+大地测量学	da'di'ce'liang'xue	10
+大气科学	da'qi'ke'xue	327
+天文学	tian'wen'xue	5649
+太空探测器	tai'kong'tan'ce'qi	10
+太空物理学	tai'kong'wu'li'xue	10
+太阳系	tai'yang'xi	7633
+太阳系的形成与演化	tai'yang'xi'de'xing'cheng'yu'yan'hua	10
+微陨石	wei'yun'shi	423
+忒伊亚	te'yi'ya	85
+数学地球物理学	shu'xue'di'qiu'wu'li'xue	10
+月海	yue'hai	254
+月球	yue'qiu	14544
+构造物理学	gou'zao'wu'li'xue	10
+水文学	shui'wen'xue	82
+海底地磁条带	hai'di'di'ci'tiao'dai	10
+海洋地球物理学	hai'yang'di'qiu'wu'li'xue	10
+海洋学	hai'yang'xue	119
+火山	huo'shan	5548
+理学	li'xue	2289
+生命史	sheng'ming'shi	1
+生物圈	sheng'wu'quan	1165
+电离层	dian'li'ceng	666
+矿物物理学	kuang'wu'wu'li'xue	10
+磁场	ci'chang	12189
+磁层	ci'ceng	314
+自然地理学	zi'ran'di'li'xue	1
+自由振荡	zi'you'zhen'dang	284
+行星	xing'xing	3146
+质量瘤	zhi'liang'liu	353
+近地天体	jin'di'tian'ti	1
+遥感	yao'gan	3114
+重力	zhong'li	6606
+闪电	shan'dian	7922

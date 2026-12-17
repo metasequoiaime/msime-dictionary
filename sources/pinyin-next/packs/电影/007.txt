@@ -1,0 +1,24 @@
+# msime pinyin-next pack: 007
+# source: 中文维基百科条目「007」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+中校	zhong'xiao	766
+劳斯莱斯	lao'si'lai'si	2430
+占士邦	zhan'shi'bang	3
+同盟国	tong'meng'guo	609
+国产凌凌漆	guo'chan'ling'ling'qi	10
+奥迪	ao'di	10258
+威尔斯	wei'er'si	697
+小邦德	xiao'bang'de	10
+巡弋飞弹	xun'yi'fei'dan	1
+年轻的邦德	nian'qing'de'bang'de	10
+庞德	pang'de	1855
+打枪镜头	da'qiang'jing'tou	10
+新力易利信	xin'li'yi'li'xin	10
+曼妮潘妮小姐	man'ni'pan'ni'xiao'jie	10
+杀人执照	sha'ren'zhi'zhao	10
+欧米茄	ou'mi'qie	1030
+泰晤士报	tai'wu'shi'bao	1
+爱立信	ai'li'xin	791
+瑞士	rui'shi	14915
+窝域郡	wo'yu'jun	10

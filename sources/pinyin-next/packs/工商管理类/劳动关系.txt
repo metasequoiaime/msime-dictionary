@@ -1,0 +1,30 @@
+# msime pinyin-next pack: 劳动关系
+# source: 教育部《普通高等学校本科专业目录（2026年）》1202 工商管理类 的专业「劳动关系」（专业代码 120211T）；词条取自中文维基百科分类 Category:劳动关系 及其子分类的条目标题，以及 管理学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+产业工会主义	chan'ye'gong'hui'zhu'yi	10
+全球工会联合会	quan'qiu'gong'hui'lian'he'hui	10
+关系流动性	guan'xi'liu'dong'xing	10
+劳动关系	lao'dong'guan'xi	980
+劳资争议	lao'zi'zheng'yi	10
+工会	gong'hui	7282
+工会保障协议	gong'hui'bao'zhang'xie'yi	10
+工作贫穷	gong'zuo'pin'qiong	10
+府际关系	fu'ji'guan'xi	10
+德国工业联合会	de'guo'gong'ye'lian'he'hui	10
+德国雇主协会总会	de'guo'gu'zhu'xie'hui'zong'hui	10
+日本经济团体联合会	ri'ben'jing'ji'tuan'ti'lian'he'hui	10
+有薪假期	you'xin'jia'qi	13
+社会不平等	she'hui'bu'ping'deng	10
+社会对话	she'hui'dui'hua	10
+终身教授	zhong'shen'jiao'shou	770
+经济同友会	jing'ji'tong'you'hui	10
+编制	bian'zhi	8609
+美国	mei'guo	325718
+萨尔特舍巴登协议	sa'er'te'she'ba'deng'xie'yi	10
+负所得税	fu'suo'de'shui	10
+铁路劳动法	tie'lu'lao'dong'fa	10
+集体协商	ji'ti'xie'shang	25
+集体谈判	ji'ti'tan'pan	38
+麦工作	mai'gong'zuo	10

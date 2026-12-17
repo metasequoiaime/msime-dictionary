@@ -1,0 +1,34 @@
+# msime pinyin-next pack: 食品质量与安全
+# source: 教育部《普通高等学校本科专业目录（2026年）》0827 食品科学与工程类 的专业「食品质量与安全」（专业代码 082702）；词条取自中文维基百科分类 Category:食品质量与安全 及其子分类的条目标题，以及 工学 学科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本专业类共有词汇见同目录 通用.txt；专业名称、门类名与分类名来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+互联网安全	hu'lian'wang'an'quan	1
+人工智能安全	ren'gong'zhi'neng'an'quan	10
+儿童安全包装	er'tong'an'quan'bao'zhuang	10
+关键安全参数	guan'jian'an'quan'can'shu	10
+副总统国家安全顾问	fu'zong'tong'guo'jia'an'quan'gu'wen	10
+国家安全	guo'jia'an'quan	1291
+安全仪表系统	an'quan'yi'biao'xi'tong	1
+安全关联	an'quan'guan'lian	10
+安全协议	an'quan'xie'yi	914
+安全工程	an'quan'gong'cheng	151
+安全工程师	an'quan'gong'cheng'shi	10
+安全机能	an'quan'ji'neng	10
+安全永续设计	an'quan'yong'xu'she'ji	10
+安全许可	an'quan'xu'ke	616
+安全转矩关闭	an'quan'zhuan'ju'guan'bi	10
+本质安全	ben'zhi'an'quan	10
+机械安全	ji'xie'an'quan	10
+气候安全	qi'hou'an'quan	10
+注册安全工程师	zhu'ce'an'quan'gong'cheng'shi	10
+环境质量监测	huan'jing'zhi'liang'jian'ce	10
+环境质量评价	huan'jing'zhi'liang'ping'jia	1
+系统安全	xi'tong'an'quan	217
+设计保障安全	she'ji'bao'zhang'an'quan	10
+质量平衡	zhi'liang'ping'heng	10
+车辆安全完整性等级	che'liang'an'quan'wan'zheng'xing'deng'ji	10
+软体系统安全性	ruan'ti'xi'tong'an'quan'xing	10
+隐晦式安全	yin'hui'shi'an'quan	10
+预期机能安全	yu'qi'ji'neng'an'quan	10
+食品质量与安全	shi'pin'zhi'liang'yu'an'quan	10
