@@ -1,0 +1,25 @@
+# msime pinyin-next pack: 洛丽塔
+# source: 中文维基百科条目「洛丽塔」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+中央社	zhong'yang'she	16
+亚瑟王传奇	ya'se'wang'chuan'qi	10
+伤寒	shang'han	1664
+劳拉的原型	lao'la'de'yuan'xing	10
+包法利夫人	bao'fa'li'fu'ren	10
+卡门	ka'men	1796
+后设作品	hou'she'zuo'pin	10
+唯我论	wei'wo'lun	88
+天赋	tian'fu	44202
+宫廷爱情	gong'ting'ai'qing	10
+尤利西斯	you'li'xi'si	637
+庶出的标志	shu'chu'de'biao'zhi	10
+微暗的火	wei'an'de'huo	10
+恋少年	lian'shao'nian	10
+恋童	lian'tong	298
+悲喜剧	bei'xi'ju	201
+情色	qing'se	982
+推理小说	tui'li'xiao'shuo	4792
+斩首之邀	zhan'shou'zhi'yao	10
+洛丽塔	luo'li'ta	1030
+海蒂	hai'di	163

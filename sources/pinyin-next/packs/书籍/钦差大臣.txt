@@ -1,0 +1,46 @@
+# msime pinyin-next pack: 钦差大臣
+# source: 中文维基百科条目「钦差大臣」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+中古汉语	zhong'gu'han'yu	829
+中央巡视组	zhong'yang'xun'shi'zu	10
+京官	jing'guan	329
+北周	bei'zhou	1108
+台山话	tai'shan'hua	10
+吴语	wu'yu	367
+和尚	he'shang	7052
+天子	tian'zi	8842
+官员	guan'yuan	17330
+官场现形记	guan'chang'xian'xing'ji	1
+官话	guan'hua	3790
+客家话	ke'jia'hua	672
+客语白话字	ke'yu'bai'hua'zi	10
+尚方宝剑	shang'fang'bao'jian	327
+巡抚	xun'fu	838
+巡按御史	xun'an'yu'shi	639
+平话字	ping'hua'zi	10
+明朝	ming'chao	16460
+明清	ming'qing	3620
+暗行御史	an'xing'yu'shi	396
+果戈理	guo'ge'li	139
+汉喃	han'nan	1
+汉语拼音	han'yu'pin'yin	2233
+注音符号	zhu'yin'fu'hao	163
+清史稿	qing'shi'gao	323
+清朝	qing'chao	621
+满文	man'wen	531
+满文转写方案	man'wen'zhuan'xie'fang'an	10
+现代标准汉语	xian'dai'biao'zhun'han'yu	10
+白话字	bai'hua'zi	10
+直指特使	zhi'zhi'te'shi	10
+简化字	jian'hua'zi	1309
+粤拼	yue'pin	138
+粤语	yue'yu	11247
+繁体字	fan'ti'zi	2534
+绣衣特使	xiu'yi'te'shi	10
+翰林	han'lin	1291
+越南语字母	yue'nan'yu'zi'mu	10
+钦差大臣	qin'chai'da'chen	261
+闽东语	min'dong'yu	52
+闽南语	min'nan'yu	1485
+闽语	min'yu	418

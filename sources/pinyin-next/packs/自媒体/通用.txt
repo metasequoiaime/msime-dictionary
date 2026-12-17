@@ -1,0 +1,32 @@
+# msime pinyin-next pack: 通用
+# source: 自媒体平台通用词汇，读音与权重取自 pinyin-next/base
+# word	pinyin	weight
+主播	zhu'bo	18137
+关注	guan'zhu	223800
+内容	nei'rong	456273
+创作	chuang'zuo	88046
+创作者	chuang'zuo'zhe	18677
+博主	bo'zhu	11960
+变现	bian'xian	20332
+哔哩哔哩	bi'li'bi'li	8032
+带货	dai'huo	4779
+平台	ping'tai	274474
+弹幕	dan'mu	11536
+打赏	da'shang	5473
+投币	tou'bi	678
+投稿	tou'gao	14535
+播放量	bo'fang'liang	1166
+收藏	shou'cang	38251
+流量	liu'liang	90212
+点赞	dian'zan	60483
+直播	zhi'bo	50070
+短视频	duan'shi'pin	14234
+社交媒体	she'jiao'mei'ti	7624
+粉丝	fen'si	122507
+网红	wang'hong	17421
+自媒体	zi'mei'ti	19314
+视频	shi'pin	263970
+评论	ping'lun	137020
+账号	zhang'hao	50080
+转发	zhuan'fa	14340
+运营	yun'ying	151590

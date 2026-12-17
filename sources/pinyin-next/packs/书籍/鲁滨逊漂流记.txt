@@ -1,0 +1,25 @@
+# msime pinyin-next pack: 鲁滨逊漂流记
+# source: 中文维基百科条目「鲁滨逊漂流记」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+价值观	jia'zhi'guan	30602
+俘虏	fu'lu	5617
+塞拉	sai'la	1
+多巴哥岛	duo'ba'ge'dao	387
+奥里诺科河	ao'li'nuo'ke'he	1
+徐霞村	xu'xia'cun	10
+德语	de'yu	19656
+总督	zong'du	3115
+政府	zheng'fu	80400
+政论文	zheng'lun'wen	110
+文化相对论	wen'hua'xiang'dui'lun	10
+武汉	wu'han	22256
+汉语	han'yu	21104
+法语	fa'yu	10924
+特立尼达岛	te'li'ni'da'dao	10
+苏格兰人	su'ge'lan'ren	493
+荷兰语	he'lan'yu	1061
+道德	dao'de	248
+野人	ye'ren	2342
+食人族	shi'ren'zu	327
+鲁滨逊漂流记	lu'bin'xun'piao'liu'ji	10

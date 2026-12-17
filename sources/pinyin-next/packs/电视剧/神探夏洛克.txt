@@ -1,0 +1,24 @@
+# msime pinyin-next pack: 神探夏洛克
+# source: 中文维基百科条目「神探夏洛克」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+三人征兆	san'ren'zheng'zhao	10
+世纪的哭泣	shi'ji'de'ku'qi	10
+中国时报	zhong'guo'shi'bao	44
+二十世纪伊始	er'shi'shi'ji'yi'shi	10
+五枚橘籽	wu'mei'ju'zi	10
+亚美娜	ya'mei'na	10
+仿福尔摩斯作	fang'fu'er'mo'si'zuo	10
+优酷网	you'ku'wang	352
+伦敦	lun'dun	14344
+伦敦市	lun'dun'shi	63
+伦敦猎犬	lun'dun'lie'quan	10
+借尸还魂	jie'shi'huan'hun	361
+公共电视网	gong'gong'dian'shi'wang	10
+公视	gong'shi	832
+军情五处	jun'qing'wu'chu	1
+凶手之手	xiong'shou'zhi'shou	10
+卡罗琳	ka'luo'lin	204
+名侦探福尔摩斯	ming'zhen'tan'fu'er'mo'si	10
+坏教育	huai'jiao'yu	10
+神探夏洛克	shen'tan'xia'luo'ke	1

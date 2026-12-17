@@ -1,0 +1,41 @@
+# msime pinyin-next pack: 指环王
+# source: 中文维基百科条目「指环王」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+乐高魔戒	le'gao'mo'jie	10
+凯兰崔尔的水晶瓶	kai'lan'cui'er'de'shui'jing'ping	10
+刚铎	gang'duo	873
+刚铎圣白树	gang'duo'sheng'bai'shu	10
+勒苟拉斯	lei'gou'la'si	10
+双城奇谋	shuang'cheng'qi'mou	10
+双树纪	shuang'shu'ji	10
+哈比人	ha'bi'ren	72
+太阳纪	tai'yang'ji	6
+寻找咕噜	xun'zhao'gu'lu	10
+巨灯纪	ju'deng'ji	10
+巫师	wu'shi	3928
+托尔金传说故事集	tuo'er'jin'chuan'shuo'gu'shi'ji	10
+托尔金和种族	tuo'er'jin'he'zhong'zu	10
+指环王	zhi'huan'wang	3341
+捷克哈比屯	jie'ke'ha'bi'tun	10
+收复夏尔	shou'fu'xia'er	10
+旅途永不绝	lv'tu'yong'bu'jue	10
+末日决战	mo'ri'jue'zhan	10
+格雷辛格博物馆	ge'lei'xin'ge'bo'wu'guan	10
+王者再临	wang'zhe'zai'lin	10
+第一纪元	di'yi'ji'yuan	10
+第三纪元	di'san'ji'yuan	10
+第二纪元	di'er'ji'yuan	10
+第四纪元	di'si'ji'yuan	10
+统御魔戒	tong'yu'mo'jie	10
+维拉时代	wei'la'shi'dai	10
+至尊魔戒	zhi'zun'mo'jie	1
+西境红皮书	xi'jing'hong'pi'shu	10
+赫拉尼特利	he'la'ni'te'li	10
+雅坦那塔一世	ya'tan'na'ta'yi'shi	10
+霍比特人电影系列	huo'bi'te'ren'dian'ying'xi'lie	10
+马萨布尔之书	ma'sa'bu'er'zhi'shu	10
+魔戒	mo'jie	8958
+魔戒持有者	mo'jie'chi'you'zhe	10
+魔戒现身	mo'jie'xian'shen	10
+齐尔扬	qi'er'yang	10

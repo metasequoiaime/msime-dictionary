@@ -1,0 +1,14 @@
+# msime pinyin-next pack: 盗梦空间
+# source: 中文维基百科条目「盗梦空间」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+亨利四世	heng'li'si'shi	220
+今敏	jin'min	800
+保险箱	bao'xian'xiang	989
+假醒	jia'xing	10
+入睡抽动	ru'shui'chou'dong	10
+南方的野兽	nan'fang'de'ye'shou	10
+启动原始码	qi'dong'yuan'shi'ma	10
+图腾	tu'teng	3558
+渡边谦	du'bian'qian	72
+盗梦空间	dao'meng'kong'jian	2760

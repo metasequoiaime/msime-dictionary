@@ -1,0 +1,19 @@
+# msime pinyin-next pack: 阿凡达
+# source: 中文维基百科条目「阿凡达」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+上校	shang'xiao	2967
+下士	xia'shi	571
+与我同行	yu'wo'tong'xing	91
+世界贸易中心	shi'jie'mao'yi'zhong'xin	1
+中国强制拆迁	zhong'guo'qiang'zhi'chai'qian	10
+为奴十二年	wei'nu'shi'er'nian	10
+主要摄影	zhu'yao'she'ying	10
+乱世佳人	luan'shi'jia'ren	1
+伊卡兰翼龙属	yi'ka'lan'yi'long'shu	10
+我看见你	wo'kan'jian'ni	796
+纳美语	na'mei'yu	10
+阿凡达	a'fan'da	4669
+阿凡达的虚构宇宙	a'fan'da'de'xu'gou'yu'zhou	10
+阿凡达系列	a'fan'da'xi'lie	10
+难得素	nan'de'su	10

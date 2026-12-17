@@ -1,0 +1,31 @@
+# msime pinyin-next pack: 星球大战
+# source: 中文维基百科条目「星球大战」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+丘巴卡	qiu'ba'ka	10
+克隆战争	ke'long'zhan'zheng	10
+塔图因	ta'tu'yin	576
+天行者家族	tian'xing'zhe'jia'zu	10
+奥德兰	ao'de'lan	10
+尤达	you'da	1
+帝国进行曲	di'guo'jin'xing'qu	10
+弑星者基地	shi'xing'zhe'ji'di	10
+星战庆典	xing'zhan'qing'dian	10
+星球大战	xing'qiu'da'zhan	3432
+星球大战资料库	xing'qiu'da'zhan'zi'liao'ku	10
+星际大战	xing'ji'da'zhan	1
+星际大战跨媒体	xing'ji'da'zhan'kua'mei'ti	10
+曼达洛族	man'da'luo'zu	10
+杜库伯爵	du'ku'bo'jue	518
+格里弗斯将军	ge'li'fu'si'jiang'jun	10
+科洛桑	ke'luo'sang	10
+穆斯塔法星	mu'si'ta'fa'xing	10
+绝地大屠杀	jue'di'da'tu'sha	10
+芬恩	fen'en	734
+贝斯平	bei'si'ping	10
+达可巴	da'ke'ba	10
+那卜星	na'bo'xing	10
+银河标准历	yin'he'biao'zhun'li	10
+雅汶四号卫星	ya'wen'si'hao'wei'xing	10
+霍斯	huo'si	10
+韩索罗	han'suo'luo	54

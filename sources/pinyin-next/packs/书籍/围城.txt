@@ -1,0 +1,17 @@
+# msime pinyin-next pack: 围城
+# source: 中文维基百科条目「围城」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+二战德军之诸要塞	er'zhan'de'jun'zhi'zhu'yao'sai	10
+叙拉古之围	xu'la'gu'zhi'wei	10
+围城	wei'cheng	3705
+战术家埃涅阿斯	zhan'shu'jia'ai'nie'a'si	10
+攻城战	gong'cheng'zhan	396
+有冈城之战	you'gang'cheng'zhi'zhan	10
+比尔森围城战	bi'er'sen'wei'cheng'zhan	10
+突尼斯围城战	tu'ni'si'wei'cheng'zhan	10
+米吉多战役	mi'ji'duo'zhan'yi	10
+米苏拉塔之战	mi'su'la'ta'zhi'zhan	10
+耶路撒冷围城战	ye'lu'sa'leng'wei'cheng'zhan	10
+达普尔攻城战	da'pu'er'gong'cheng'zhan	10
+鸟取城之战	niao'qu'cheng'zhi'zhan	10

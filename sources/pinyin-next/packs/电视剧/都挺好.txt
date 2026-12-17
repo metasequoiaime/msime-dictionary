@@ -1,0 +1,12 @@
+# msime pinyin-next pack: 都挺好
+# source: 中文维基百科条目「都挺好」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一马换三羊	yi'ma'huan'san'yang	10
+三妹	san'mei	534
+三进山城	san'jin'shan'cheng	248
+二婶	er'shen	2590
+云袖	yun'xiu	10
+云飞丝路天	yun'fei'si'lu'tian	10
+亲爱的仇敌	qin'ai'de'chou'di	10
+都挺好	dou'ting'hao	1959

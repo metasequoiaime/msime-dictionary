@@ -1,0 +1,30 @@
+# msime pinyin-next pack: 简爱
+# source: 中文维基百科条目「简爱」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+兰开夏	lan'kai'xia	1
+史凯查小姐	shi'kai'cha'xiao'jie	10
+哈姆	ha'mu	418
+哈珀柯林斯	ha'po'ke'lin'si	10
+哈瑟萨奇	ha'se'sa'qi	10
+大阅读	da'yue'du	724
+女家庭教师	nv'jia'ting'jiao'shi	10
+女性主义	nv'xing'zhu'yi	1116
+季度评论	ji'du'ping'lun	10
+孤儿	gu'er	6321
+峰区	feng'qu	10
+布洛克赫斯特先生	bu'luo'ke'he'si'te'xian'sheng	10
+性别	xing'bie	15264
+教育小说	jiao'yu'xiao'shuo	10
+曼彻斯特	man'che'si'te	1344
+李霁野	li'ji'ye	49
+洛伊德先生	luo'yi'de'xian'sheng	10
+生活书店	sheng'huo'shu'dian	10
+社会批判	she'hui'pi'pan	10
+私我意识	si'wo'yi'shi	10
+简爱	jian'ai	898
+肺结核	fei'jie'he	2722
+英国文学	ying'guo'wen'xue	1
+著作	zhu'zuo	16165
+郑振铎	zheng'zhen'duo	173
+里德先生	li'de'xian'sheng	10

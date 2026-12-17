@@ -1,0 +1,22 @@
+# msime pinyin-next pack: 变色龙
+# source: 中文维基百科条目「变色龙」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+侏儒变色龙	zhu'ru'bian'se'long	1
+卡罗奈特变色龙	ka'luo'nai'te'bian'se'long	10
+叉角避役属	cha'jiao'bi'yi'shu	10
+变色龙	bian'se'long	945
+变色龙属	bian'se'long'shu	10
+喷点变色龙	pen'dian'bian'se'long	10
+地中海变色龙	di'zhong'hai'bian'se'long	10
+安庆蜥属	an'qing'xi'shu	10
+帕尔森氏变色龙	pa'er'sen'shi'bian'se'long	10
+残肢变色龙	can'zhi'bian'se'long	10
+泰山变色龙	tai'shan'bian'se'long	10
+纳米比亚变色龙	na'mi'bi'ya'bian'se'long	10
+蓝鼻子变色龙	lan'bi'zi'bian'se'long	10
+角枯叶变色龙	jiao'ku'ye'bian'se'long	10
+诡避役属	gui'bi'yi'shu	10
+迷你变色龙	mi'ni'bian'se'long	1
+避役属	bi'yi'shu	10
+高冠变色龙	gao'guan'bian'se'long	1

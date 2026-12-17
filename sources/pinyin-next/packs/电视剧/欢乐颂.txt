@@ -1,0 +1,14 @@
+# msime pinyin-next pack: 欢乐颂
+# source: 中文维基百科条目「欢乐颂」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+卡内基大厅	ka'nei'ji'da'ting	10
+席勒	xi'le	725
+欢乐颂	huan'le'song	1055
+欧洲之歌	ou'zhou'zhi'ge	10
+欧洲联盟	ou'zhou'lian'meng	46
+欧盟	ou'meng	10871
+欧盟之父	ou'meng'zhi'fu	10
+欧盟宪法	ou'meng'xian'fa	1
+贝多芬	bei'duo'fen	11712
+里斯本条约	li'si'ben'tiao'yue	10

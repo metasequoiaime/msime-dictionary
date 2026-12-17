@@ -1,0 +1,57 @@
+# msime pinyin-next pack: 冰与火之歌
+# source: 中文维基百科条目「冰与火之歌」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+七神	qi'shen	1
+五王之战	wu'wang'zhi'zhan	1
+伊耿	yi'geng	1
+伊耿五世	yi'geng'wu'shi	10
+佛雷家族	fu'lei'jia'zu	10
+兰尼斯特家族	lan'ni'si'te'jia'zu	1
+兰尼斯特族	lan'ni'si'te'zu	10
+冰与火之歌	bing'yu'huo'zhi'ge	1
+冰原狼	bing'yuan'lang	116
+凛冬的寒风	lin'dong'de'han'feng	10
+凯岩王国	kai'yan'wang'guo	10
+列王的纷争	lie'wang'de'fen'zheng	10
+北境王国	bei'jing'wang'guo	10
+厄斯索斯	e'si'suo'si	1
+史塔克家族	shi'ta'ke'jia'zu	1
+史塔克族	shi'ta'ke'zu	10
+吉莉	ji'li	10
+坦格利安家族	tan'ge'li'an'jia'zu	1
+坦格利安族	tan'ge'li'an'zu	10
+多恩亲王国	duo'en'qin'wang'guo	10
+多恩群岛	duo'en'qun'dao	10
+多斯拉克语	duo'si'la'ke'yu	10
+大麻雀	da'ma'que	10
+学城	xue'cheng	348
+守夜人军团	shou'ye'ren'jun'tuan	10
+安达尔人	an'da'er'ren	10
+寒冬冽风	han'dong'lie'feng	10
+山谷王国	shan'gu'wang'guo	10
+弑君者	shi'jun'zhe	711
+弗雷族	fu'lei'zu	10
+影子山猫	ying'zi'shan'mao	10
+徒利家族	tu'li'jia'zu	57
+徒利族	tu'li'zu	10
+御林铁卫	yu'lin'tie'wei	10
+拜拉席恩族	bai'la'xi'en'zu	10
+提利尔家族	ti'li'er'jia'zu	1
+提利尔族	ti'li'er'zu	10
+断掌科林	duan'zhang'ke'lin	10
+无旗兄弟会	wu'qi'xiong'di'hui	10
+春日幻梦	chun'ri'huan'meng	10
+春晓的希望	chun'xiao'de'xi'wang	10
+春晓的梦想	chun'xiao'de'meng'xiang	1
+梅丽珊卓	mei'li'shan'zhuo	107
+欧莎	ou'sha	10
+河屿王国	he'yu'wang'guo	10
+河湾王国	he'wan'wang'guo	10
+波顿族	bo'dun'zu	10
+海塔尔族	hai'ta'er'zu	10
+艾林族	ai'lin'zu	10
+葛雷乔伊族	ge'lei'qiao'yi'zu	10
+阿多	a'duo	200
+风暴王国	feng'bao'wang'guo	10
+马泰尔族	ma'tai'er'zu	10

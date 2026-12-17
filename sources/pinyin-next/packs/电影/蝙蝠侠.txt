@@ -1,0 +1,39 @@
+# msime pinyin-next pack: 蝙蝠侠
+# source: 中文维基百科条目「蝙蝠侠」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+企鹅人	qi'e'ren	603
+哥谭镇	ge'tan'zhen	10
+坎马卓兹	kan'ma'zhuo'zi	10
+小丑	xiao'chou	23098
+新蝙蝠侠	xin'bian'fu'xia	1
+日历人	ri'li'ren	10
+未来蝙蝠侠	wei'lai'bian'fu'xia	10
+毒藤女	du'teng'nv	526
+泥面人	ni'mian'ren	10
+爬行者	pa'xing'zhe	88
+猫头鹰法庭	mao'tou'ying'fa'ting	10
+班恩	ban'en	10
+疯帽客	feng'mao'ke	396
+稻草人	dao'cao'ren	1272
+缄默	jian'mo	725
+罗宾	luo'bin	1342
+腹语师	fu'yu'shi	179
+艾斯化工厂	ai'si'hua'gong'chang	10
+萤火虫	ying'huo'chong	1388
+蝙蝠侠	bian'fu'xia	33271
+蝙蝠侠新冒险	bian'fu'xia'xin'mao'xian	10
+蝙蝠侠无限	bian'fu'xia'wu'xian	10
+蝙蝠侠的腰带装备	bian'fu'xia'de'yao'dai'zhuang'bei	10
+蝙蝠女侠	bian'fu'nv'xia	549
+蝙蝠女孩	bian'fu'nv'hai	10
+蝙蝠小子崛起	bian'fu'xiao'zi'jue'qi	10
+蝙蝠洞	bian'fu'dong	317
+蝙蝠装	bian'fu'zhuang	446
+蝙蝠车	bian'fu'che	612
+西瓦女士	xi'wa'nv'shi	10
+谜语人	mi'yu'ren	1545
+阿卡姆疯人院	a'ka'mu'feng'ren'yuan	10
+韦恩庄园	wei'en'zhuang'yuan	10
+高谭市	gao'tan'shi	711
+黑面具	hei'mian'ju	504

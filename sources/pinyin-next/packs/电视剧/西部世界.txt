@@ -1,0 +1,36 @@
+# msime pinyin-next pack: 西部世界
+# source: 中文维基百科条目「西部世界」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一夜情	yi'ye'qing	565
+一家之鼠	yi'jia'zhi'shu	292
+一战往事	yi'zhan'wang'shi	10
+丁丁历险记	ding'ding'li'xian'ji	10
+七王国的骑士	qi'wang'guo'de'qi'shi	10
+三栖大丈夫	san'qi'da'zhang'fu	10
+不朽者	bu'xiu'zhe	500
+世界动画故事	shi'jie'dong'hua'gu'shi	10
+丹恩喜剧	dan'en'xi'ju	10
+五号大道	wu'hao'da'dao	10
+亡命之徒	wang'ming'zhi'tu	380
+亢奋	kang'fen	1601
+人生如戏	ren'sheng'ru'xi	433
+人生苦短	ren'sheng'ku'duan	983
+从地球到月球	cong'di'qiu'dao'yue'qiu	10
+他乡来客	ta'xiang'lai'ke	194
+伊莉莎白一世	yi'li'sha'bai'yi'shi	10
+体育老师笑传	ti'yu'lao'shi'xiao'zhuan	10
+偶像漩涡	ou'xiang'xuan'wo	10
+兄弟连	xiong'di'lian	474
+入夜之旅	ru'ye'zhi'lv	10
+冬季防线	dong'ji'fang'xian	10
+凯萨琳大帝	kai'sa'lin'da'di	10
+切尔诺贝利	qie'er'nuo'bei'li	10
+利器	li'qi	7118
+剧情片	ju'qing'pian	1077
+副人之仁	fu'ren'zhi'ren	10
+副校长的逆袭	fu'xiao'zhang'de'ni'xi	10
+劳雷尔大道	lao'lei'er'da'dao	10
+化外国度	hua'wai'guo'du	10
+未来世界	wei'lai'shi'jie	1143
+西部世界	xi'bu'shi'jie	1022

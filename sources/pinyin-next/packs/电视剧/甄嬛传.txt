@@ -1,0 +1,22 @@
+# msime pinyin-next pack: 甄嬛传
+# source: 中文维基百科条目「甄嬛传」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一世情缘	yi'shi'qing'yuan	450
+三叔公讲古	san'shu'gong'jiang'gu	10
+三明治先生	san'ming'zhi'xian'sheng	10
+云肩	yun'jian	42
+刘雪华	liu'xue'hua	69
+孙俪	sun'li	612
+孙茜	sun'qian	680
+张晓龙	zhang'xiao'long	729
+战菁一	zhan'jing'yi	30
+斓曦	lan'xi	228
+李东学	li'dong'xue	6
+李天柱	li'tian'zhu	148
+甄嬛传	zhen'huan'zhuan	1567
+蒋欣	jiang'xin	119
+蓝盈莹	lan'ying'ying	129
+蔡少芬	cai'shao'fen	330
+陈建斌	chen'jian'bin	157
+陶昕然	tao'xin'ran	13

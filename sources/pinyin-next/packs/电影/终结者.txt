@@ -1,0 +1,19 @@
+# msime pinyin-next pack: 终结者
+# source: 中文维基百科条目「终结者」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+亚军	ya'jun	4060
+任天堂	ren'tian'tang	18504
+光影风暴娱乐	guang'ying'feng'bao'yu'le	10
+克赛诺起源	ke'sai'nuo'qi'yuan	10
+内骨骼	nei'gu'ge	63
+制片人	zhi'pian'ren	8984
+卡麦蓉	ka'mai'rong	10
+厉军	li'jun	10
+天网	tian'wang	405
+犯罪心理学	fan'zui'xin'li'xue	1
+终结者	zhong'jie'zhe	2776
+终结者外传	zhong'jie'zhe'wai'zhuan	10
+终结者电影系列	zhong'jie'zhe'dian'ying'xi'lie	10
+饰金洁	shi'jin'jie	10
+饰马特	shi'ma'te	10

@@ -1,0 +1,27 @@
+# msime pinyin-next pack: 开端
+# source: 中文维基百科条目「开端」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+丁文博	ding'wen'bo	10
+乔牧	qiao'mu	1
+亦明	yi'ming	10
+余沛杉	yu'pei'shan	12
+刘冠霖	liu'guan'lin	10
+刘洪源	liu'hong'yuan	15
+卜宇鑫	bo'yu'xin	10
+吴其江	wu'qi'jiang	47
+吴珏瑾	wu'jue'jin	10
+孙墨龙	sun'mo'long	10
+宋家腾	song'jia'teng	133
+开端	kai'duan	7373
+张喜前	zhang'xi'qian	10
+张文馨	zhang'wen'xin	10
+张靖岚	zhang'jing'lan	10
+晋新宇	jin'xin'yu	10
+曾柯琅	zeng'ke'lang	12
+李克伟	li'ke'wei	18
+李感	li'gan	10
+沐桐	mu'tong	10
+焦鹏	jiao'peng	10
+王沛禄	wang'pei'lu	15
+祈祷君	qi'dao'jun	1

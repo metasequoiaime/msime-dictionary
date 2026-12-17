@@ -1,0 +1,13 @@
+# msime pinyin-next pack: 谍影重重
+# source: 中文维基百科条目「谍影重重」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+世界特技奖	shi'jie'te'ji'jiang	10
+冰中奇缘	bing'zhong'qi'yuan	10
+千惊万险	qian'jing'wan'xian	10
+手到擒来	shou'dao'qin'lai	1061
+摇摆者	yao'bai'zhe	107
+求爱俗辣	qiu'ai'su'la	10
+热泪伤痕	re'lei'shang'hen	10
+神鬼认证	shen'gui'ren'zheng	10
+谍影重重	die'ying'chong'chong	1052

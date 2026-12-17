@@ -1,0 +1,24 @@
+# msime pinyin-next pack: 蜘蛛侠
+# source: 中文维基百科条目「蜘蛛侠」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+中城高中	zhong'cheng'gao'zhong	10
+乐高蜘蛛侠	le'gao'zhi'zhu'xia	10
+亚当术士	ya'dang'shu'shi	10
+亥伯龙	hai'bo'long	450
+仿声鸟	fang'sheng'niao	10
+催眠浪子	cui'mian'lang'zi	10
+元素众	yuan'su'zhong	10
+克里人	ke'li'ren	544
+八爪博士	ba'zhua'bo'shi	10
+八爪夫人	ba'zhua'fu'ren	10
+共生体星球	gong'sheng'ti'xing'qiu	10
+冰人	bing'ren	631
+刀锋战士	dao'feng'zhan'shi	204
+分子人	fen'zi'ren	10
+制裁者	zhi'cai'zhe	66
+剑齿虎	jian'chi'hu	446
+剑龙人	jian'long'ren	10
+占据复仇者	zhan'ju'fu'chou'zhe	10
+蜘蛛人	zhi'zhu'ren	308
+蜘蛛侠	zhi'zhu'xia	15665

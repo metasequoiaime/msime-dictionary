@@ -1,0 +1,26 @@
+# msime pinyin-next pack: 黑客帝国
+# source: 中文维基百科条目「黑客帝国」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+世俗主义	shi'su'zhu'yi	19
+代码瀑布	dai'ma'pu'bu	10
+佛教	fo'jiao	6892
+元宇宙	yuan'yu'zhou	7156
+先知	xian'zhi	3026
+六根	liu'gen	587
+冷面狙击手	leng'mian'ju'ji'shou	10
+刺客战场	ci'ke'zhan'chang	10
+功夫之王	gong'fu'zhi'wang	1
+动漫	dong'man	18479
+勇者无惧	yong'zhe'wu'ju	25
+南北醉拳	nan'bei'zui'quan	10
+印度教	yin'du'jiao	1046
+反乌托邦	fan'wu'tuo'bang	1400
+史密斯干员	shi'mi'si'gan'yuan	10
+吊威亚	diao'wei'ya	217
+启蒙	qi'meng	6242
+味觉	wei'jue	3407
+嗅觉	xiu'jue	4189
+因果报应	yin'guo'bao'ying	396
+黑客帝国	hei'ke'di'guo	4760
+黑客帝国系列	hei'ke'di'guo'xi'lie	10

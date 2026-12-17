@@ -1,0 +1,29 @@
+# msime pinyin-next pack: 霍比特人
+# source: 中文维基百科条目「霍比特人」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+五军之战	wu'jun'zhi'zhan	10
+农夫马嘎	nong'fu'ma'ga	10
+史矛革	shi'mao'ge	214
+哈比人历险记	ha'bi'ren'li'xian'ji	10
+哈比人的历史	ha'bi'ren'de'li'shi	10
+哥布林王	ge'bu'lin'wang	10
+夏尔市长	xia'er'shi'zhang	10
+庞伯	pang'bo	10
+德戈	de'ge	10
+德瓦林	de'wa'lin	10
+朵力	duo'li	10
+欧力	ou'li	10
+欧音	ou'yin	10
+比翁	bi'weng	10
+毕佛	bi'fu	10
+波佛	bo'fu	10
+波格	bo'ge	10
+爱隆	ai'long	10
+甘道夫	gan'dao'fu	2644
+菲力及奇力	fei'li'ji'qi'li	10
+葛罗音	ge'luo'yin	10
+诺力	nuo'li	10
+阿索格	a'suo'ge	10
+霍比特人	huo'bi'te'ren	2996
+食地虫	shi'di'chong	10

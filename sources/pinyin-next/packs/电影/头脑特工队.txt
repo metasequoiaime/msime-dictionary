@@ -1,0 +1,41 @@
+# msime pinyin-next pack: 头脑特工队
+# source: 中文维基百科条目「头脑特工队」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+乐乐	le'le	1479
+儿童票选奖	er'tong'piao'xuan'jiang	10
+全美民选奖	quan'mei'min'xuan'jiang	10
+冰上曲棍球播报员	bing'shang'qu'gun'qiu'bo'bao'yuan	10
+冰球	bing'qiu	2355
+厌厌	yan'yan	5
+头脑特工队	tou'nao'te'gong'dui	10
+奥提欧斯奖	ao'ti'ou'si'jiang	10
+好莱坞电影奖	hao'lai'wu'dian'ying'jiang	10
+工头	gong'tou	885
+布丽	bu'li	10
+布飞狗	bu'fei'gou	10
+帝国奖	di'guo'jiang	10
+忧忧	you'you	354
+念旧嬷	nian'jiu'ma	10
+怒怒	nu'nu	10
+惊惊	jing'jing	10
+杰克	jie'ke	4326
+波迪奖	bo'di'jiang	230
+深层秘密	shen'ceng'mi'mi	10
+潜意识	qian'yi'shi	6553
+狂刀蓝斯	kuang'dao'lan'si	10
+玛姬	ma'ji	76
+罗伯兹教练	luo'bo'zi'jiao'lian	10
+罗伯奖	luo'bo'jiang	10
+脑筋急转弯	nao'jin'ji'zhuan'wan	1
+评论家选择奖	ping'lun'jia'xuan'ze'jiang	10
+遗忘	yi'wang	9438
+阿废	a'fei	10
+阿焦	a'jiao	10
+阿羞	a'xiu	10
+阿费	a'fei	10
+霹雳包	pi'li'bao	10
+青少年票选奖	qing'shao'nian'piao'xuan'jiang	10
+饰发梦导演	shi'fa'meng'dao'yan	10
+饰忧忧	shi'you'you	10
+饰鲍伯比	shi'bao'bo'bi	10

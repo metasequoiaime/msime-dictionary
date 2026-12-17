@@ -1,0 +1,13 @@
+# msime pinyin-next pack: 一代宗师
+# source: 中文维基百科条目「一代宗师」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一代宗师	yi'dai'zong'shi	3445
+不脱袜的人	bu'tuo'wa'de'ren	10
+中华武士会	zhong'hua'wu'shi'hui	10
+何崇志	he'chong'zhi	10
+叶霭多	ye'ai'duo	10
+张荫桓	zhang'yin'huan	1
+李任潮	li'ren'chao	10
+李存义	li'cun'yi	91
+梁赞	liang'zan	10

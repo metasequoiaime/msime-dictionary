@@ -1,0 +1,18 @@
+# msime pinyin-next pack: 行尸走肉
+# source: 中文维基百科条目「行尸走肉」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+幸运汉克	xing'yun'han'ke	10
+广播年代	guang'bo'nian'dai	10
+怪胎秀	guai'tai'xiu	10
+行尸走肉	xing'shi'zou'rou	1727
+阴尸路	yin'shi'lu	576
+露营车	lu'ying'che	63
+饰演	shi'yan	10839
+饰演吉列尔莫	shi'yan'ji'lie'er'mo	10
+饰演吉姆	shi'yan'ji'mu	10
+饰演吉米	shi'yan'ji'mi	10
+饰演奥提斯	shi'yan'ao'ti'si	10
+饰演帕翠莎	shi'yan'pa'cui'sha	10
+饰演菲利浦	shi'yan'fei'li'pu	10
+饰演贾姬	shi'yan'jia'ji	10

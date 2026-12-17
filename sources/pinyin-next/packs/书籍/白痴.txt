@@ -1,0 +1,14 @@
+# msime pinyin-next pack: 白痴
+# source: 中文维基百科条目「白痴」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+医学	yi'xue	24988
+学者症候群	xue'zhe'zheng'hou'qun	10
+希腊语	xi'la'yu	2098
+心理学	xin'li'xue	32706
+愚昧	yu'mei	2939
+愚蠢	yu'chun	10208
+智商	zhi'shang	30106
+智能障碍	zhi'neng'zhang'ai	38
+白痴	bai'chi	3711
+社会学	she'hui'xue	7709

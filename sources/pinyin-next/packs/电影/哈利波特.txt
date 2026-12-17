@@ -1,0 +1,14 @@
+# msime pinyin-next pack: 哈利波特
+# source: 中文维基百科条目「哈利波特」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+伏地魔	fu'di'mo	2210
+佛地魔	fu'di'mo	10
+作家	zuo'jia	35328
+兰登书屋	lan'deng'shu'wu	585
+北美魔法史	bei'mei'mo'fa'shi	10
+华纳兄弟影业	hua'na'xiong'di'ying'ye	10
+史拉轰	shi'la'hong	10
+史莱哲林	shi'lai'zhe'lin	10
+哈利波特	ha'li'bo'te	1480
+哈利波特中的魔药	ha'li'bo'te'zhong'de'mo'yao	10

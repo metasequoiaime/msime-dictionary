@@ -1,0 +1,19 @@
+# msime pinyin-next pack: 侏罗纪公园
+# source: 中文维基百科条目「侏罗纪公园」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一九四一	yi'jiu'si'yi	10
+丁丁历险记	ding'ding'li'xian'ji	10
+三角龙	san'jiao'long	170
+上古时代	shang'gu'shi'dai	911
+世界大战	shi'jie'da'zhan	1667
+主题乐园	zhu'ti'le'yuan	546
+亡命追踪	wang'ming'zhui'zong	10
+人间大浩劫	ren'jian'da'hao'jie	10
+仁心仁术	ren'xin'ren'shu	47
+伶盗龙属	ling'dao'long'shu	10
+侏罗纪世界	zhu'luo'ji'shi'jie	1
+侏罗纪公园	zhu'luo'ji'gong'yuan	1
+侏罗纪公园系列	zhu'luo'ji'gong'yuan'xi'lie	10
+天池龙属	tian'chi'long'shu	10
+暴虐龙	bao'nve'long	356

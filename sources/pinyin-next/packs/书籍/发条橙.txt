@@ -1,0 +1,15 @@
+# msime pinyin-next pack: 发条橙
+# source: 中文维基百科条目「发条橙」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+乙烯	yi'xi	1846
+亚历克斯	ya'li'ke'si	757
+再吮发条橘子	zai'shun'fa'tiao'ju'zi	10
+厌恶疗法	yan'wu'liao'fa	44
+发条橘子	fa'tiao'ju'zi	10
+发条橙	fa'tiao'cheng	804
+古典制约理论	gu'dian'zhi'yue'li'lun	10
+普罗米修斯奖	pu'luo'mi'xiu'si'jiang	1
+毒品	du'pin	7357
+洗脑	xi'nao	14664
+自由意志	zi'you'yi'zhi	2716

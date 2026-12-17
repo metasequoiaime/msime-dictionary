@@ -1,0 +1,14 @@
+# msime pinyin-next pack: 浮士德
+# source: 中文维基百科条目「浮士德」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+上帝之人	shang'di'zhi'ren	10
+其他机器人皆地狱	qi'ta'ji'qi'ren'jie'di'yu	10
+化身博士	hua'shen'bo'shi	1
+幽灵车神	you'ling'che'shen	10
+梅菲斯托费勒斯	mei'fei'si'tuo'fei'lei'si	10
+浮士德	fu'shi'de	703
+浮士德博士悲剧	fu'shi'de'bo'shi'bei'ju	10
+浮士德的噩梦	fu'shi'de'de'e'meng	10
+魔女揾老衬	mo'nv'wen'lao'chen	10
+魔法少女小圆	mo'fa'shao'nv'xiao'yuan	10

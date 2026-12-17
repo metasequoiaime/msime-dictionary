@@ -1,0 +1,10 @@
+# msime pinyin-next pack: 黑暗骑士
+# source: 中文维基百科条目「黑暗骑士」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+人肉炸弹	ren'rou'zha'dan	1
+仪仗队	yi'zhang'dui	295
+伦敦报	lun'dun'bao	10
+侦探漫画	zhen'tan'man'hua	10
+并购	bing'gou	7250
+黑暗骑士	hei'an'qi'shi	1

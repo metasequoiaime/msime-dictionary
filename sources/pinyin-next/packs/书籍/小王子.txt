@@ -1,0 +1,39 @@
+# msime pinyin-next pack: 小王子
+# source: 中文维基百科条目「小王子」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+东芝	dong'zhi	1971
+中央公园	zhong'yang'gong'yuan	433
+傀儡政权	kui'lei'zheng'quan	179
+其他	qi'ta	422713
+功夫熊猫	gong'fu'xiong'mao	1008
+勒布尔热	le'bu'er're	10
+厉旭	li'xu	986
+可口可乐	ke'kou'ke'le	5542
+台北市	tai'bei'shi	450
+咖啡	ka'fei	61522
+图巴语	tu'ba'yu	10
+地球	di'qiu	77410
+地理学家	di'li'xue'jia	458
+小王子	xiao'wang'zi	4496
+小王子乐园	xiao'wang'zi'le'yuan	10
+小王子历险记	xiao'wang'zi'li'xian'ji	10
+小行星	xiao'xing'xing	1573
+尤比角	you'bi'jiao	10
+尼罗河三角洲	ni'luo'he'san'jiao'zhou	10
+巴黎晚报	ba'li'wan'bao	10
+巴黎解放	ba'li'jie'fang	10
+幻觉	huan'jue	6355
+广播剧	guang'bo'ju	2867
+引用	yin'yong	38760
+战争飞行员	zhan'zheng'fei'xing'yuan	10
+手抄本	shou'chao'ben	301
+撒哈拉沙漠	sa'ha'la'sha'mo	10
+文献	wen'xian	32939
+新约圣经	xin'yue'sheng'jing	63
+曼哈顿	man'ha'dun	2289
+有声书	you'sheng'shu	1171
+朝日放送	zhao'ri'fang'song	842
+机器翻译	ji'qi'fan'yi	929
+注释	zhu'shi	10940
+箱根小王子博物馆	xiang'gen'xiao'wang'zi'bo'wu'guan	10

@@ -1,0 +1,15 @@
+# msime pinyin-next pack: 霍乱时期的爱情
+# source: 中文维基百科条目「霍乱时期的爱情」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+丑闻	chou'wen	3796
+乌尔比诺	wu'er'bi'nuo	345
+加勒比地区	jia'le'bi'di'qu	1
+心身疾病	xin'shen'ji'bing	44
+暴发户	bao'fa'hu	1981
+芒果	mang'guo	7222
+西班牙语	xi'ban'ya'yu	4820
+迷宫中的将军	mi'gong'zhong'de'jiang'jun	10
+霍乱	huo'luan	1118
+霍乱时期的爱情	huo'luan'shi'qi'de'ai'qing	10
+鹦鹉	ying'wu	1680

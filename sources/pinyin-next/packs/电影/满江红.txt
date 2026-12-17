@@ -1,0 +1,51 @@
+# msime pinyin-next pack: 满江红
+# source: 中文维基百科条目「满江红」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+三字令	san'zi'ling	130
+上行杯	shang'xing'bei	50
+临江仙慢	lin'jiang'xian'man	10
+人月圆	ren'yue'yuan	490
+仄韵	ze'yun	55
+伤春怨	shang'chun'yuan	76
+偷声木兰花	tou'sheng'mu'lan'hua	10
+八六子	ba'liu'zi	22
+六丑	liu'chou	279
+凭阑人	ping'lan'ren	10
+剑器近	jian'qi'jin	42
+千秋岁	qian'qiu'sui	428
+千秋岁引	qian'qiu'sui'yin	153
+卜算子慢	bu'suan'zi'man	76
+双调	shuang'diao	182
+哨遍	shao'bian	261
+啰唝曲	luo'gong'qu	10
+喜迁莺	xi'qian'ying	284
+回波乐	hui'bo'le	99
+塞翁吟	sai'weng'yin	44
+声声慢	sheng'sheng'man	166
+多丽	duo'li	88
+夜半乐	ye'ban'le	68
+夜游宫	ye'you'gong	13
+夜飞鹊慢	ye'fei'que'man	10
+好事近	hao'shi'jin	25
+宋辽金夏	song'liao'jin'xia	10
+定西番	ding'xi'fan	99
+宝鼎现	bao'ding'xian	99
+宴清都	yan'qing'dou	171
+寿楼春	shou'lou'chun	45
+尤景文	you'jing'wen	10
+巫山一段云	wu'shan'yi'duan'yun	10
+忆少年	yi'shao'nian	338
+忆旧游	yi'jiu'you	63
+忆馀杭	yi'yu'hang	10
+惜红衣	xi'hong'yi	44
+摘得新	zhai'de'xin	234
+春云怨	chun'yun'yuan	45
+曲玉管	qu'yu'guan	76
+最高楼	zui'gao'lou	85
+望江东	wang'jiang'dong	432
+望远行	wang'yuan'xing	288
+木兰花令	mu'lan'hua'ling	310
+柘枝引	zhe'zhi'yin	99
+桂殿秋	gui'dian'qiu	225
+满江红	man'jiang'hong	1237

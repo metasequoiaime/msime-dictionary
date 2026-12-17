@@ -1,0 +1,26 @@
+# msime pinyin-next pack: 陈情令
+# source: 中文维基百科条目「陈情令」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+于子宽	yu'zi'kuan	15
+冯聪	feng'cong	74
+冯茗惊	feng'ming'jing	12
+刘三木	liu'san'mu	30
+卢蒽洁	lu'en'jie	10
+姚书豪	yao'shu'hao	10
+姜奕廷	jiang'yi'ting	12
+孙晟轩	sun'cheng'xuan	12
+少林小英雄	shao'lin'xiao'ying'xiong	10
+弘孝客栈	hong'xiao'ke'zhan	10
+张净桐	zhang'jing'tong	12
+往事云烟	wang'shi'yun'yan	1
+恋恋江湖	lian'lian'jiang'hu	10
+新湃传媒	xin'pai'chuan'mei	234
+曹峻祥	cao'jun'xiang	10
+李泊文	li'po'wen	10
+水墨人生	shui'mo'ren'sheng	10
+汪融	wang'rong	10
+澄一	cheng'yi	10
+瀛寰之志	ying'huan'zhi'zhi	10
+王皓轩	wang'hao'xuan	26
+陈情令	chen'qing'ling	436

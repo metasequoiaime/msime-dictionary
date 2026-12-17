@@ -1,0 +1,23 @@
+# msime pinyin-next pack: 罗密欧与朱丽叶
+# source: 中文维基百科条目「罗密欧与朱丽叶」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+乳母	ru'mu	226
+亚伯拉罕	ya'bo'la'han	907
+凯普莱特伯爵	kai'pu'lai'te'bo'jue	10
+凯普莱特夫人	kai'pu'lai'te'fu'ren	10
+劳伦斯神父	lao'lun'si'shen'fu	10
+卖药人	mai'yao'ren	1
+四开本	si'kai'ben	414
+帕里斯伯爵	pa'li'si'bo'jue	10
+彼得	bi'de	3796
+提伯尔特	ti'bo'er'te	10
+爱斯卡勒斯亲王	ai'si'ka'le'si'qin'wang	10
+班福留	ban'fu'liu	10
+约翰神父	yue'han'shen'fu	10
+罗密欧与朱丽叶	luo'mi'ou'yu'zhu'li'ye	1
+罗瑟琳	luo'se'lin	10
+致辞者	zhi'ci'zhe	10
+莫枯修	mo'ku'xiu	10
+蒙太古伯爵	meng'tai'gu'bo'jue	10
+蒙太古夫人	meng'tai'gu'fu'ren	10

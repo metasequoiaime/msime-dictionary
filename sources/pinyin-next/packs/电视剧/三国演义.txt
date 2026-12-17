@@ -1,0 +1,50 @@
+# msime pinyin-next pack: 三国演义
+# source: 中文维基百科条目「三国演义」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+三国	san'guo	12708
+三国志	san'guo'zhi	10893
+三国演义	san'guo'yan'yi	6239
+三英战吕布	san'ying'zhan'lv'bu	10
+三顾草庐	san'gu'cao'lu	13
+乱世妖后	luan'shi'yao'hou	10
+亡蜀鉴	wang'shu'jian	10
+倚天剑	yi'tian'jian	418
+关云长	guan'yun'chang	389
+关公	guan'gong	1391
+历史的天空	li'shi'de'tian'kong	10
+双股剑	shuang'gu'jian	31
+反三国演义	fan'san'guo'yan'yi	10
+吞食天地	tun'shi'tian'di	1
+大话三国	da'hua'san'guo	10
+失空斩	shi'kong'zhan	10
+孟德新书	meng'de'xin'shu	328
+宁完我	ning'wan'wo	10
+定军山	ding'jun'shan	474
+战长沙	zhan'chang'sha	229
+捉放曹	zhuo'fang'cao	97
+文章	wen'zhang	226363
+方天戟	fang'tian'ji	60
+桃园三结义	tao'yuan'san'jie'yi	1
+毛宗岗	mao'zong'gang	129
+祁充格	qi'chong'ge	10
+美人计	mei'ren'ji	575
+群借华	qun'jie'hua	10
+苍天航路	cang'tian'hang'lu	10
+葭萌关之战	jia'meng'guan'zhi'zhan	10
+藤甲军	teng'jia'jun	306
+虎牢关之战	hu'lao'guan'zhi'zhan	10
+蛇矛	she'mao	10
+诸葛亮	zhu'ge'liang	38788
+赤壁	chi'bi	1875
+达海	da'hai	279
+过五关斩六将	guo'wu'guan'zhan'liu'jiang	10
+连环计	lian'huan'ji	170
+逍遥津	xiao'yao'jin	297
+长沙之战	chang'sha'zhi'zhan	10
+隆中对	long'zhong'dui	750
+青龙偃月刀	qing'long'yan'yue'dao	1
+飞熊军	fei'xiong'jun	1
+骂死王朗	ma'si'wang'lang	1
+龙凤呈祥	long'feng'cheng'xiang	163
+龙狼传	long'lang'zhuan	28

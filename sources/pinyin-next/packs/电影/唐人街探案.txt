@@ -1,0 +1,29 @@
+# msime pinyin-next pack: 唐人街探案
+# source: 中文维基百科条目「唐人街探案」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+丁远大	ding'yuan'da	10
+人约黄昏	ren'yue'huang'hun	9
+伍刚	wu'gang	10
+侯永财	hou'yong'cai	10
+刘季友	liu'ji'you	10
+刘显嘉	liu'xian'jia	10
+吕凤珊	lv'feng'shan	10
+周丽明	zhou'li'ming	10
+唐人街探案	tang'ren'jie'tan'an	10
+康俊伟	kang'jun'wei	10
+张兆康	zhang'zhao'kang	10
+张光慧	zhang'guang'hui	10
+戴美玲	dai'mei'ling	10
+方碧君	fang'bi'jun	10
+施筱柔	shi'xiao'rou	10
+朴若木	pu'ruo'mu	10
+李富雄	li'fu'xiong	10
+林欣宜	lin'xin'yi	10
+梁婷婷	liang'ting'ting	585
+潘燚森	pan'yi'sen	10
+王佳惠	wang'jia'hui	10
+王榕生	wang'rong'sheng	10
+王耀年	wang'yao'nian	10
+策马入林	ce'ma'ru'lin	238
+胡汀洋	hu'ting'yang	10

@@ -1,0 +1,19 @@
+# msime pinyin-next pack: 霸王别姬
+# source: 中文维基百科条目「霸王别姬」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一家人	yi'jia'ren	9417
+巩俐	gong'li	2032
+张丰毅	zhang'feng'yi	279
+张国荣	zhang'guo'rong	8192
+徐州市	xu'zhou'shi	75
+戏曲	xi'qu	2951
+李碧华	li'bi'hua	1
+梅兰芳	mei'lan'fang	1272
+炮仔声	pao'zai'sheng	328
+程安	cheng'an	10
+虞姬	yu'ji	766
+阿锜	a'qi	10
+陈凯歌	chen'kai'ge	4117
+霸王别姬	ba'wang'bie'ji	3605
+项羽	xiang'yu	11784

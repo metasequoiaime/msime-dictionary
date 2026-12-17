@@ -1,0 +1,15 @@
+# msime pinyin-next pack: 少林足球
+# source: 中文维基百科条目「少林足球」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+你可以	ni'ke'yi	140160
+侠女闯天关	xia'nv'chuang'tian'guan	10
+做自己	zuo'zi'ji	4324
+催眠大师	cui'mian'da'shi	612
+全身莫文蔚	quan'shen'mo'wen'wei	10
+冼建荣	xian'jian'rong	10
+凡尔杜先生	fan'er'du'xian'sheng	10
+功夫女足	gong'fu'nv'zu	52
+危楼春晓	wei'lou'chun'xiao	10
+吴业宏	wu'ye'hong	10
+少林足球	shao'lin'zu'qiu	1

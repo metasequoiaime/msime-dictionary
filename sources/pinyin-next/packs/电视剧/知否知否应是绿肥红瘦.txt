@@ -1,0 +1,21 @@
+# msime pinyin-next pack: 知否知否应是绿肥红瘦
+# source: 中文维基百科条目「知否知否应是绿肥红瘦」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一帘幽梦	yi'lian'you'meng	72
+一见不钟情	yi'jian'bu'zhong'qing	10
+上将洪学智	shang'jiang'hong'xue'zhi	10
+下一站是幸福	xia'yi'zhan'shi'xing'fu	10
+不良笑花	bu'liang'xiao'hua	10
+丑女无敌	chou'nv'wu'di	1
+东方卫视	dong'fang'wei'shi	1
+丝丝心动	si'si'xin'dong	10
+丫鬟大联盟	ya'huan'da'lian'meng	10
+中华民国	zhong'hua'min'guo	46
+中天北美台	zhong'tian'bei'mei'tai	10
+丹东	dan'dong	757
+九龙山	jiu'long'shan	60
+云上的诱惑	yun'shang'de'you'huo	10
+亲爱的回家	qin'ai'de'hui'jia	10
+亲爱的她们	qin'ai'de'ta'men	10
+知否知否应是绿肥红瘦	zhi'fou'zhi'fou'ying'shi'lv'fei'hong'shou	10

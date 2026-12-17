@@ -1,0 +1,20 @@
+# msime pinyin-next pack: 绝命毒师
+# source: 中文维基百科条目「绝命毒师」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一无所获	yi'wu'suo'huo	1777
+万王之王	wan'wang'zhi'wang	1
+三十而立	san'shi'er'li	433
+上错路	shang'cuo'lu	10
+佛莱德探案	fu'lai'de'tan'an	10
+再见面	zai'jian'mian	628
+凛寒	lin'han	10
+刺激吧	ci'ji'ba	572
+北国风云	bei'guo'feng'yun	202
+半吊措施	ban'diao'cuo'shi	10
+危险津贴	wei'xian'jin'tie	10
+外出四天	wai'chu'si'tian	10
+小城风云	xiao'cheng'feng'yun	10
+山街蓝调	shan'jie'lan'diao	189
+绝命毒师	jue'ming'du'shi	1269
+问题狗	wen'ti'gou	10

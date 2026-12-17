@@ -1,0 +1,13 @@
+# msime pinyin-next pack: 哈姆雷特
+# source: 中文维基百科条目「哈姆雷特」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+分析	fen'xi	248826
+哈姆奈特	ha'mu'nai'te	10
+哈姆雷特	ha'mu'lei'te	1438
+大臣	da'chen	9539
+天卫七	tian'wei'qi	10
+奥菲莉娅	ao'fei'li'ya	10
+文字	wen'zi	113568
+混乱之子	hun'luan'zhi'zi	10
+生存还是毁灭	sheng'cun'hai'shi'hui'mie	1

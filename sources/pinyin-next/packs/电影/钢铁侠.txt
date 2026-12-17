@@ -1,0 +1,35 @@
+# msime pinyin-next pack: 钢铁侠
+# source: 中文维基百科条目「钢铁侠」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+催眠提雅	cui'mian'ti'ya	10
+光明会	guang'ming'hui	621
+公牛人	gong'niu'ren	10
+化学大师	hua'xue'da'shi	10
+十环帮	shi'huan'bang	10
+史克鲁尔人	shi'ke'lu'er'ren	10
+哨兵	shao'bing	2056
+噬甲病毒	shi'jia'bing'du	10
+复仇者	fu'chou'zhe	3272
+复仇者大宅	fu'chou'zhe'da'zhai	10
+复仇者解散	fu'chou'zhe'jie'san	10
+夜魔侠	ye'mo'xia	358
+奇异博士	qi'yi'bo'shi	2704
+奥丁	ao'ding	3376
+女蜘蛛人	nv'zhi'zhu'ren	10
+宇宙魔方	yu'zhou'mo'fang	1
+巴顿恩族	ba'dun'en'zu	10
+希阿帝国	xi'a'di'guo	10
+年青恶煞	nian'qing'e'sha	10
+幻视	huan'shi	530
+幽灵	you'ling	4823
+异人族	yi'ren'zu	295
+征服者康	zheng'fu'zhe'kang	138
+德克斯	de'ke'si	765
+快银	kuai'yin	1301
+恐怖骑士	kong'bu'qi'shi	10
+悬疑故事	xuan'yi'gu'shi	10
+战争机器	zhan'zheng'ji'qi	1
+战斗机器	zhan'dou'ji'qi	10
+钢铁人	gang'tie'ren	860
+钢铁侠	gang'tie'xia	13810

@@ -1,0 +1,25 @@
+# msime pinyin-next pack: 家有儿女
+# source: 中文维基百科条目「家有儿女」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+三班五班	san'ban'wu'ban	4
+傅佳	fu'jia	10
+冉倩	ran'qian	10
+勇敢面对	yong'gan'mian'dui	562
+哇到宝	wa'dao'bao	10
+夏力薪	xia'li'xin	12
+大话精	da'hua'jing	22
+女孩冲冲冲	nv'hai'chong'chong'chong	10
+女生日记	nv'sheng'ri'ji	10
+如此出山	ru'ci'chu'shan	10
+妈妈的呼唤	ma'ma'de'hu'huan	10
+孙桂田	sun'gui'tian	226
+孺子可教也	ru'zi'ke'jiao'ye	10
+守株人	shou'zhu'ren	10
+家庭档案	jia'ting'dang'an	10
+家有儿女	jia'you'er'nv	1
+寻找狗托邦	xun'zhao'gou'tuo'bang	10
+小题大作	xiao'ti'da'zuo	652
+少女穆然	shao'nv'mu'ran	10
+幸福来敲门	xing'fu'lai'qiao'men	10
+张海燕	zhang'hai'yan	2012

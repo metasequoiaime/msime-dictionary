@@ -1,0 +1,28 @@
+# msime pinyin-next pack: 十日谈
+# source: 中文维基百科条目「十日谈」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一千零一夜	yi'qian'ling'yi'ye	10
+七哲人书	qi'zhe'ren'shu	10
+七日谈	qi'ri'tan	423
+乔叟	qiao'sou	603
+但丁	dan'ding	1290
+佛罗伦萨	fo'luo'lun'sa	2085
+佩脱拉克	pei'tuo'la'ke	1
+内部书	nei'bu'shu	10
+十日谈	shi'ri'tan	188
+南京	nan'jing	21025
+古罗马	gu'luo'ma	3266
+吕同六	lv'tong'liu	10
+帝王	di'wang	7668
+意大利	yi'da'li	33614
+教会	jiao'hui	13430
+文艺复兴	wen'yi'fu'xing	4208
+方平	fang'ping	783
+王永年	wang'yong'nian	59
+短篇小说	duan'pian'xiao'shuo	3294
+肖天佑	xiao'tian'you	10
+金驴记	jin'lv'ji	10
+钱鸿嘉	qian'hong'jia	10
+马可波罗游记	ma'ke'bo'luo'you'ji	1
+黑死病	hei'si'bing	842

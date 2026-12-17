@@ -1,0 +1,33 @@
+# msime pinyin-next pack: 泰坦尼克号
+# source: 中文维基百科条目「泰坦尼克号」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+上甲板	shang'jia'ban	63
+主甲板	zhu'jia'ban	38
+佛罗里达号	fo'luo'li'da'hao	10
+假日级游轮	jia'ri'ji'you'lun	10
+光辉级游轮	guang'hui'ji'you'lun	10
+入浴者	ru'yu'zhe	10
+全向推进器	quan'xiang'tui'jin'qi	10
+其他	qi'ta	422713
+冰山巷	bing'shan'xiang	10
+冰洋遇险	bing'yang'yu'xian	10
+冰海沉船记	bing'hai'chen'chuan'ji	10
+凯旋级游轮	kai'xuan'ji'you'lun	10
+利兰航运	li'lan'hang'yun	10
+加油工	jia'you'gong	19
+加煤工	jia'mei'gong	212
+劳伦蒂克号	lao'lun'di'ke'hao	10
+君王级游轮	jun'wang'ji'you'lun	10
+布缆工作船	bu'lan'gong'zuo'chuan	10
+幻想级游轮	huan'xiang'ji'you'lun	10
+征服级游轮	zheng'fu'ji'you'lun	10
+梦幻级游轮	meng'huan'ji'you'lun	10
+梦想级游轮	meng'xiang'ji'you'lun	10
+泰坦尼克号	tai'tan'ni'ke'hao	10
+灿烂级游轮	can'lan'ji'you'lun	10
+精神级游轮	jing'shen'ji'you'lun	10
+绿洲级游轮	lv'zhou'ji'you'lun	10
+自由级游轮	zi'you'ji'you'lun	10
+航行者级游轮	hang'xing'zhe'ji'you'lun	10
+量子级游轮	liang'zi'ji'you'lun	10

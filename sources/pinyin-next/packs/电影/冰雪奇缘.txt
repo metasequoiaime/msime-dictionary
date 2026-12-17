@@ -1,0 +1,16 @@
+# msime pinyin-next pack: 冰雪奇缘
+# source: 中文维基百科条目「冰雪奇缘」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+冰雪奇缘	bing'xue'qi'yuan	1630
+冰雪奇缘系列	bing'xue'qi'yuan'xi'lie	10
+别闪躲	bie'shan'duo	10
+奇幻童话城堡	qi'huan'tong'hua'cheng'bao	10
+想不想要做个雪人	xiang'bu'xiang'yao'zuo'ge'xue'ren	10
+艾莎	ai'sha	1919
+随它吧	sui'ta'ba	224
+雪宝	xue'bao	252
+雪宝的佳节冒险	xue'bao'de'jia'jie'mao'xian	10
+雪岭滑雪橇	xue'ling'hua'xue'qiao	10
+魔雪奇幻之旅	mo'xue'qi'huan'zhi'lv	10
+魔雪奇缘世界	mo'xue'qi'yuan'shi'jie	10

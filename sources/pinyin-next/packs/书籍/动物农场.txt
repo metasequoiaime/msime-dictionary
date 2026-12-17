@@ -1,0 +1,22 @@
+# msime pinyin-next pack: 动物农场
+# source: 中文维基百科条目「动物农场」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+列宁墓	lie'ning'mu	526
+加米涅夫	jia'mi'nie'fu	580
+动物农场	dong'wu'nong'chang	210
+动物庄园	dong'wu'zhuang'yuan	141
+动物胶	dong'wu'jiao	376
+大日本帝国	da'ri'ben'di'guo	10
+大清洗	da'qing'xi	820
+契卡	qi'ka	455
+季诺维也夫	ji'nuo'wei'ye'fu	10
+宗教管制	zong'jiao'guan'zhi	10
+封杀	feng'sha	3206
+左派	zuo'pai	1705
+巴克夏猪	ba'ke'xia'zhu	266
+布哈林	bu'ha'lin	270
+我为何写作	wo'wei'he'xie'zuo	10
+斯奎拉	si'kui'la	10
+斯诺鲍	si'nuo'bao	10
+法西斯	fa'xi'si	3319

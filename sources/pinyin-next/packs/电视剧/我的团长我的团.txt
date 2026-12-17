@@ -1,0 +1,38 @@
+# msime pinyin-next pack: 我的团长我的团
+# source: 中文维基百科条目「我的团长我的团」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+军事动作	jun'shi'dong'zuo	10
+刁海明	diao'hai'ming	10
+北平战与和	bei'ping'zhan'yu'he	10
+吴有才	wu'you'cai	18
+哈斯其其格	ha'si'qi'qi'ge	3
+宿宇杰	su'yu'jie	37
+左腾云	zuo'teng'yun	33
+幻想之旅	huan'xiang'zhi'lv	10
+张寒冰	zhang'han'bing	10
+张衡平	zhang'heng'ping	22
+我的团长我的团	wo'de'tuan'zhang'wo'de'tuan	1
+春草	chun'cao	157
+曹海涛	cao'hai'tao	10
+有泪尽情流	you'lei'jin'qing'liu	10
+末路天堂	mo'lu'tian'tang	1
+李泓良	li'hong'liang	12
+杜建桥	du'jian'qiao	12
+杨在景	yang'zai'jing	10
+江奇翰	jiang'qi'han	10
+沂蒙	yi'meng	498
+沧海	cang'hai	1221
+烟火师	yan'huo'shi	10
+王东栋	wang'dong'dong	10
+王大奇	wang'da'qi	137
+王大治	wang'da'zhi	742
+白恩	bai'en	10
+相伴	xiang'ban	2908
+袁菲	yuan'fei	43
+誓言永恒	shi'yan'yong'heng	171
+赵志君	zhao'zhi'jun	10
+邓宝	deng'bao	10
+金凤花开	jin'feng'hua'kai	10
+金色农家	jin'se'nong'jia	1
+马晓云	ma'xiao'yun	10

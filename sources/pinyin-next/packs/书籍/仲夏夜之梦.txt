@@ -1,0 +1,27 @@
+# msime pinyin-next pack: 仲夏夜之梦
+# source: 中文维基百科条目「仲夏夜之梦」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+仲夏夜之梦	zhong'xia'ye'zhi'meng	10
+伊吉斯	yi'ji'si	10
+奥布朗	ao'bu'lang	10
+希波吕忒	xi'bo'lv'te	10
+忒修斯	te'xiu'si	157
+拉山德	la'shan'de	10
+提泰妮娅	ti'tai'ni'ya	10
+斯纳格	si'na'ge	10
+斯诺特	si'nuo'te	10
+昆斯	kun'si	10
+波顿	bo'dun	772
+海丽娜	hai'li'na	10
+狄米特律斯	di'mi'te'lv'si	10
+粘土人	nian'tu'ren	72
+约克郡悲剧	yue'ke'jun'bei'ju	10
+芥子	jie'zi	502
+菲劳斯特莱特	fei'lao'si'te'lai'te	10
+蛛网	zhu'wang	637
+裁缝	cai'feng	1633
+豆花	dou'hua	2286
+赫米娅	he'mi'ya	10
+风箱	feng'xiang	216
+飞蛾	fei'e	750

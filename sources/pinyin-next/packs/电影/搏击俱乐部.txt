@@ -1,0 +1,35 @@
+# msime pinyin-next pack: 搏击俱乐部
+# source: 中文维基百科条目「搏击俱乐部」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+二十世纪福斯	er'shi'shi'ji'fu'si	10
+全英音乐奖	quan'ying'yin'yue'jiang	1
+加权平均数	jia'quan'ping'jun'shu	10
+叙事者	xu'shi'zhe	608
+哈珀柯林斯	ha'po'ke'lin'si	10
+奇幻逆缘	qi'huan'ni'yuan	10
+德斯特兄弟	de'si'te'xiong'di	10
+搏击俱乐部	bo'ji'ju'le'bu	1
+斗阵俱乐部	dou'zhen'ju'le'bu	10
+新娘百分百	xin'niang'bai'fen'bai	10
+旁白	pang'bai	4814
+星巴克	xing'ba'ke	13552
+曼克	man'ke	10
+杀手	sha'shou	12149
+消失的爱人	xiao'shi'de'ai'ren	10
+烂蕃茄	lan'fan'jia	10
+电影评论	dian'ying'ping'lun	1404
+社群网战	she'qun'wang'zhan	10
+禁书	jin'shu	596
+精神病院	jing'shen'bing'yuan	3950
+索命黄道带	suo'ming'huang'dao'dai	10
+纽约	niu'yue	22121
+纽约时报	niu'yue'shi'bao	2945
+美元	mei'yuan	78089
+美国之音	mei'guo'zhi'yin	75
+美国电影	mei'guo'dian'ying	1520
+肉卷	rou'juan	151
+腾讯视频	teng'xun'shi'pin	3715
+致命游戏	zhi'ming'you'xi	10
+邪典电影	xie'dian'dian'ying	88
+颤栗空间	zhan'li'kong'jian	10

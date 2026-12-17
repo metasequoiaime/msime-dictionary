@@ -1,0 +1,10 @@
+# msime pinyin-next pack: 来自星星的你
+# source: 中文维基百科条目「来自星星的你」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一代枭雄	yi'dai'xiao'xiong	261
+一吻爆炸	yi'wen'bao'zha	10
+一枝梅	yi'zhi'mei	666
+一枝梅归来	yi'zhi'mei'gui'lai	10
+一生一世	yi'sheng'yi'shi	747
+来自星星的你	lai'zi'xing'xing'de'ni	10

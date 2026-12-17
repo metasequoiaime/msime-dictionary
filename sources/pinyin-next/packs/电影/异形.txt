@@ -1,0 +1,26 @@
+# msime pinyin-next pack: 异形
+# source: 中文维基百科条目「异形」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+三叶虫	san'ye'chong	408
+不明飞行物	bu'ming'fei'xing'wu	10
+主教	zhu'jiao	6939
+人类	ren'lei	229019
+休眠	xiu'mian	2443
+地外生命	di'wai'sheng'ming	198
+地球	di'qiu	77410
+外传	wai'zhuan	3755
+外星人	wai'xing'ren	14356
+太空船	tai'kong'chuan	656
+工程师	gong'cheng'shi	46067
+异形	yi'xing	7162
+异形大战铁血战士	yi'xing'da'zhan'tie'xue'zhan'shi	10
+异形战场	yi'xing'zhan'chang	10
+异形战场系列	yi'xing'zhan'chang'xi'lie	10
+异形系列	yi'xing'xi'lie	1
+影剧资料	ying'ju'zi'liao	10
+恐怖电影	kong'bu'dian'ying	1002
+抱面体	bao'mian'ti	10
+新异形	xin'yi'xing	10
+星图	xing'tu	728
+普罗米修斯	pu'luo'mi'xiu'si	12

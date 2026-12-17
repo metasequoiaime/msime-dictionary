@@ -1,0 +1,10 @@
+# msime pinyin-next pack: 记忆碎片
+# source: 中文维基百科条目「记忆碎片」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+大河边缘	da'he'bian'yuan	10
+崔妮蒂	cui'ni'di	1
+记忆碎片	ji'yi'sui'pian	936
+饰演伯特	shi'yan'bo'te	10
+饰演刺青师	shi'yan'ci'qing'shi	10
+饰演詹奇斯太太	shi'yan'zhan'qi'si'tai'tai	10

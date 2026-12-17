@@ -1,0 +1,18 @@
+# msime pinyin-next pack: 通用
+# source: 通用人名词汇与分类词，读音与权重取自 pinyin-next/base
+# word	pinyin	weight
+人口	ren'kou	47540
+人名	ren'ming	4794
+人物	ren'wu	106891
+人类	ren'lei	229019
+人群	ren'qun	72352
+名字	ming'zi	112801
+姓名	xing'ming	13018
+姓氏	xing'shi	5369
+年龄	nian'ling	53173
+性别	xing'bie	15264
+昵称	ni'cheng	4142
+民族	min'zu	27315
+职业	zhi'ye	102301
+角色	jue'se	101679
+身份	shen'fen	81062

@@ -1,0 +1,19 @@
+# msime pinyin-next pack: 活着
+# source: 中文维基百科条目「活着」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一万步	yi'wan'bu	141
+世事如烟	shi'shi'ru'yan	52
+亚洲书评	ya'zhou'shu'ping	10
+他们的儿子	ta'men'de'er'zi	10
+偶然事件	ou'ran'shi'jian	622
+初恋的滋味	chu'lian'de'zi'wei	10
+北风那个吹	bei'feng'na'ge'chui	10
+卢森堡日报	lu'sen'bao'ri'bao	10
+古典爱情	gu'dian'ai'qing	10
+命中注定	ming'zhong'zhu'ding	1730
+在桥上	zai'qiao'shang	10
+夏季台风	xia'ji'tai'feng	10
+小街	xiao'jie	310
+小麦进城	xiao'mai'jin'cheng	446
+活着	huo'zhe	21078

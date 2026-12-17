@@ -1,0 +1,9 @@
+# msime pinyin-next pack: 东邪西毒
+# source: 中文维基百科条目「东邪西毒」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一个人的武林	yi'ge'ren'de'wu'lin	10
+一念无明	yi'nian'wu'ming	107
+七剑	qi'jian	137
+东邪西毒	dong'xie'xi'du	1532
+五毒天罗	wu'du'tian'luo	10

@@ -1,0 +1,11 @@
+# msime pinyin-next pack: 战狼2
+# source: 中文维基百科条目「战狼2」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+合瑞影业	he'rui'ying'ye	10
+启泰文化	qi'tai'wen'hua	10
+嘉会传媒	jia'hui'chuan'mei	10
+天上掉馅饼	tian'shang'diao'xian'bing	1
+影都文化	ying'dou'wen'hua	10
+新水浒后传	xin'shui'hu'hou'zhuan	10
+星纪元	xing'ji'yuan	10

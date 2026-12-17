@@ -1,0 +1,11 @@
+# msime pinyin-next pack: 狮子王
+# source: 中文维基百科条目「狮子王」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+刀疤	dao'ba	1269
+哈库那马他他	ha'ku'na'ma'ta'ta	10
+娜娜	na'na	1369
+彭彭丁满历险记	peng'peng'ding'man'li'xian'ji	10
+狮子王	shi'zi'wang	1972
+狮子王系列	shi'zi'wang'xi'lie	10
+辛巴	xin'ba	1818

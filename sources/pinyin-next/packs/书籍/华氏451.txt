@@ -1,0 +1,13 @@
+# msime pinyin-next pack: 华氏451
+# source: 中文维基百科条目「华氏451」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+下方太空站	xia'fang'tai'kong'zhan	10
+事关良心	shi'guan'liang'xin	10
+勿需论犬	wu'xu'lun'quan	10
+召唤妻子	zhao'huan'qi'zi	10
+地平线以外	di'ping'xian'yi'wai	10
+坟场之书	fen'chang'zhi'shu	57
+城与城	cheng'yu'cheng	9
+天堂的喷泉	tian'tang'de'pen'quan	10
+巨石苍穹	ju'shi'cang'qiong	10

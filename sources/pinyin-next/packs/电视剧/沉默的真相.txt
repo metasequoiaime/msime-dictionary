@@ -1,0 +1,24 @@
+# msime pinyin-next pack: 沉默的真相
+# source: 中文维基百科条目「沉默的真相」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+付可以	fu'ke'yi	10
+冯吉	feng'ji	10
+刘沙	liu'sha	10
+动物方城市	dong'wu'fang'cheng'shi	10
+吕晓霖	lv'xiao'lin	22
+张垒	zhang'lei	13
+沉默的真相	chen'mo'de'zhen'xiang	10
+深渊无间	shen'yuan'wu'jian	10
+牛超	niu'chao	10
+王曦苒	wang'xi'ran	10
+纪永清	ji'yong'qing	10
+葛四	ge'si	10
+赵雷琪	zhao'lei'qi	10
+邱云鹤	qiu'yun'he	10
+闵政	min'zheng	10
+陆思宇	lu'si'yu	18
+陈维涵	chen'wei'han	10
+除恶	chu'e	129
+韩朔	han'shuo	98
+黄梦丹	huang'meng'dan	10

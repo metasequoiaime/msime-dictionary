@@ -1,0 +1,31 @@
+# msime pinyin-next pack: 双城记
+# source: 中文维基百科条目「双城记」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+下温登之战	xia'wen'deng'zhi'zhan	10
+九月屠杀	jiu'yue'tu'sha	10
+亚眠和约	ya'mian'he'yue	10
+佛罗伦萨条约	fo'luo'lun'sa'tiao'yue	10
+信件	xin'jian	4239
+先贤祠	xian'xian'ci	129
+全民动员	quan'min'dong'yuan	536
+八月十日事件	ba'yue'shi'ri'shi'jian	10
+公制	gong'zhi	235
+共和三年宪法	gong'he'san'nian'xian'fa	10
+共和八年宪法	gong'he'ba'nian'xian'fa	10
+凡尔登之战	fan'er'deng'zhi'zhan	10
+凡尔赛游行	fan'er'sai'you'xing	10
+别墅	bie'shu	7068
+加利亚诺之战	jia'li'ya'nuo'zhi'zhan	10
+加的斯湾海战	jia'de'si'wan'hai'zhan	10
+卡尔大公	ka'er'da'gong	10
+卡萨诺之战	ka'sa'nuo'zhi'zhan	10
+双城记	shuang'cheng'ji	352
+吉伦特派	ji'lun'te'pai	342
+吕内维尔条约	lv'nei'wei'er'tiao'yue	10
+囚车	qiu'che	232
+国民公会	guo'min'gong'hui	720
+国民制宪议会	guo'min'zhi'xian'yi'hui	10
+国民立法议会	guo'min'li'fa'yi'hui	10
+国民议会	guo'min'yi'hui	1
+干柴	gan'chai	342

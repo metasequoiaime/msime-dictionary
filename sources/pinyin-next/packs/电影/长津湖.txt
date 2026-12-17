@@ -1,0 +1,18 @@
+# msime pinyin-next pack: 长津湖
+# source: 中文维基百科条目「长津湖」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+人工湖	ren'gong'hu	371
+咸镜南道	xian'jing'nan'dao	13
+地理坐标	di'li'zuo'biao	157
+朝鲜半岛	chao'xian'ban'dao	1812
+朝鲜战争	chao'xian'zhan'zheng	46
+朝鲜日治时期	chao'xian'ri'zhi'shi'qi	10
+水体	shui'ti	2135
+淡水湖	dan'shui'hu	311
+血战长津湖	xue'zhan'chang'jin'hu	10
+长津江	zhang'jin'jiang	10
+长津湖	chang'jin'hu	1834
+长津湖战役	chang'jin'hu'zhan'yi	1
+长津郡	zhang'jin'jun	10
+鸭绿江	ya'lu'jiang	480

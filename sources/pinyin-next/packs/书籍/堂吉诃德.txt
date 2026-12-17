@@ -1,0 +1,44 @@
+# msime pinyin-next pack: 堂吉诃德
+# source: 中文维基百科条目「堂吉诃德」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+中世纪	zhong'shi'ji	8962
+交响诗	jiao'xiang'shi	443
+公爵	gong'jue	4314
+决斗	jue'dou	5388
+刘京胜	liu'jing'sheng	10
+十五世纪	shi'wu'shi'ji	223
+命运	ming'yun	40280
+唐民权	tang'min'quan	10
+堂吉诃德	tang'ji'he'de	2123
+塞万提斯	sai'wan'ti'si	772
+好莱坞	hao'lai'wu	19298
+孙家孟	sun'jia'meng	10
+宿春礼	su'chun'li	10
+封建制度	feng'jian'zhi'du	889
+屠孟超	tu'meng'chao	10
+巴塞罗那	ba'sai'luo'na	3868
+张黎	zhang'li	10
+徐葆耕	xu'bao'geng	10
+心理小说	xin'li'xiao'shuo	10
+戏仿	xi'fang	814
+拉曼查	la'man'cha	10
+收复失地运动	shou'fu'shi'di'yun'dong	10
+文化大革命	wen'hua'da'ge'ming	1
+杨绛	yang'jiang	307
+梦幻骑士	meng'huan'qi'shi	10
+欧洲	ou'zhou	72456
+歌德	ge'de	3174
+歌舞剧	ge'wu'ju	286
+武士英魂	wu'shi'ying'hun	10
+法律	fa'lv	2650
+流浪汉小说	liu'lang'han'xiao'shuo	10
+浪人小说	lang'ren'xiao'shuo	10
+淑女	shu'nv	1279
+田园小说	tian'yuan'xiao'shuo	10
+百老汇	bai'lao'hui	1297
+百老汇音乐剧	bai'lao'hui'yin'yue'ju	10
+神学	shen'xue	3269
+禁欲主义	jin'yu'zhu'yi	151
+私有制	si'you'zhi	1608
+红卫兵	hong'wei'bing	615

@@ -1,0 +1,12 @@
+# msime pinyin-next pack: 球状闪电
+# source: 中文维基百科条目「球状闪电」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+冷光	leng'guang	383
+大地电磁	da'di'dian'ci	180
+大气发电	da'qi'fa'dian	10
+球状闪电	qiu'zhuang'shan'dian	728
+电动缓行器	dian'dong'huan'xing'qi	10
+赤道电射流	chi'dao'dian'she'liu	10
+连珠闪电	lian'zhu'shan'dian	10
+闪电通道	shan'dian'tong'dao	10

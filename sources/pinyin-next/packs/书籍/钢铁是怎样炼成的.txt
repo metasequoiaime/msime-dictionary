@@ -1,0 +1,47 @@
+# msime pinyin-next pack: 钢铁是怎样炼成的
+# source: 中文维基百科条目「钢铁是怎样炼成的」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+下诺夫哥罗德	xia'nuo'fu'ge'luo'de	10
+东正教	dong'zheng'jiao	983
+中尉	zhong'wei	4060
+中考	zhong'kao	8440
+乌克兰	wu'ke'lan	8340
+任光宣	ren'guang'xuan	10
+余一中	yu'yi'zhong	10
+俄罗斯文艺	e'luo'si'wen'yi	10
+共产主义国家	gong'chan'zhu'yi'guo'jia	10
+列宁	lie'ning	3269
+卫生球	wei'sheng'qiu	13
+发电厂	fa'dian'chang	1617
+哈萨克斯坦	ha'sa'ke'si'tan	10
+地球寿命	di'qiu'shou'ming	10
+基洛夫	ji'luo'fu	242
+奥廖尔	ao'liao'er	3
+宪兵队	xian'bing'dui	135
+工人反对派	gong'ren'fan'dui'pai	10
+布尔什维克	bu'er'shi'wei'ke	10
+布琼尼	bu'qiong'ni	10
+当代外国文学	dang'dai'wai'guo'wen'xue	10
+手枪	shou'qiang	6716
+托洛茨基派	tuo'luo'ci'ji'pai	10
+新经济政策	xin'jing'ji'zheng'ce	10
+新西伯利亚	xin'xi'bo'li'ya	1
+昆虫	kun'chong	5812
+柯察金大街	ke'cha'jin'da'jie	10
+梁晓声	liang'xiao'sheng	179
+梅益	mei'yi	10
+波兰陆军	bo'lan'lu'jun	10
+波罗的海舰队	bo'luo'di'hai'jian'dui	10
+波苏战争	bo'su'zhan'zheng	10
+真正的人	zhen'zheng'de'ren	1008
+社会主义	she'hui'zhu'yi	6977
+第聂伯罗	di'nie'bo'luo	19
+索契	suo'qi	236
+肖洛霍夫	xiao'luo'huo'fu	173
+肠道沙门氏菌	chang'dao'sha'men'shi'jun	10
+肺炎	fei'yan	4829
+脊椎	ji'zhui	4057
+舍佩托夫卡	she'pei'tuo'fu'ka	10
+苏联红军	su'lian'hong'jun	427
+钢铁是怎样炼成的	gang'tie'shi'zen'yang'lian'cheng'de	10

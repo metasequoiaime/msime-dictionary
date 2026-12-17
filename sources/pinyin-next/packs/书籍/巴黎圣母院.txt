@@ -1,0 +1,13 @@
+# msime pinyin-next pack: 巴黎圣母院
+# source: 中文维基百科条目「巴黎圣母院」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+卡西莫多的礼物	ka'xi'mo'duo'de'li'wu	10
+圣母院乐派	sheng'mu'yuan'yue'pai	10
+在线参考	zai'xian'can'kao	10
+巴黎圣母院	ba'li'sheng'mu'yuan	1
+巴黎圣母院大火	ba'li'sheng'mu'yuan'da'huo	10
+拿破仑的加冕礼	na'po'lun'de'jia'mian'li	10
+法文书籍	fa'wen'shu'ji	10
+燃烧的巴黎圣母院	ran'shao'de'ba'li'sheng'mu'yuan	10
+钟楼怪人	zhong'lou'guai'ren	66

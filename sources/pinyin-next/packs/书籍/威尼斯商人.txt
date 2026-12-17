@@ -1,0 +1,20 @@
+# msime pinyin-next pack: 威尼斯商人
+# source: 中文维基百科条目「威尼斯商人」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+反犹太主义	fan'you'tai'zhu'yi	10
+夏洛克	xia'luo'ke	2509
+奈莉莎	nai'li'sha	10
+威尼斯商人	wei'ni'si'shang'ren	1
+孟宪强	meng'xian'qiang	10
+巴萨尼奥	ba'sa'ni'ao	10
+摩洛哥亲王	mo'luo'ge'qin'wang	10
+杜巴	du'ba	10
+波西亚	bo'xi'ya	464
+洁西卡	jie'xi'ka	1
+玛奇	ma'qi	10
+索拉尼欧	suo'la'ni'ou	10
+罗伦佐	luo'lun'zuo	10
+老高波	lao'gao'bo	10
+莎莱里奥	sha'lai'li'ao	10
+阿拉贡亲王	a'la'gong'qin'wang	10

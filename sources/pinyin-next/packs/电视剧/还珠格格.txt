@@ -1,0 +1,22 @@
+# msime pinyin-next pack: 还珠格格
+# source: 中文维基百科条目「还珠格格」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+含香	han'xiang	860
+塞娅	sai'ya	10
+复播	fu'bo	166
+夏盈盈	xia'ying'ying	500
+夏紫薇	xia'zi'wei	356
+夏雨荷	xia'yu'he	41
+小燕子	xiao'yan'zi	842
+小邓子	xiao'deng'zi	209
+明月	ming'yue	2974
+永琪	yong'qi	180
+独享修复版	du'xiang'xiu'fu'ban	10
+福伦	fu'lun	10
+福尔康	fu'er'kang	396
+福尔泰	fu'er'tai	909
+福晋	fu'jin	83
+蒙丹	meng'dan	10
+还珠格格	huan'zhu'ge'ge	1
+首播	shou'bo	895

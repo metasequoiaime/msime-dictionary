@@ -1,0 +1,15 @@
+# msime pinyin-next pack: 三体
+# source: 中文维基百科条目「三体」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+三体	san'ti	18159
+三体症	san'ti'zheng	10
+三体系列	san'ti'xi'lie	10
+三体问题	san'ti'wen'ti	380
+企鹅影视	qi'e'ying'shi	549
+刘慈欣	liu'ci'xin	5539
+宋初三体	song'chu'san'ti	10
+宋朝文学	song'chao'wen'xue	10
+晚唐体	wan'tang'ti	10
+白体	bai'ti	78
+西昆体	xi'kun'ti	44

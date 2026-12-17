@@ -1,0 +1,28 @@
+# msime pinyin-next pack: 重庆森林
+# source: 中文维基百科条目「重庆森林」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+东京攻略	dong'jing'gong'lve	10
+中环英雄	zhong'huan'ying'xiong	10
+九一神雕侠侣	jiu'yi'shen'diao'xia'lv	10
+九龙	jiu'long	785
+五虎将之决裂	wu'hu'jiang'zhi'jue'lie	10
+五郎八卦棍	wu'lang'ba'gua'gun	1
+亚飞与亚基	ya'fei'yu'ya'ji	10
+人民英雄	ren'min'ying'xiong	214
+人海孤鸿	ren'hai'gu'hong	10
+伤城	shang'cheng	40
+似水流年	si'shui'liu'nian	223
+侠客行	xia'ke'xing	801
+侠骨仁心	xia'gu'ren'xin	338
+保持通话	bao'chi'tong'hua	41
+倚天屠龙记	yi'tian'tu'long'ji	10
+偷偷爱你	tou'tou'ai'ni	10
+再战江湖	zai'zhan'jiang'hu	1
+再版人	zai'ban'ren	10
+再见十九岁	zai'jian'shi'jiu'sui	10
+冬暖	dong'nuan	954
+即兴创作	ji'xing'chuang'zuo	386
+反斗马骝	fan'dou'ma'liu	10
+嘿玛嘿玛	hei'ma'hei'ma	10
+重庆森林	chong'qing'sen'lin	1

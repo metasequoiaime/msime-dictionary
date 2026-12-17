@@ -1,0 +1,14 @@
+# msime pinyin-next pack: 黑镜
+# source: 中文维基百科条目「黑镜」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一千五百万点	yi'qian'wu'bai'wan'dian	10
+国歌	guo'ge	1617
+圣朱尼佩洛	sheng'zhu'ni'pei'luo	1
+急转直下	ji'zhuan'zhi'xia	1322
+暗黑博物馆	an'hei'bo'wu'guan	10
+玩物	wan'wu	1183
+生死搏击	sheng'si'bo'ji	10
+碎片	sui'pian	13640
+约会程式	yue'hui'cheng'shi	10
+黑镜	hei'jing	550

@@ -1,0 +1,14 @@
+# msime pinyin-next pack: 在人间
+# source: 中文维基百科条目「在人间」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+严艺丹	yan'yi'dan	53
+内涵段子	nei'han'duan'zi	675
+在人间	zai'ren'jian	1225
+张韶涵	zhang'shao'han	1410
+湖南卫视	hu'nan'wei'shi	1
+王建房	wang'jian'fang	10
+翻唱	fan'chang	9966
+西安	xi'an	22126
+长安夜	chang'an'ye	6
+龙章建	long'zhang'jian	10

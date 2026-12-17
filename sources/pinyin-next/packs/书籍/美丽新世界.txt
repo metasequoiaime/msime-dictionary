@@ -1,0 +1,43 @@
+# msime pinyin-next pack: 美丽新世界
+# source: 中文维基百科条目「美丽新世界」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+个人	ge'ren	291395
+亲情	qin'qing	7401
+人口控制	ren'kou'kong'zhi	78
+保留区	bao'liu'qu	35
+催眠	cui'mian	3903
+克隆人	ke'long'ren	1658
+冰岛	bing'dao	5269
+制约	zhi'yue	7658
+古典制约	gu'dian'zhi'yue	10
+复制人	fu'zhi'ren	972
+孔雀	kong'que	3322
+性爱	xing'ai	1821
+情绪	qing'xu	93544
+我们	wo'men	1488731
+效率	xiao'lv	2668
+新墨西哥州	xin'mo'xi'ge'zhou	10
+无聊	wu'liao	23051
+智力	zhi'li	9602
+暴风雨	bao'feng'yu	1567
+条件制约	tiao'jian'zhi'yue	10
+条件反射	tiao'jian'fan'she	2842
+极权主义	ji'quan'zhu'yi	430
+消费	xiao'fei	70336
+父母	fu'mu	126250
+监视	jian'shi	9844
+社会制度	she'hui'zhi'du	1344
+福克兰群岛	fu'ke'lan'qun'dao	10
+福特主义	fu'te'zhu'yi	10
+种姓	zhong'xing	753
+纪律	ji'lv	113
+美丽新世界	mei'li'xin'shi'jie	1
+自然资源	zi'ran'zi'yuan	1463
+苏摩	su'mo	10
+荷里活报道	he'li'huo'bao'dao	10
+莎士比亚全集	sha'shi'bi'ya'quan'ji	10
+身高	shen'gao	27623
+造物主	zao'wu'zhu	2098
+部落	bu'luo	15480
+阶级	jie'ji	13524

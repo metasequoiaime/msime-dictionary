@@ -1,0 +1,20 @@
+# msime pinyin-next pack: 流浪地球2
+# source: 中文维基百科条目「流浪地球2」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一吻定情	yi'wen'ding'qing	783
+一家大晒	yi'jia'da'shai	10
+一百零八	yi'bai'ling'ba	207
+一路有你	yi'lu'you'ni	639
+丁燕来	ding'yan'lai	10
+万达影视	wan'da'ying'shi	10
+三体	san'ti	18159
+上海	shang'hai	57547
+不二神探	bu'er'shen'tan	10
+不可不信缘	bu'ke'bu'xin'yuan	10
+世界政府	shi'jie'zheng'fu	824
+世界第一等	shi'jie'di'yi'deng	10
+东方电气	dong'fang'dian'qi	693
+中国石化	zhong'guo'shi'hua	229
+人是	ren'shi	20739
+优艾智合	you'ai'zhi'he	117

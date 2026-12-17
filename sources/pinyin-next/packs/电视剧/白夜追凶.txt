@@ -1,0 +1,13 @@
+# msime pinyin-next pack: 白夜追凶
+# source: 中文维基百科条目「白夜追凶」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+乌库米特	wu'ku'mi'te	10
+印地安湾	yin'di'an'wan	10
+工厂小镇	gong'chang'xiao'zhen	10
+木材堰	mu'cai'yan	10
+汉堡村	han'bao'cun	10
+白夜追凶	bai'ye'zhui'xiong	1
+饰演法兰西斯警官	shi'yan'fa'lan'xi'si'jing'guan	10
+饰演瑞奇警官	shi'yan'rui'qi'jing'guan	10
+饰演验尸官	shi'yan'yan'shi'guan	10

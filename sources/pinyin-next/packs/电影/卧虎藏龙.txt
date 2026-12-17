@@ -1,0 +1,16 @@
+# msime pinyin-next pack: 卧虎藏龙
+# source: 中文维基百科条目「卧虎藏龙」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+俞秀莲	yu'xiu'lian	132
+刘镜海	liu'jing'hai	10
+卧虎藏龙	wo'hu'cang'long	1523
+李慕白	li'mu'bai	1
+玉娇龙	yu'jiao'long	471
+罗小虎	luo'xiao'hu	100
+耿六娘	geng'liu'niang	10
+蔡国荣	cai'guo'rong	270
+铁骑银瓶	tie'qi'yin'ping	10
+青岛新民报	qing'dao'xin'min'bao	10
+鹤惊昆仑	he'jing'kun'lun	10
+鹤铁五部	he'tie'wu'bu	10

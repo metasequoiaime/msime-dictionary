@@ -1,0 +1,39 @@
+# msime pinyin-next pack: 百年孤独
+# source: 中文维基百科条目「百年孤独」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+丧偶	sang'ou	421
+中文	zhong'wen	57525
+企鹅兰登书屋	qi'e'lan'deng'shu'wu	10
+伯尔尼公约	bo'er'ni'gong'yue	1
+农历	nong'li	8494
+冯骥才	feng'ji'cai	182
+刘伟	liu'wei	144
+创世纪	chuang'shi'ji	1008
+吴继文	wu'ji'wen	10
+塔罗牌	ta'luo'pai	914
+塞凡提斯	sai'fan'ti'si	10
+墨西哥	mo'xi'ge	8867
+墨西哥城	mo'xi'ge'cheng	1
+夏明	xia'ming	78
+委内瑞拉	wei'nei'rui'la	1303
+寻根文学	xun'gen'wen'xue	10
+尘埃落定	chen'ai'luo'ding	1382
+张大春	zhang'da'chun	639
+张炜	zhang'wei	542
+怀念狼	huai'nian'lang	310
+情妇	qing'fu	1014
+扎西达娃	zha'xi'da'wa	10
+技术员	ji'shu'yuan	1733
+拉丁美洲	la'ding'mei'zhou	1397
+新浪网	xin'lang'wang	399
+新经典文化	xin'jing'dian'wen'hua	10
+春节	chun'jie	7410
+李锐	li'rui	10
+校长	xiao'zhang	18378
+棋王	qi'wang	288
+汪曾祺	wang'zeng'qi	900
+炼金术	lian'jin'shu	2298
+爸爸爸	ba'ba'ba	10
+王安忆	wang'an'yi	367
+百年孤独	bai'nian'gu'du	2660

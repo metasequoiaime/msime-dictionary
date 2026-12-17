@@ -1,0 +1,42 @@
+# msime pinyin-next pack: 丰乳肥臀
+# source: 中文维基百科条目「丰乳肥臀」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+上官吕氏	shang'guan'lv'shi	10
+上官寿喜	shang'guan'shou'xi	10
+上官念弟	shang'guan'nian'di	10
+上官想弟	shang'guan'xiang'di	10
+上官招弟	shang'guan'zhao'di	10
+上官来弟	shang'guan'lai'di	10
+上官求弟	shang'guan'qiu'di	10
+上官玉女	shang'guan'yu'nv	10
+上官盼弟	shang'guan'pan'di	10
+上官金童	shang'guan'jin'tong	10
+上官领弟	shang'guan'ling'di	10
+上官鲁氏	shang'guan'lu'shi	10
+丰乳肥臀	feng'ru'fei'tun	345
+司马库	si'ma'ku	10
+司马粮	si'ma'liang	10
+孙不言	sun'bu'yan	10
+幽默与趣味	you'mo'yu'qu'wei	10
+我们的荆轲	wo'men'de'jing'ke	10
+战友重逢	zhan'you'chong'feng	10
+梦境与杂种	meng'jing'yu'za'zhong	10
+模式与原型	mo'shi'yu'yuan'xing	10
+沙月亮	sha'yue'liang	10
+沙枣花	sha'zao'hua	562
+狗道	gou'dao	10
+独立纵队	du'li'zong'dui	315
+白棉花	bai'mian'hua	10
+筑路	zhu'lu	95
+红耳朵	hong'er'duo	10
+红蝗	hong'huang	10
+纪琼枝	ji'qiong'zhi	10
+金发婴儿	jin'fa'ying'er	10
+食草家族	shi'cao'jia'zu	10
+马洛亚	ma'luo'ya	10
+高东县	gao'dong'xian	10
+高粱殡	gao'liang'bin	10
+鲁立人	lu'li'ren	10
+鲁胜利	lu'sheng'li	10
+鸟儿韩	niao'er'han	10

@@ -1,0 +1,16 @@
+# msime pinyin-next pack: 星际穿越
+# source: 中文维基百科条目「星际穿越」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+万向节	wan'xiang'jie	138
+事件视界	shi'jian'shi'jie	963
+二进制	er'jin'zhi	3228
+人工休眠	ren'gong'xiu'mian	10
+伽马射线	ga'ma'she'xian	801
+克劳斯图尔镇	ke'lao'si'tu'er'zhen	10
+全景电影	quan'jing'dian'ying	10
+南方公园	nan'fang'gong'yuan	846
+星际穿越	xing'ji'chuan'yue	3715
+饰威廉斯	shi'wei'lian'si	10
+饰汉莉老师	shi'han'li'lao'shi	10
+饰露易丝	shi'lu'yi'si	10

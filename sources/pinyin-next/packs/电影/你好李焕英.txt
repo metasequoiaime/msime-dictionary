@@ -1,0 +1,14 @@
+# msime pinyin-next pack: 你好李焕英
+# source: 中文维基百科条目「你好李焕英」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+何欢	he'huan	10
+你好李焕英	ni'hao'li'huan'ying	1
+刘宏禄	liu'hong'lu	1
+卜钰	bu'yu	4
+夏雪	xia'xue	840
+姬晴	ji'qing	10
+孙婉竹	sun'wan'zhu	10
+孙集斌	sun'ji'bin	5816
+曹贺军	cao'he'jun	10
+朱天福	zhu'tian'fu	15

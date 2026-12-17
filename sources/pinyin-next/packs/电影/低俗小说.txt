@@ -1,0 +1,10 @@
+# msime pinyin-next pack: 低俗小说
+# source: 中文维基百科条目「低俗小说」及其分类与内链（2026-12-17 通过 MediaWiki API 获取），CC BY-SA 4.0，署名为中文维基百科贡献者；本文件收录该作品的角色、设定、术语等条目名称
+# 本目录共有词汇见同目录 通用.txt；读音与权重规则同 通用.txt
+# word	pinyin	weight
+一段情	yi'duan'qing	78
+三更半夜	san'geng'ban'ye	276
+低俗小说	di'su'xiao'shuo	1837
+别告诉她	bie'gao'su'ta	518
+受雇者	shou'gu'zhe	380
+善意的背叛	shan'yi'de'bei'pan	10
