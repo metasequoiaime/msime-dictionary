@@ -1,0 +1,10 @@
+# msime pinyin-next pack: 商务日语
+# source: 教育部《职业教育专业目录（2021年）》高职专科 教育与体育大类 / 语言类 的专业「商务日语」（专业代码 570205）；词条取自中文维基百科分类 Category:商务日语 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+商务日语	shang'wu'ri'yu	508
+日本人的心理结构	ri'ben'ren'de'xin'li'jie'gou	10
+日本汉字	ri'ben'han'zi	10
+日语敬语	ri'yu'jing'yu	10
+英语姓名译名手册	ying'yu'xing'ming'yi'ming'shou'ce	10

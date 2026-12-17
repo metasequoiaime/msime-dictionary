@@ -1,0 +1,18 @@
+# msime pinyin-next pack: 营养配餐
+# source: 教育部《职业教育专业目录（2021年）》高职专科 旅游大类 / 餐饮类 的专业「营养配餐」（专业代码 540205）；词条取自中文维基百科分类 Category:营养配餐 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+三年困难时期	san'nian'kun'nan'shi'qi	1
+关晓彤	guan'xiao'tong	509
+参考膳食摄入量	can'kao'shan'shi'she'ru'liang	10
+培根配啥都美味	pei'gen'pei'sha'dou'mei'wei	10
+杂食性动物	za'shi'xing'dong'wu	1
+灵魂料理	ling'hun'liao'li	10
+纯素主义	chun'su'zhu'yi	10
+美军营养史	mei'jun'ying'yang'shi	10
+胰岛素	yi'dao'su	7753
+营养配餐	ying'yang'pei'can	113
+零家务	ling'jia'wu	10
+青岛市	qing'dao'shi	327
+鲱属	fei'shu	10

@@ -1,0 +1,23 @@
+# msime pinyin-next pack: 应用日语
+# source: 教育部《职业教育专业目录（2021年）》高职专科 教育与体育大类 / 语言类 的专业「应用日语」（专业代码 570206）；词条取自中文维基百科分类 Category:应用日语 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中世日语	zhong'shi'ri'yu	10
+中古日语	zhong'gu'ri'yu	10
+原始日语	yuan'shi'ri'yu	10
+古典日语	gu'dian'ri'yu	10
+夏威夷的日语借词	xia'wei'yi'de'ri'yu'jie'ci	10
+大家的日语	da'jia'de'ri'yu	10
+奄美日语	yan'mei'ri'yu	10
+应用日语	ying'yong'ri'yu	10
+日语之荷兰语借词	ri'yu'zhi'he'lan'yu'jie'ci	10
+日语之葡萄牙语借词	ri'yu'zhi'pu'tao'ya'yu'jie'ci	10
+日语和马来语的关系	ri'yu'he'ma'lai'yu'de'guan'xi	10
+日语拟态词及拟声词	ri'yu'ni'tai'ci'ji'ni'sheng'ci	10
+日语教育	ri'yu'jiao'yu	549
+日语的误用	ri'yu'de'wu'yong	10
+日语盲文	ri'yu'mang'wen	10
+日语通时事日语	ri'yu'tong'shi'shi'ri'yu	10
+日语量词	ri'yu'liang'ci	10
+简单日语	jian'dan'ri'yu	10

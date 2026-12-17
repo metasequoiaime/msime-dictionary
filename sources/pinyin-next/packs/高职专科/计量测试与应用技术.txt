@@ -1,0 +1,25 @@
+# msime pinyin-next pack: 计量测试与应用技术
+# source: 教育部《职业教育专业目录（2021年）》高职专科 装备制造大类 / 自动化类 的专业「计量测试与应用技术」（专业代码 460311）；词条取自中文维基百科分类 Category:计量测试与应用技术 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+估计量偏差	gu'ji'liang'pian'cha	10
+估计量的偏差	gu'ji'liang'de'pian'cha	10
+估计量的偏误	gu'ji'liang'de'pian'wu	10
+作者级别计量	zuo'zhe'ji'bie'ji'liang	10
+净计量电价	jing'ji'liang'dian'jia	10
+引用计量	yin'yong'ji'liang	10
+文献计量学	wen'xian'ji'liang'xue	10
+科学计量学	ke'xue'ji'liang'xue	10
+缅甸计量单位	mian'dian'ji'liang'dan'wei	10
+计量	ji'liang	7464
+计量史学	ji'liang'shi'xue	1
+计量吸入剂	ji'liang'xi'ru'ji	10
+计量学	ji'liang'xue	126
+计量泵	ji'liang'beng	6
+计量测试与应用技术	ji'liang'ce'shi'yu'ying'yong'ji'shu	10
+计量用汉字	ji'liang'yong'han'zi	10
+计量经济史	ji'liang'jing'ji'shi	10
+计量金融	ji'liang'jin'rong	10
+计量金融学	ji'liang'jin'rong'xue	10
+论文级别计量	lun'wen'ji'bie'ji'liang	10

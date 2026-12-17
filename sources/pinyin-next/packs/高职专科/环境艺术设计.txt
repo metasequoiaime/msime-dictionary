@@ -1,0 +1,46 @@
+# msime pinyin-next pack: 环境艺术设计
+# source: 教育部《职业教育专业目录（2021年）》高职专科 文化艺术大类 / 艺术设计类 的专业「环境艺术设计」（专业代码 550106）；词条取自中文维基百科分类 Category:环境艺术设计 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+世界人口	shi'jie'ren'kou	389
+个体可持续性	ge'ti'ke'chi'xu'xing	10
+京都议定书	jing'du'yi'ding'shu	10
+人口不足	ren'kou'bu'zu	135
+人类世	ren'lei'shi	235
+入侵物种	ru'qin'wu'zhong	10
+公地悲剧	gong'di'bei'ju	160
+反消费主义	fan'xiao'fei'zhu'yi	10
+可持续发展目标	ke'chi'xu'fa'zhan'mu'biao	10
+可持续市场	ke'chi'xu'shi'chang	10
+可持续行销短视	ke'chi'xu'xing'xiao'duan'shi	10
+地球宪章	di'qiu'xian'zhang	10
+地球管理	di'qiu'guan'li	10
+垃圾	la'ji	48742
+巴黎协定	ba'li'xie'ding	10
+循环经济	xun'huan'jing'ji	286
+排放权交易	pai'fang'quan'jiao'yi	10
+景观规模保育	jing'guan'gui'mo'bao'yu	10
+消费	xiao'fei	70336
+濒危物种	bin'wei'wu'zhong	408
+照明	zhao'ming	4468
+环境友善	huan'jing'you'shan	10
+环境社会学	huan'jing'she'hui'xue	10
+环境艺术设计	huan'jing'yi'shu'she'ji	10
+碳足迹	tan'zu'ji	990
+简单生活	jian'dan'sheng'huo	182
+管理责任	guan'li'ze'ren	166
+纪念物保存	ji'nian'wu'bao'cun	10
+能源下降	neng'yuan'xia'jiang	10
+能源效率	neng'yuan'xiao'lv	1215
+自然资源管理	zi'ran'zi'yuan'guan'li	10
+节水	jie'shui	847
+节约能源	jie'yue'neng'yuan	220
+蔬菜箱方案	shu'cai'xiang'fang'an	10
+计划生育	ji'hua'sheng'yu	1482
+过度消耗	guo'du'xiao'hao	273
+适用技术	shi'yong'ji'shu	156
+避孕	bi'yun	1181
+零废弃	ling'fei'qi	549
+风能	feng'neng	816
+食物景观	shi'wu'jing'guan	10

@@ -1,0 +1,22 @@
+# msime pinyin-next pack: 航空油料
+# source: 教育部《职业教育专业目录（2021年）》高职专科 交通运输大类 / 航空运输类 的专业「航空油料」（专业代码 500417）；词条取自中文维基百科分类 Category:航空油料 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+东星航空	dong'xing'hang'kong	446
+两航事件	liang'hang'shi'jian	10
+中国东方航空	zhong'guo'dong'fang'hang'kong	1
+中国国际航空	zhong'guo'guo'ji'hang'kong	1
+中国航油新加坡	zhong'guo'hang'you'xin'jia'po	10
+中航明捷航空服务	zhong'hang'ming'jie'hang'kong'fu'wu	10
+公兴站	gong'xing'zhan	10
+大湾区航空	da'wan'qu'hang'kong	10
+奚正平	xi'zheng'ping	10
+易家湾站	yi'jia'wan'zhan	10
+横店西站	heng'dian'xi'zhan	10
+澜沧景迈机场	lan'cang'jing'mai'ji'chang	10
+航空油料	hang'kong'you'liao	423
+陈久霖	chen'jiu'lin	66
+香港华民航空	xiang'gang'hua'min'hang'kong	10
+香港国际机场	xiang'gang'guo'ji'ji'chang	10
+香港快运	xiang'gang'kuai'yun	51

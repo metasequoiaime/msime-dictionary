@@ -1,0 +1,7 @@
+# msime pinyin-next pack: 助产
+# source: 教育部《职业教育专业目录（2021年）》高职专科 医药卫生大类 / 护理类 的专业「助产」（专业代码 520202）；词条取自中文维基百科分类 Category:助产 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+助产	zhu'chan	192
+助产学	zhu'chan'xue	459

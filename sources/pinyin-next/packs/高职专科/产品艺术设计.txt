@@ -1,0 +1,25 @@
+# msime pinyin-next pack: 产品艺术设计
+# source: 教育部《职业教育专业目录（2021年）》高职专科 文化艺术大类 / 艺术设计类 的专业「产品艺术设计」（专业代码 550104）；词条取自中文维基百科分类 Category:产品艺术设计 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+产品地理标志	chan'pin'di'li'biao'zhi	1
+产品层次	chan'pin'ceng'ci	10
+产品工程	chan'pin'gong'cheng	10
+产品差异化	chan'pin'cha'yi'hua	10
+产品战略	chan'pin'zhan'lve	742
+产品样本	chan'pin'yang'ben	396
+产品激活	chan'pin'ji'huo	10
+产品生命周期管理	chan'pin'sheng'ming'zhou'qi'guan'li	10
+产品组合决策	chan'pin'zu'he'jue'ce	10
+产品经理	chan'pin'jing'li	71507
+产品艺术设计	chan'pin'yi'shu'she'ji	10
+产品责任	chan'pin'ze'ren	1
+农产品	nong'chan'pin	3573
+剩余产品	sheng'yu'chan'pin	69
+医疗产品管理	yi'liao'chan'pin'guan'li	10
+半成品铸造产品	ban'cheng'pin'zhu'zao'chan'pin	10
+拳头产品	quan'tou'chan'pin	641
+数据产品	shu'ju'chan'pin	1347
+规格产品编号	gui'ge'chan'pin'bian'hao	10
+通用产品代码	tong'yong'chan'pin'dai'ma	10

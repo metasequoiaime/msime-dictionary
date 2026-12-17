@@ -1,0 +1,48 @@
+# msime pinyin-next pack: 森林和草原资源保护
+# source: 教育部《职业教育专业目录（2021年）》高职专科 农林牧渔大类 / 林业类 的专业「森林和草原资源保护」（专业代码 410206）；词条取自中文维基百科分类 Category:森林和草原资源保护 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+乌克兰森林	wu'ke'lan'sen'lin	10
+原始森林	yuan'shi'sen'lin	848
+可持续森林管理	ke'chi'xu'sen'lin'guan'li	10
+山地草原和灌丛	shan'di'cao'yuan'he'guan'cong	10
+布温迪森林	bu'wen'di'sen'lin	10
+柬埔寨的森林采伐	jian'pu'zhai'de'sen'lin'cai'fa	10
+森林	sen'lin	13141
+森林原则	sen'lin'yuan'ze	10
+森林和草原资源保护	sen'lin'he'cao'yuan'zi'yuan'bao'hu	10
+森林地貌完整指数	sen'lin'di'mao'wan'zheng'zhi'shu	10
+森林复育	sen'lin'fu'yu	10
+森林宫大桥	sen'lin'gong'da'qiao	10
+森林工程	sen'lin'gong'cheng	378
+森林开伐	sen'lin'kai'fa	10
+森林枯死	sen'lin'ku'si	10
+森林梢枯	sen'lin'shao'ku	10
+森林法	sen'lin'fa	63
+森林火险等级	sen'lin'huo'xian'deng'ji	10
+森林病理学	sen'lin'bing'li'xue	10
+森林知识网	sen'lin'zhi'shi'wang	10
+森林砍伐	sen'lin'kan'fa	110
+森林砍伐与气候变化	sen'lin'kan'fa'yu'qi'hou'bian'hua	10
+森林破碎化	sen'lin'po'sui'hua	10
+森林英雄奖	sen'lin'ying'xiong'jiang	10
+森林资讯学	sen'lin'zi'xun'xue	10
+森林验证认可计划	sen'lin'yan'zheng'ren'ke'ji'hua	10
+楠塔哈拉国家森林	nan'ta'ha'la'guo'jia'sen'lin	10
+模拟森林	mo'ni'sen'lin	10
+步入森林	bu'ru'sen'lin	10
+比亚沃维耶扎原始森林	bi'ya'wo'wei'ye'zha'yuan'shi'sen'lin	10
+热带森林	re'dai'sen'lin	10
+独立森林监督	du'li'sen'lin'jian'du	10
+猛犸草原	meng'ma'cao'yuan	10
+皮斯加国家森林	pi'si'jia'guo'jia'sen'lin	10
+砍伐森林	kan'fa'sen'lin	138
+科米原始森林	ke'mi'yuan'shi'sen'lin	10
+红色森林	hong'se'sen'lin	10
+英国低地山毛榉森林	ying'guo'di'di'shan'mao'ju'sen'lin	10
+草原溪红杉州立公园	cao'yuan'xi'hong'shan'zhou'li'gong'yuan	10
+莱茵草原大营	lai'yin'cao'yuan'da'ying	10
+阿加草原杜马	a'jia'cao'yuan'du'ma	10
+随机森林	sui'ji'sen'lin	59
+黑暗森林法则	hei'an'sen'lin'fa'ze	1

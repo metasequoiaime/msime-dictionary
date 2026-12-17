@@ -1,0 +1,16 @@
+# msime pinyin-next pack: 农村电子商务
+# source: 教育部《职业教育专业目录（2021年）》高职专科 财经商贸大类 / 电子商务类 的专业「农村电子商务」（专业代码 530705）；词条取自中文维基百科分类 Category:农村电子商务 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+三农问题	san'nong'wen'ti	163
+中华全国供销合作总社	zhong'hua'quan'guo'gong'xiao'he'zuo'zong'she	10
+农村电子商务	nong'cun'dian'zi'shang'wu	10
+勉县	mian'xian	162
+大集镇	da'ji'zhen	432
+天津市经济	tian'jin'shi'jing'ji	10
+岳云鹏	yue'yun'peng	1633
+明光市	ming'guang'shi	10
+电子爱沙尼亚	dian'zi'ai'sha'ni'ya	10
+阿格博格布洛谢	a'ge'bo'ge'bu'luo'xie	10
+青年时报	qing'nian'shi'bao	6

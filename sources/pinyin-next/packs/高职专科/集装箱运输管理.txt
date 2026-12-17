@@ -1,0 +1,20 @@
+# msime pinyin-next pack: 集装箱运输管理
+# source: 教育部《职业教育专业目录（2021年）》高职专科 交通运输大类 / 水上运输类 的专业「集装箱运输管理」（专业代码 500310）；词条取自中文维基百科分类 Category:集装箱运输管理 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+上海港	shang'hai'gang	273
+中国外运	zhong'guo'wai'yun	91
+内贸货物跨境运输	nei'mao'huo'wu'kua'jing'yun'shu	10
+双层货柜平车	shuang'ceng'huo'gui'ping'che	10
+吴家山站	wu'jia'shan'zhan	248
+团结村站	tuan'jie'cun'zhan	10
+国际公路运输公约	guo'ji'gong'lu'yun'shu'gong'yue	10
+天津港	tian'jin'gang	223
+宁波舟山港	ning'bo'zhou'shan'gang	10
+张为	zhang'wei	10
+杨浦站	yang'pu'zhan	10
+西安国际港站	xi'an'guo'ji'gang'zhan	10
+郑州铁路集装箱中心站	zheng'zhou'tie'lu'ji'zhuang'xiang'zhong'xin'zhan	10
+集装箱运输管理	ji'zhuang'xiang'yun'shu'guan'li	10
+青岛铁路集装箱中心站	qing'dao'tie'lu'ji'zhuang'xiang'zhong'xin'zhan	10

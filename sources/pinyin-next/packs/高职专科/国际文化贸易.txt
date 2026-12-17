@@ -1,0 +1,43 @@
+# msime pinyin-next pack: 国际文化贸易
+# source: 教育部《职业教育专业目录（2021年）》高职专科 财经商贸大类 / 经济贸易类 的专业「国际文化贸易」（专业代码 530505）；词条取自中文维基百科分类 Category:国际文化贸易 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+三角贸易	san'jiao'mao'yi	46
+世界贸易中心	shi'jie'mao'yi'zhong'xin	1
+中尼银钱贸易	zhong'ni'yin'qian'mao'yi	10
+乌克兰对外贸易	wu'ke'lan'dui'wai'mao'yi	10
+优惠贸易区	you'hui'mao'yi'qu	10
+公平贸易	gong'ping'mao'yi	63
+出口贸易	chu'kou'mao'yi	342
+北美自由贸易协议	bei'mei'zi'you'mao'yi'xie'yi	10
+南蛮贸易	nan'man'mao'yi	10
+双边贸易	shuang'bian'mao'yi	113
+反假冒贸易协定	fan'jia'mao'mao'yi'xie'ding	10
+国内贸易	guo'nei'mao'yi	63
+国际文化贸易	guo'ji'wen'hua'mao'yi	10
+国际武器贸易条例	guo'ji'wu'qi'mao'yi'tiao'li	1
+国际贸易中心	guo'ji'mao'yi'zhong'xin	1
+大西洋奴隶贸易	da'xi'yang'nu'li'mao'yi	10
+对销贸易	dui'xiao'mao'yi	310
+技术性贸易障碍	ji'shu'xing'mao'yi'zhang'ai	10
+自由贸易	zi'you'mao'yi	1234
+自由贸易协定	zi'you'mao'yi'xie'ding	1
+自由贸易园区	zi'you'mao'yi'yuan'qu	10
+茶叶贸易	cha'ye'mao'yi	10
+贸易便利化	mao'yi'bian'li'hua	10
+贸易创造	mao'yi'chuang'zao	10
+贸易创造效应	mao'yi'chuang'zao'xiao'ying	10
+贸易利得	mao'yi'li'de	10
+贸易史	mao'yi'shi	46
+贸易壁垒	mao'yi'bi'lei	289
+贸易战	mao'yi'zhan	1928
+贸易新闻	mao'yi'xin'wen	10
+贸易正义	mao'yi'zheng'yi	10
+贸易经济	mao'yi'jing'ji	801
+贸易要公平	mao'yi'yao'gong'ping	10
+贸易转移	mao'yi'zhuan'yi	10
+跨撒哈拉贸易	kua'sa'ha'la'mao'yi	10
+转口贸易	zhuan'kou'mao'yi	192
+边境贸易	bian'jing'mao'yi	72
+非法香烟贸易	fei'fa'xiang'yan'mao'yi	10

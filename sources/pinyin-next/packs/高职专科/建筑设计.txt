@@ -1,0 +1,42 @@
+# msime pinyin-next pack: 建筑设计
+# source: 教育部《职业教育专业目录（2021年）》高职专科 土木建筑大类 / 建筑设计类 的专业「建筑设计」（专业代码 440101）；词条取自中文维基百科分类 Category:建筑设计 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中庭	zhong'ting	1156
+人造天空	ren'zao'tian'kong	10
+内拢面积	nei'long'mian'ji	10
+动线	dong'xian	1453
+即用办公室	ji'yong'ban'gong'shi	10
+哲学家	zhe'xue'jia	9338
+国际风格	guo'ji'feng'ge	464
+地板	di'ban	9856
+声景	sheng'jing	10
+大都会建筑事务所	da'du'hui'jian'zhu'shi'wu'suo	10
+实用面积	shi'yong'mian'ji	345
+审美	shen'mei	34697
+室内装修	shi'nei'zhuang'xiu	333
+帕拉第奥式建筑	pa'la'di'ao'shi'jian'zhu	10
+店屋	dian'wu	10
+座位数	zuo'wei'shu	207
+建筑图	jian'zhu'tu	104
+建筑热学设计	jian'zhu're'xue'she'ji	10
+建筑能耗模拟软体	jian'zhu'neng'hao'mo'ni'ruan'ti	10
+建筑设备设计	jian'zhu'she'bei'she'ji	10
+建筑设计	jian'zhu'she'ji	4091
+总楼面面积	zong'lou'mian'mian'ji	10
+旋转门	xuan'zhuan'men	286
+普立兹克奖	pu'li'zi'ke'jiang	10
+标高	biao'gao	506
+神学	shen'xue	3269
+视觉	shi'jue	21493
+设计导向	she'ji'dao'xiang	10
+象征	xiang'zheng	16739
+达文西	da'wen'xi	40
+配置设计	pei'zhi'she'ji	10
+采光	cai'guang	2135
+阿卡汗建筑奖	a'ka'han'jian'zhu'jiang	10
+限制理论	xian'zhi'li'lun	10
+隔代设计	ge'dai'she'ji	10
+集成设计	ji'cheng'she'ji	10
+音效设计	yin'xiao'she'ji	10

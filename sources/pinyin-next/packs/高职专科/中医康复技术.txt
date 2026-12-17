@@ -1,0 +1,26 @@
+# msime pinyin-next pack: 中医康复技术
+# source: 教育部《职业教育专业目录（2021年）》高职专科 医药卫生大类 / 中医药类 的专业「中医康复技术」（专业代码 520416）；词条取自中文维基百科分类 Category:中医康复技术 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+中医临床学科	zhong'yi'lin'chuang'xue'ke	10
+中医儿科	zhong'yi'er'ke	10
+中医儿科学	zhong'yi'er'ke'xue	1
+中医内科	zhong'yi'nei'ke	657
+中医内科学	zhong'yi'nei'ke'xue	1
+中医史	zhong'yi'shi	10
+中医各家学说	zhong'yi'ge'jia'xue'shuo	1
+中医基础学科	zhong'yi'ji'chu'xue'ke	10
+中医基础理论	zhong'yi'ji'chu'li'lun	1
+中医外科	zhong'yi'wai'ke	549
+中医外科学	zhong'yi'wai'ke'xue	1
+中医妇科	zhong'yi'fu'ke	572
+中医师	zhong'yi'shi	418
+中医康复技术	zhong'yi'kang'fu'ji'shu	10
+中医执业范围	zhong'yi'zhi'ye'fan'wei	10
+中医的科学性问题	zhong'yi'de'ke'xue'xing'wen'ti	10
+中医眼科	zhong'yi'yan'ke	10
+中医耳鼻咽喉科	zhong'yi'er'bi'yan'hou'ke	10
+中医耳鼻喉科	zhong'yi'er'bi'hou'ke	10
+中医诊断学	zhong'yi'zhen'duan'xue	1
+废除中医	fei'chu'zhong'yi	10

@@ -1,0 +1,41 @@
+# msime pinyin-next pack: 国际标准舞
+# source: 教育部《职业教育专业目录（2021年）》高职专科 文化艺术大类 / 表演艺术类 的专业「国际标准舞」（专业代码 550209）；词条取自中文维基百科分类 Category:国际标准舞 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+世界运动舞蹈总会	shi'jie'yun'dong'wu'dao'zong'hui	10
+亚洲运动会	ya'zhou'yun'dong'hui	1
+伦巴	lun'ba	119
+华尔兹	hua'er'zi	421
+国际拉丁舞	guo'ji'la'ding'wu	10
+国际标准舞	guo'ji'biao'zhun'wu	1
+国际舞蹈运动总会	guo'ji'wu'dao'yun'dong'zong'hui	10
+圈舞	quan'wu	10
+土风舞	tu'feng'wu	25
+宫廷	gong'ting	4788
+宫廷舞	gong'ting'wu	31
+对舞	dui'wu	802
+布莱克浦	bu'lai'ke'pu	243
+快步	kuai'bu	691
+快步舞	kuai'bu'wu	324
+恰恰	qia'qia	11295
+恰恰恰	qia'qia'qia	508
+拉丁舞	la'ding'wu	254
+拉美	la'mei	499
+捷舞	jie'wu	10
+探戈	tan'ge	927
+斗牛舞	dou'niu'wu	16
+柏林	bo'lin	5900
+标准舞	biao'zhun'wu	82
+桑巴	sang'ba	367
+欧洲运动会	ou'zhou'yun'dong'hui	10
+泛美运动会	fan'mei'yun'dong'hui	10
+狐步	hu'bu	396
+社交舞	she'jiao'wu	31
+维也纳华尔兹	wei'ye'na'hua'er'zi	1
+维也纳华尔滋	wei'ye'na'hua'er'zi	10
+英国黑池标准舞公开赛	ying'guo'hei'chi'biao'zhun'wu'gong'kai'sai	10
+行列舞	hang'lie'wu	279
+贵族	gui'zu	24256
+集体舞	ji'ti'wu	50
+霹雳舞	pi'li'wu	179

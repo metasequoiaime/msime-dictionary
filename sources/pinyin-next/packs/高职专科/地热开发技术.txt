@@ -1,0 +1,22 @@
+# msime pinyin-next pack: 地热开发技术
+# source: 教育部《职业教育专业目录（2021年）》高职专科 能源动力与材料大类 / 热能与发电工程类 的专业「地热开发技术」（专业代码 430203）；词条取自中文维基百科分类 Category:地热开发技术 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+仁泽地热发电厂	ren'ze'di're'fa'dian'chang	10
+全阳金仑地热发电厂	quan'yang'jin'lun'di're'fa'dian'chang	10
+冰岛的可再生能源	bing'dao'de'ke'zai'sheng'neng'yuan	10
+双桥经济技术开发区	shuang'qiao'jing'ji'ji'shu'kai'fa'qu	10
+台泥红叶谷地热发电厂	tai'ni'hong'ye'gu'di're'fa'dian'chang	10
+国家级经济技术开发区	guo'jia'ji'jing'ji'ji'shu'kai'fa'qu	10
+土场地热发电厂	tu'chang'di're'fa'dian'chang	10
+地热开发技术	di're'kai'fa'ji'shu	10
+增强型地热系统	zeng'qiang'xing'di're'xi'tong	10
+多吉	duo'ji	383
+宏仑暨太乙地热发电厂	hong'lun'ji'tai'yi'di're'fa'dian'chang	10
+清水地热发电厂	qing'shui'di're'fa'dian'chang	10
+硫磺子坪地热发电厂	liu'huang'zi'ping'di're'fa'dian'chang	10
+维默比地热发电厂	wei'mo'bi'di're'fa'dian'chang	10
+绿岛地热示范发电厂	lv'dao'di're'shi'fan'fa'dian'chang	10
+能源开发	neng'yuan'kai'fa	28
+阎敦实	yan'dun'shi	10

@@ -1,0 +1,40 @@
+# msime pinyin-next pack: 建筑消防技术
+# source: 教育部《职业教育专业目录（2021年）》高职专科 土木建筑大类 / 建筑设备类 的专业「建筑消防技术」（专业代码 440406）；词条取自中文维基百科分类 Category:建筑消防技术 及其子分类、条目内链，以及现有本科词库中命中本专业名称关键词的条目标题（CC BY-SA 4.0，中文维基百科贡献者）
+# 本目录共有词汇见同目录 通用.txt；专业名称、专业大类与专业类名称来自政府公开文件
+# 处理规则：繁转简用 sources/opencc 的 TSCharacters/TSPhrases，去掉消歧义括号，只收 2-10 个汉字，剔除人物、生物分类、企业、品牌、作品、学校、列表等条目；读音与权重优先取 pinyin-next/base（多音取 base 权重最高者，同权重优先 pypinyin 默认读音），其余按 base 分词与 pypinyin 标注并逐字校验单字读音表，权重沿用 base，base 没有的词权重为 10
+# word	pinyin	weight
+主动消防	zhu'dong'xiao'fang	10
+伦敦消防队博物馆	lun'dun'xiao'fang'dui'bo'wu'guan	10
+全球消防	quan'qiu'xiao'fang	10
+女性消防员	nv'xing'xiao'fang'yuan	10
+建筑消防技术	jian'zhu'xiao'fang'ji'shu	10
+志愿消防队	zhi'yuan'xiao'fang'dui	10
+快速响应消防队	kuai'su'xiang'ying'xiao'fang'dui	10
+核生化消防	he'sheng'hua'xiao'fang	10
+消防	xiao'fang	4625
+消防厅	xiao'fang'ting	9
+消防历史	xiao'fang'li'shi	10
+消防员	xiao'fang'yuan	1463
+消防员开关	xiao'fang'yuan'kai'guan	10
+消防头盔	xiao'fang'tou'kui	44
+消防局	xiao'fang'ju	144
+消防局长	xiao'fang'ju'zhang	10
+消防指挥	xiao'fang'zhi'hui	585
+消防指挥车	xiao'fang'zhi'hui'che	10
+消防控制	xiao'fang'kong'zhi	10
+消防政治工作	xiao'fang'zheng'zhi'gong'zuo	10
+消防斧	xiao'fang'fu	369
+消防术语词汇表	xiao'fang'shu'yu'ci'hui'biao	10
+消防水柱攻势	xiao'fang'shui'zhu'gong'shi	10
+消防水龙	xiao'fang'shui'long	10
+消防泵浦车	xiao'fang'beng'pu'che	10
+消防演习	xiao'fang'yan'xi	35
+消防瞭望塔	xiao'fang'liao'wang'ta	10
+消防警察	xiao'fang'jing'cha	1
+消防车	xiao'fang'che	493
+消防部门	xiao'fang'bu'men	119
+消防队长	xiao'fang'dui'zhang	25
+登高平台消防车	deng'gao'ping'tai'xiao'fang'che	10
+空降消防员	kong'jiang'xiao'fang'yuan	10
+被动消防	bei'dong'xiao'fang	10
+香港消防处	xiang'gang'xiao'fang'chu	10
