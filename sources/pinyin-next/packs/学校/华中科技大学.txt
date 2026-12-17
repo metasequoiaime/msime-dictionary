@@ -15,6 +15,7 @@
 东九楼	dong'jiu'lou	252
 东八楼	dong'ba'lou	1
 东十二楼	dong'shi'er'lou	76
+东十二	dong'shi'er	357
 东园食堂	dong'yuan'shi'tang	10
 东园食堂一楼	dong'yuan'shi'tang'yi'lou	10
 东园食堂三楼	dong'yuan'shi'tang'san'lou	10
@@ -170,7 +171,9 @@
 西二食堂一楼	xi'er'shi'tang'yi'lou	10
 西二食堂二楼	xi'er'shi'tang'er'lou	10
 西五楼	xi'wu'lou	10
+西五	xi'wu	10
 西十二楼	xi'shi'er'lou	10
+西十二	xi'shi'er	445
 西操场	xi'cao'chang	351
 许厚泽	xu'hou'ze	10
 贺雪峰	he'xue'feng	25
@@ -206,3 +209,6 @@
 骆清铭	luo'qing'ming	10
 黄光照	huang'guang'zhao	10
 黄树槐	huang'shu'huai	10
+绝望坡	jue'wang'po	110
+韵酒	yun'jiu	10
+东五	dong'wu	10
