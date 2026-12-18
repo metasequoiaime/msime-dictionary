@@ -1,0 +1,6 @@
+# msime pinyin-next pack: 唐山海运职业学院
+# msime pinyin-next pack: 唐山海运职业学院
+# source: 教育部《全国普通高等学校名单》（截至2026年6月17日），W020260618416094865984.xls
+# 处理规则：读音与权重取自 pinyin-next/base 与大学名称词库；本次仅先建立文件与校名条目，后续可补充校内人物、地点、食堂等词条
+# word	pinyin	weight
+唐山海运职业学院	tang'shan'hai'yun'zhi'ye'xue'yuan	10
