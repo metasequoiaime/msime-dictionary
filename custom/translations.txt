@@ -401,3 +401,23 @@ Skeletal Mesh Output	骨骼网格体输出
 达妮卡	Danica
 青枰	Qingping
 萍末	Pingmo
+挪德卡莱	Nod-Krai
+伦波岛	Lempo Isle
+希汐岛	Hiisi Island
+帕哈岛	Paha Isle
+那夏镇	Nasha Town
+虚海望	Voidsea Outlook
+逐浪野	Wavechaser Plain
+烟硌山峰	Ashveil Peak
+波赫尤拉	Pohjola
+杜南纳深坑	Dunanna Pit
+霜月	Frost Moon
+月之高地	Lunar Highlands
+月荡海	Moontide Sea
+月之暗面	Dark Side of the Moon
+至冬	Snezhnaya
+古兽冰原	Volkodlak Tundra
+永凝冻土	Everfrozen Earth
+至冬堡	Snezhnograd
+霜殛寒峰	Fellfrost Peak
+焰羽谷	Flamefeather Valley
